@@ -79,4 +79,34 @@ describe('V5 field table projection', () => {
     ])
     expect(parseV5FieldTable(field('purchase_limitations', '最低保费：\n趸交：100万元；'))).toBeNull()
   })
+
+  it('renders a source-shaped Markdown table for any field', () => {
+    const table = parseV5FieldTable(field('premium_payment_term', [
+      '交费期限与保险期间对应关系',
+      '| 保险期间 | 交费年期 |',
+      '| --- | --- |',
+      '| 保 10 年 | 10 年交 |',
+      '| 保 20 年 | 10/15/20 年交 |',
+    ].join('\n')))
+    expect(table?.caption).toBe('交费期限与保险期间对应关系')
+    expect(table?.columns).toEqual(['保险期间', '交费年期'])
+    expect(table?.rows).toEqual([
+      ['保 10 年', '10 年交'],
+      ['保 20 年', '10/15/20 年交'],
+    ])
+  })
+
+  it('preserves restrictions and another table after the first table', () => {
+    const value = '缴费\n| 期间 | 缴费期 |\n| --- | --- |\n| 20年 | 10年 |\n\n投保年龄与缴费期之和不得超过75岁。\n| 附险 | 限制 |\n| --- | --- |\n| A | 趸交不可附加 |'
+    const table = parseV5FieldTable(field('premium_payment_term', value))
+    expect(table?.remainder).toContain('不得超过75岁')
+    expect(table?.remainder).toContain('趸交不可附加')
+  })
+  it('keeps policy paragraphs before the table separate from its caption', () => {
+    const table = parseV5FieldTable(field('death_benefit_rules',
+      '未成年人按保费与现金价值较大者给付。\n\n成年后按下列比例计算。\n\n原文给付表格\n| 年龄 | 比例 |\n| --- | --- |\n| 40岁及以下 | 160% |'))
+    expect(table?.preamble).toContain('未成年人按保费与现金价值较大者给付。')
+    expect(table?.preamble).toContain('成年后按下列比例计算。')
+    expect(table?.caption).toBe('原文给付表格')
+  })
 })

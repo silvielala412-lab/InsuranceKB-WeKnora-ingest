@@ -218,6 +218,13 @@ def admit_full_schema_evidence_subset(
         for item in result.evidence
         if item.verification_status in {"VERIFIED", "NORMALIZED_MATCH"}
     )
+    if result.state == "absent_explicitly":
+        if not verified:
+            return None, M156FieldDecision(False, "SOURCE_EVIDENCE_UNVERIFIED", 0, 0)
+        return (
+            result.model_copy(update={"evidence": verified}),
+            M156FieldDecision(True, "SOURCE_EXPLICIT_ABSENCE_SUPPORTED", 0, 0),
+        )
     decision = audit_full_schema_candidate(
         field_id=result.field_id,
         proposed_value=result.value,
@@ -280,11 +287,15 @@ def choose_full_schema_replacement(
             baseline_evidence_locators=baseline_evidence_locators,
             proposed_evidence_locators=proposed_evidence_locators,
         )
-    proposed = audit_full_schema_candidate(
-        field_id=field_id,
-        proposed_value=proposed_value,
-        evidence_quotes=proposed_evidence_quotes,
-        candidate_text=candidate_text,
+    proposed = (
+        M156FieldDecision(True, "SOURCE_EXPLICIT_ABSENCE_SUPPORTED", 0, 0)
+        if proposed_state == "absent_explicitly" and proposed_evidence_quotes
+        else audit_full_schema_candidate(
+            field_id=field_id,
+            proposed_value=proposed_value,
+            evidence_quotes=proposed_evidence_quotes,
+            candidate_text=candidate_text,
+        )
     )
     baseline = (
         audit_full_schema_candidate(
@@ -296,10 +307,10 @@ def choose_full_schema_replacement(
         if baseline_state == "present"
         else None
     )
-    if proposed_state != "present" or not proposed.accepted:
+    if proposed_state not in {"present", "absent_explicitly"} or not proposed.accepted:
         return M156ReplacementDecision(
             "keep_baseline",
-            "PROPOSAL_NOT_PRESENT" if proposed_state != "present" else proposed.reason,
+            "PROPOSAL_NOT_SUPPORTED" if not proposed.accepted else proposed.reason,
             proposed,
             baseline,
         )

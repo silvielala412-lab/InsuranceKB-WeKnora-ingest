@@ -19,6 +19,18 @@ _SHORTCUT_MARKERS = ("等责任", "等情形", "等费用", "等服务", "详见
 _POSITIVE_TAG_MARKERS = ("可赔", "承保", "可保", "保障")
 _NEGATIVE_TAG_MARKERS = ("不可赔", "不赔", "不保", "除外", "不承担", "不予给付")
 _TAG_DIRECTION_MARKERS = (*_POSITIVE_TAG_MARKERS, *_NEGATIVE_TAG_MARKERS)
+_SPECIAL_TAG_SOURCE_MARKERS = (
+    "特别约定",
+    "特别承保",
+    "条件承保",
+    "加费承保",
+    "职业加费",
+    "除外承保",
+    "既往症",
+    "既往疾病",
+    "慢病",
+    "特定疾病",
+)
 
 _COMPONENTS: Mapping[str, tuple[tuple[str, tuple[str, ...]], ...]] = {
     "out_of_hospital_special_drug_coverage": (
@@ -285,6 +297,16 @@ def _tag_supported(item: str, quotes: Sequence[str]) -> bool:
     subject = _tag_subject(item)
     polarity = _subject_polarity(subject, quotes)
     if not subject or polarity is None:
+        return False
+    relevant = tuple(_normalized(quote) for quote in quotes if subject in _normalized(quote))
+    # Generic responsibility exclusions (for example suicide or war) are not
+    # product-specific special underwriting tags. Require an explicit special
+    # underwriting/exclusion marker in the same evidence as the subject.
+    if not any(
+        marker in quote
+        for quote in relevant
+        for marker in _SPECIAL_TAG_SOURCE_MARKERS
+    ):
         return False
     item_negative = any(marker in item for marker in _NEGATIVE_TAG_MARKERS)
     item_positive = any(marker in item for marker in _POSITIVE_TAG_MARKERS) and not item_negative

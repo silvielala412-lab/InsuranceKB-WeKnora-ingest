@@ -4,6 +4,8 @@ export interface V5FieldTable {
   readonly caption: string
   readonly columns: readonly string[]
   readonly rows: readonly (readonly string[])[]
+  readonly remainder?: string
+  readonly preamble?: string
 }
 
 function lines(value: string): string[] {
@@ -17,6 +19,48 @@ function lines(value: string): string[] {
 function splitCells(line: string): string[] {
   return line.replace(/(\d)\s+(年交|周岁|岁|万)/g, '$1$2')
     .split(/\s+/).map(cell => cell.trim()).filter(Boolean)
+}
+
+function splitMarkdownCells(line: string): string[] {
+  const trimmed = line.trim().replace(/^\|/, '').replace(/\|$/, '')
+  return trimmed.split('|').map(cell => cell.trim().replace(/\\\|/g, '|'))
+}
+
+function parseMarkdownTable(value: string): V5FieldTable | null {
+  const sourceLines = value.replace(/\r/g, '').split('\n')
+  for (let index = 0; index + 2 < sourceLines.length; index += 1) {
+    const header = sourceLines[index]?.trim() ?? ''
+    const separator = sourceLines[index + 1]?.trim() ?? ''
+    if (!header.includes('|') || !_isMarkdownSeparator(separator)) continue
+    const columns = splitMarkdownCells(header)
+    if (columns.length < 2 || columns.some(column => !column)) continue
+    const rows: string[][] = []
+    let lastRowIndex = index + 1
+    for (let rowIndex = index + 2; rowIndex < sourceLines.length; rowIndex += 1) {
+      const line = sourceLines[rowIndex] ?? ''
+      if (!line.includes('|') || !line.trim()) break
+      const cells = splitMarkdownCells(line)
+      if (cells.length !== columns.length) break
+      rows.push(cells)
+      lastRowIndex = rowIndex
+    }
+    if (rows.length === 0) continue
+    const preceding = sourceLines.slice(0, index)
+    const captionIndex = preceding.findLastIndex(line => Boolean(line.trim()))
+    return {
+      caption: captionIndex >= 0 ? preceding[captionIndex]?.trim() || '原文表格' : '原文表格',
+      preamble: preceding.slice(0, Math.max(0, captionIndex)).join('\n').trim(),
+      columns,
+      rows,
+      remainder: sourceLines.slice(lastRowIndex + 1).join('\n').trim(),
+    }
+  }
+  return null
+}
+
+function _isMarkdownSeparator(line: string): boolean {
+  const cells = splitMarkdownCells(line)
+  return cells.length >= 2 && cells.every(cell => /^:?-{3,}:?$/.test(cell))
 }
 
 function parseAgeTable(value: string): V5FieldTable | null {
@@ -48,6 +92,8 @@ function parseInvestigationTable(value: string): V5FieldTable | null {
 
 export function parseV5FieldTable(field: V5PreviewField): V5FieldTable | null {
   if (field.state !== 'present' || typeof field.value !== 'string') return null
+  const markdownTable = parseMarkdownTable(field.value)
+  if (markdownTable) return markdownTable
   if (field.field_id === 'entry_age_range') return parseAgeTable(field.value)
   if (field.field_id === 'underwriting_investigation_requirements') {
     return parseInvestigationTable(field.value)

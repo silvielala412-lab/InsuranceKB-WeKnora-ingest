@@ -221,6 +221,19 @@ def test_special_tag_admission_keeps_only_evidence_supported_items() -> None:
     assert tags == ("既往症不可赔",)
 
 
+def test_generic_responsibility_exclusion_is_not_a_special_coverage_tag() -> None:
+    decision = audit_business_priority_candidate(
+        field_id="special_coverage_and_exclusion_tags",
+        proposed_value=("自杀不可赔",),
+        evidence_quotes=("责任免除：被保险人自杀，本公司不承担保险责任。",),
+        candidate_text="【文档：保险条款.pdf｜页码：8】\n责任免除：被保险人自杀，本公司不承担保险责任。",
+        evidence_locators=("pdf:保险条款.pdf#page=8",),
+    )
+
+    assert decision.accepted is False
+    assert decision.reason == "SPECIAL_TAG_POLARITY_UNSUPPORTED"
+
+
 def test_service_table_expands_material_names_and_frequencies() -> None:
     table = (
         "服务场景 服务权益 服务次数\n"

@@ -5,3 +5,7 @@
 # acceptance/contract envelope tests.
 *.go text eol=lf
 cli/acceptance/testdata/**/*.json text eol=lf
+
+# Preserve uploaded original documents and preview snapshot byte-for-byte.
+dataset/product-originals/平安人寿产品文件/** -text
+dataset/local-preview-20261013/frontend-twelve.json -text

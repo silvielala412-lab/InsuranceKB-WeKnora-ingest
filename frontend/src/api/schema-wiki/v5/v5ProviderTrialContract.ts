@@ -131,7 +131,9 @@ const ATTEMPT_KEYS = [
   'response_model',
   'total_tokens',
 ] as const
-const MAX_PROVIDER_RUN_CALLS = 64
+// Cumulative preview receipts; this does not change provider execution budgets.
+const MAX_PROVIDER_RUN_CALLS = 128
+const MAX_PROVIDER_PRODUCT_ATTEMPTS = 12
 const MAX_PROVIDER_RUN_PRODUCTS = 32
 
 function invalid(): never {
@@ -276,7 +278,7 @@ function parseProduct(value: unknown): V5ProviderTrialProduct {
     || value.files.length < 1
     || !Array.isArray(value.attempts)
     || value.attempts.length < 1
-    || value.attempts.length > MAX_PROVIDER_RUN_CALLS
+    || value.attempts.length > MAX_PROVIDER_PRODUCT_ATTEMPTS
   ) invalid()
   const files = Object.freeze(value.files.map(file => {
     if (

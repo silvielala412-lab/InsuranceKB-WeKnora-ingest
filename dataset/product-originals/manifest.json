@@ -1,0 +1,3704 @@
+{
+  "snapshot_date": "2026-10-15",
+  "created_at_utc": "2026-10-15T11:45:27.043950+00:00",
+  "source_directory_name": "平安人寿产品文件",
+  "file_count": 739,
+  "total_bytes": 202837118,
+  "files": [
+    {
+      "path": "平安e生保（加享版）医疗保险/product_meta.json",
+      "size_bytes": 648,
+      "sha256": "a233ee78c081fb32f36c197822f948b7147fa25814c76e0648e50747eb45caa6"
+    },
+    {
+      "path": "平安e生保（加享版）医疗保险/产品说明书.pdf",
+      "size_bytes": 524839,
+      "sha256": "e61414533cb5edf41035a020c0f5a6128bf9134b61b789a2ae716d5b789ef4ff"
+    },
+    {
+      "path": "平安e生保（加享版）医疗保险/保险条款.pdf",
+      "size_bytes": 1714836,
+      "sha256": "b72df94a33b2e4a07908f2ffda52bcf1b839b547ef2c5e229313b3fe4551ac64"
+    },
+    {
+      "path": "平安e生保（加享版）医疗保险/费率表.pdf",
+      "size_bytes": 195107,
+      "sha256": "14410151d8ee6debc4a3c257bca743c70bf0d9fb6072c5c6d8ead00c663766d3"
+    },
+    {
+      "path": "平安e生保（尊享版）医疗保险/product_meta.json",
+      "size_bytes": 648,
+      "sha256": "0550999d9541722a38173ad25396878f0c9b3592dd590dd9999ad3f7d1b82979"
+    },
+    {
+      "path": "平安e生保（尊享版）医疗保险/产品说明书.pdf",
+      "size_bytes": 492101,
+      "sha256": "5e2aef32d319b5aca6d37268e99ee5252ea0c7a56885b1e4dfa1ebb0308e4279"
+    },
+    {
+      "path": "平安e生保（尊享版）医疗保险/保险条款.pdf",
+      "size_bytes": 1047811,
+      "sha256": "88b784c61f52a2e21a2a12f96ba5d73412de95e68a4453af03a27e8ab1245edc"
+    },
+    {
+      "path": "平安e生保（尊享版）医疗保险/费率表.pdf",
+      "size_bytes": 51961,
+      "sha256": "7b35fa3b0e1820860dafc2fec9858949d387f2aab19006d3d3e02b92e0bb75fb"
+    },
+    {
+      "path": "平安e生保（悦享版）医疗保险/E保险条款.pdf",
+      "size_bytes": 1375691,
+      "sha256": "9d93c137aac3520ade8438b898b6f6e1c687a007c64ca4bf719bad3d3c166d91"
+    },
+    {
+      "path": "平安e生保（悦享版）医疗保险/product_meta.json",
+      "size_bytes": 651,
+      "sha256": "40a5a885329a74597249ed286e70131dbe7e4602839c19f91d69b6fdd4d6c638"
+    },
+    {
+      "path": "平安e生保（悦享版）医疗保险/产品说明书.pdf",
+      "size_bytes": 301456,
+      "sha256": "658d3da18fd3cc9cb3e403cbaa7947a118c4d1e2d6da156a43881128695a0203"
+    },
+    {
+      "path": "平安e生保（悦享版）医疗保险/费率表.pdf",
+      "size_bytes": 101710,
+      "sha256": "e8fdc926f34e417b09ba5d927b3729a38bfb6ff5c9ed521b475e2785a6f81ce1"
+    },
+    {
+      "path": "平安e生保（惠享版）长期医疗保险（费率可调）/product_meta.json",
+      "size_bytes": 672,
+      "sha256": "9bdde7c27c56b9034c88cce1ff288b1681cf6e3986a338c5ed3a3db0793c3c1d"
+    },
+    {
+      "path": "平安e生保（惠享版）长期医疗保险（费率可调）/产品说明书.pdf",
+      "size_bytes": 395696,
+      "sha256": "3c7b24cd12e1c6bb04c714be511077f85fa6e5c820ed18dde3f025e9e71b320f"
+    },
+    {
+      "path": "平安e生保（惠享版）长期医疗保险（费率可调）/保险条款.pdf",
+      "size_bytes": 1332078,
+      "sha256": "7bfac182fe11866e9d4c6f2b970a3a56db79833476f51e83ddcafe127b4c9ce5"
+    },
+    {
+      "path": "平安e生保（惠享版）长期医疗保险（费率可调）/费率表.pdf",
+      "size_bytes": 181272,
+      "sha256": "fbc9adca68254427541afa594508f7b2e9c75d7c9b23b4804f9436a3a35a0f44"
+    },
+    {
+      "path": "平安e生保（颐享版）医疗保险/product_meta.json",
+      "size_bytes": 648,
+      "sha256": "0a08e54632bcb408c859fad3f095e3f1ded0f338315c6acea5196591b7e79d53"
+    },
+    {
+      "path": "平安e生保（颐享版）医疗保险/产品说明书.pdf",
+      "size_bytes": 552694,
+      "sha256": "2a09a4f228056a15f53a190e8dbbe5dd4f7d59b59d3d47c1ab5e7204ddfcb910"
+    },
+    {
+      "path": "平安e生保（颐享版）医疗保险/保险条款.pdf",
+      "size_bytes": 1829176,
+      "sha256": "2d810dc3af77d5d7c1844a83d3728e16f63b785d97a14443aad8bd37c65c85c0"
+    },
+    {
+      "path": "平安e生保（颐享版）医疗保险/费率表.pdf",
+      "size_bytes": 322613,
+      "sha256": "6f74d3d6c22b358de365c64ba802f328c5c5c58861440897a828bc832cc6c9ff"
+    },
+    {
+      "path": "平安一年期团体定期寿险/product_meta.json",
+      "size_bytes": 662,
+      "sha256": "6361bc5df8ae4605acdee1e7cfb2a34ef1f618c010e8b6f40997ca31b1155bc2"
+    },
+    {
+      "path": "平安一年期团体定期寿险/产品说明书.pdf",
+      "size_bytes": 190176,
+      "sha256": "194ff6fb63f7a63c3ef3f8b1ec7b9ce68c655f9a99ecaeca4e0696f751d37c00"
+    },
+    {
+      "path": "平安一年期团体定期寿险/保险条款.pdf",
+      "size_bytes": 377238,
+      "sha256": "675da07a190cd18a45c4cf1c98ea89114e3e5cd6eb5388c94582e66fcaabe874"
+    },
+    {
+      "path": "平安一年期团体定期寿险/费率表.pdf",
+      "size_bytes": 105736,
+      "sha256": "36900e35dd90afba2f5ee271cc6566ef789b4f058559e7b4e8e006a79f66ee9f"
+    },
+    {
+      "path": "平安个人重大疾病住院津贴医疗保险/product_meta.json",
+      "size_bytes": 677,
+      "sha256": "5dfaf6a036062bb91b47dbacc440cc09117291ecaac19d7be00914fad1f29cf9"
+    },
+    {
+      "path": "平安个人重大疾病住院津贴医疗保险/产品说明书.pdf",
+      "size_bytes": 210017,
+      "sha256": "0e0be41a1cda9a75662a0dc8b8dfdda3dceec4ff77aeaba2dbecb5a72089be3a"
+    },
+    {
+      "path": "平安个人重大疾病住院津贴医疗保险/保险条款.pdf",
+      "size_bytes": 572252,
+      "sha256": "d7e7bb2e51e3dbbc60f8773bf3816bd325783868431bd87232f34a7d3059e169"
+    },
+    {
+      "path": "平安个人重大疾病住院津贴医疗保险/费率表.pdf",
+      "size_bytes": 173748,
+      "sha256": "9fb0a2a8e7b9318e126e4247fa4013aea6d0100496ee6ebc95e9d62dcddcd215"
+    },
+    {
+      "path": "平安个人重大疾病保险/product_meta.json",
+      "size_bytes": 659,
+      "sha256": "c26c39d72186e6c13ebc351e9cf87b7f9598adcb58d7846936abcad9f880e228"
+    },
+    {
+      "path": "平安个人重大疾病保险/产品说明书.pdf",
+      "size_bytes": 181336,
+      "sha256": "ce551adb217da6f3b54600d7523888c848145f54c9fa5012a73c30b8996db6a3"
+    },
+    {
+      "path": "平安个人重大疾病保险/保险条款.pdf",
+      "size_bytes": 663215,
+      "sha256": "3964e686450e7b5bf332965f120397cda58ac55780b1b9ba68c37fc3dfe77d45"
+    },
+    {
+      "path": "平安个人重大疾病保险/费率表.pdf",
+      "size_bytes": 118757,
+      "sha256": "ac288709d7dc4be2984f550df68f063a0aebfdf533acd975fdce56693817d297"
+    },
+    {
+      "path": "平安个人重大疾病医疗保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "bf9f02bd08aa5e9372791b5eeea16437a8ace8c881a71227fc83d35ee6ea5fc3"
+    },
+    {
+      "path": "平安个人重大疾病医疗保险/产品说明书.pdf",
+      "size_bytes": 212815,
+      "sha256": "364a7478bcb41032472e033f3c1703aa636fc5d8a13416a95864b9b08edbc45f"
+    },
+    {
+      "path": "平安个人重大疾病医疗保险/保险条款.pdf",
+      "size_bytes": 675712,
+      "sha256": "a82beed364fced29f632908b4795ed90e196c45c8744e1f58dce96bd1001c383"
+    },
+    {
+      "path": "平安个人重大疾病医疗保险/费率表.pdf",
+      "size_bytes": 83044,
+      "sha256": "8b90502e42597e74ba44ed53c40dcc841c631c9fd6d2da747451e4a67e3714ee"
+    },
+    {
+      "path": "平安交通团体意外伤害保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "239a16af6971b09644cd096e96dd4ff0bdcbf0cdc1fcd80922880b7edeb01dd9"
+    },
+    {
+      "path": "平安交通团体意外伤害保险/产品说明书.pdf",
+      "size_bytes": 196814,
+      "sha256": "6d21a7dcbc2f75b4b2c282ef6c715a933ae82b1b4829ebb63d63d5ff1eb80165"
+    },
+    {
+      "path": "平安交通团体意外伤害保险/保险条款.pdf",
+      "size_bytes": 432429,
+      "sha256": "92a89008d5fdbdb512602e659c9666943b6db98560146ce1f4cd47b7b4807b4e"
+    },
+    {
+      "path": "平安交通团体意外伤害保险/费率表.pdf",
+      "size_bytes": 106081,
+      "sha256": "36329073a48cef1ece68164a5a24daa699f5950812a3a6385e2949caba320484"
+    },
+    {
+      "path": "平安交通团体意外医疗保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "2e63371c979ad9aa805d5041139f9bf39c7daf901b1892e9edc3d8cd070906a2"
+    },
+    {
+      "path": "平安交通团体意外医疗保险/产品说明书.pdf",
+      "size_bytes": 190028,
+      "sha256": "6db30d37d4890a4005a7a58e6f4c8835a9f7185a29719b228cf2f518e5eafa1e"
+    },
+    {
+      "path": "平安交通团体意外医疗保险/保险条款.pdf",
+      "size_bytes": 417487,
+      "sha256": "c60fa283460be2afcf765961d742e0790c215bca716e3e85be717f46499e31b3"
+    },
+    {
+      "path": "平安交通团体意外医疗保险/费率表.pdf",
+      "size_bytes": 85125,
+      "sha256": "577aff89ce53accfed673f1130067a256f4379ef74a78cf347a6e6a502b29026"
+    },
+    {
+      "path": "平安传染病津贴医疗保险/product_meta.json",
+      "size_bytes": 661,
+      "sha256": "65c813c8f1c6d2dc2aeb90b858dec7a5166a42972f9e0f17ad645efe422ce713"
+    },
+    {
+      "path": "平安传染病津贴医疗保险/产品说明书.pdf",
+      "size_bytes": 171515,
+      "sha256": "053e369cf299442dedc1d2689cda649bfa1efb4b0e8fb6a64273965009d8435d"
+    },
+    {
+      "path": "平安传染病津贴医疗保险/保险条款.pdf",
+      "size_bytes": 430883,
+      "sha256": "c7c49203759a1701d5771d3ccd22c6c4d65324412317534481201a6923aa5c59"
+    },
+    {
+      "path": "平安传染病津贴医疗保险/费率表.pdf",
+      "size_bytes": 101795,
+      "sha256": "8d030f0a32d9aacc903c7cb36c3d5fb2f57513ae8f981c899d678960452f3e84"
+    },
+    {
+      "path": "平安住院团体医疗保险/product_meta.json",
+      "size_bytes": 659,
+      "sha256": "8185c0215ed45752b80dfee69d1e9788426418f1ea7858a353ca5d88e78046a2"
+    },
+    {
+      "path": "平安住院团体医疗保险/产品说明书.pdf",
+      "size_bytes": 201358,
+      "sha256": "4780af4d0eb0e5d15cff3bc0a38da74203a7a0cbb222c7c80da99973d18cbeee"
+    },
+    {
+      "path": "平安住院团体医疗保险/保险条款.pdf",
+      "size_bytes": 452674,
+      "sha256": "6f18c321a498936ae4aac5231a5005c37ada79db2517892245061b61bd66d377"
+    },
+    {
+      "path": "平安住院团体医疗保险/费率表.pdf",
+      "size_bytes": 165675,
+      "sha256": "f7aab7cd57197992c8fd6e96d17cc3fcca6ba8f5b6322a79abf0eb1eff1ccdfe"
+    },
+    {
+      "path": "平安住院津贴医疗保险/product_meta.json",
+      "size_bytes": 659,
+      "sha256": "a98face5348fb8bec5d750bb14c9f40512e7ee351ec13d7f313b6fe84a5456ef"
+    },
+    {
+      "path": "平安住院津贴医疗保险/产品说明书.pdf",
+      "size_bytes": 204174,
+      "sha256": "736c9d6d0741da3f4e965e7520f28686690a4c418caeebec1a9236608dfe14cc"
+    },
+    {
+      "path": "平安住院津贴医疗保险/保险条款.pdf",
+      "size_bytes": 505896,
+      "sha256": "5a51fceb8527b44d09315d18d44e407e749a8549e8dd195408446543773191db"
+    },
+    {
+      "path": "平安住院津贴医疗保险/费率表.pdf",
+      "size_bytes": 79448,
+      "sha256": "c764274b9e0f7aa040ac858ae43ed2e31b2952da5fe9efd8f7acf8128b1a659c"
+    },
+    {
+      "path": "平安住院津贴团体医疗保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "cd40111bd272b6435742e0013a54301c9248769c8646f76bc4a6d38c1828e372"
+    },
+    {
+      "path": "平安住院津贴团体医疗保险/产品说明书.pdf",
+      "size_bytes": 184454,
+      "sha256": "010cbf7354a3469d51de94ab4ebe2f08c4115458b7596e0738202b766ee8cb84"
+    },
+    {
+      "path": "平安住院津贴团体医疗保险/保险条款.pdf",
+      "size_bytes": 409222,
+      "sha256": "e361a625abeec8741905fed8c49bf6544517494e1507639421e3068a5fe9c104"
+    },
+    {
+      "path": "平安住院津贴团体医疗保险/费率表.pdf",
+      "size_bytes": 142976,
+      "sha256": "d47df9401cf74e0e9bcbfa160c1e052182be36102be826443f60fb78f2ad6f94"
+    },
+    {
+      "path": "平安住院门诊急诊综合团体医疗保险/product_meta.json",
+      "size_bytes": 677,
+      "sha256": "a3648f83447a1fd62cc7c3373047187560170388840d9bb6e5482addcbbb2f81"
+    },
+    {
+      "path": "平安住院门诊急诊综合团体医疗保险/产品说明书.pdf",
+      "size_bytes": 202504,
+      "sha256": "e64c108c4aa7ac2f3312416070b04e734521b9ac6c4d0e4df4bb0e889ef13289"
+    },
+    {
+      "path": "平安住院门诊急诊综合团体医疗保险/保险条款.pdf",
+      "size_bytes": 438281,
+      "sha256": "5fa31493acfb9cf4d7ecf5cbf5efe8c43fb82411b985df8bfe67fea43a147a1e"
+    },
+    {
+      "path": "平安住院门诊急诊综合团体医疗保险/费率表.pdf",
+      "size_bytes": 102549,
+      "sha256": "d86d1ff4aaf600bc2d5ede94b9b5786d65124b4ffad0d0512868f9d6b6ac8a75"
+    },
+    {
+      "path": "平安住院（A款）医疗保险/product_meta.json",
+      "size_bytes": 663,
+      "sha256": "2a96b582d08f2312f71623eee2afadcbc073e4c587356323825623e72cb91b9a"
+    },
+    {
+      "path": "平安住院（A款）医疗保险/产品说明书.pdf",
+      "size_bytes": 202104,
+      "sha256": "b1966abe11bf5067fac0e8f764ec44b4c6647486705946611a8bd36dd672fcca"
+    },
+    {
+      "path": "平安住院（A款）医疗保险/保险条款.pdf",
+      "size_bytes": 449556,
+      "sha256": "ce391f9bb49a44245b7842501f1b4f050efe4e564adf80c907fe49158738bbf5"
+    },
+    {
+      "path": "平安住院（A款）医疗保险/费率表.pdf",
+      "size_bytes": 736467,
+      "sha256": "715b67025e4e080c3419dafac560ba09a465cd4403ee03185d1b4e986e6e25a8"
+    },
+    {
+      "path": "平安住院（B款）医疗保险/product_meta.json",
+      "size_bytes": 663,
+      "sha256": "e5704a88b381d9e205ed5a7142909359f97b2558409636c2db46c859c1657501"
+    },
+    {
+      "path": "平安住院（B款）医疗保险/产品说明书.pdf",
+      "size_bytes": 228987,
+      "sha256": "250cc33ea082a99c7445dc2103e17b06b39160c207bcf1fb49830842039be91a"
+    },
+    {
+      "path": "平安住院（B款）医疗保险/保险条款.pdf",
+      "size_bytes": 433313,
+      "sha256": "8e3112d81d016cde32c08b86c501155d5bb3723890e1d06df50f216e5b3f4956"
+    },
+    {
+      "path": "平安住院（B款）医疗保险/费率表.pdf",
+      "size_bytes": 433306,
+      "sha256": "c548c229e7e0be77eac3fbd751ba12074abaea9b37271a5072a3ca94c383a1e1"
+    },
+    {
+      "path": "平安保险金转换（2026）养老年金保险/product_meta.json",
+      "size_bytes": 688,
+      "sha256": "52baef131152ee31a9571e3d693d42494f43fe33561b411b36c59bd88baf9489"
+    },
+    {
+      "path": "平安保险金转换（2026）养老年金保险/产品说明书.pdf",
+      "size_bytes": 209290,
+      "sha256": "06a82f78a636662ea9a11706e03602850f54c25a4625bb6cf04b6e424dc678f9"
+    },
+    {
+      "path": "平安保险金转换（2026）养老年金保险/保险条款.pdf",
+      "size_bytes": 493898,
+      "sha256": "cbfd6175261070afbaf9761110f15fb28e50d0efdc16caa236465b37c1692c7e"
+    },
+    {
+      "path": "平安保险金转换（2026）养老年金保险/费率表.pdf",
+      "size_bytes": 109074,
+      "sha256": "109f23e95203f286076eb91cda87d68aff33c6703a0fcfddeee8e920433f46fb"
+    },
+    {
+      "path": "平安出境旅行急救医疗保险/product_meta.json",
+      "size_bytes": 664,
+      "sha256": "759bafb2ec27096734e3f2728032ba31920e103b95719da913ff10a7c3b89050"
+    },
+    {
+      "path": "平安出境旅行急救医疗保险/产品说明书.pdf",
+      "size_bytes": 208567,
+      "sha256": "0d5a96b281820c6b6e0e2477ae7d59c8c0ac247871f430e72097530fa6345396"
+    },
+    {
+      "path": "平安出境旅行急救医疗保险/保险条款.pdf",
+      "size_bytes": 429562,
+      "sha256": "a11c69909218528d27422d68a6c84d45f46ccccdfd32b0c633c23afff0154387"
+    },
+    {
+      "path": "平安出境旅行急救医疗保险/费率表.pdf",
+      "size_bytes": 70224,
+      "sha256": "29033847095987a6d0f3760a08ee25bcdf2be016439ebe325732601e79edee9f"
+    },
+    {
+      "path": "平安创享爱满分（2026）两全保险/product_meta.json",
+      "size_bytes": 685,
+      "sha256": "181ef07a2a478eb0fba0059beb57522a5664f970fc8c3b5064348ffb4e40563b"
+    },
+    {
+      "path": "平安创享爱满分（2026）两全保险/产品说明书.pdf",
+      "size_bytes": 239575,
+      "sha256": "93bd865b63fa968ac11e1f17ef34a97fd0b3facbaf7460a2dc557c15305815d0"
+    },
+    {
+      "path": "平安创享爱满分（2026）两全保险/保险条款.pdf",
+      "size_bytes": 503740,
+      "sha256": "600b6171eb2c202327dd7121916b96c689faf7be05fceb65d2d9e7f6ffec9efc"
+    },
+    {
+      "path": "平安创享爱满分（2026）两全保险/费率表.pdf",
+      "size_bytes": 125303,
+      "sha256": "2a3b3888de24ecc0631452ccdb49ccae1e3563b16dad478100eaeab371f15c3e"
+    },
+    {
+      "path": "平安创享盛世金越（尊享版26）终身寿险（分红型）/product_meta.json",
+      "size_bytes": 710,
+      "sha256": "02f2ff44cb5481852b3ea495f4822030cccd7ac42762433d2bc1df8460b071d0"
+    },
+    {
+      "path": "平安创享盛世金越（尊享版26）终身寿险（分红型）/产品说明书.pdf",
+      "size_bytes": 286928,
+      "sha256": "38720048d356a9c0ece11c8cf35f175d3bd98115ad76c39533e7610db1823c80"
+    },
+    {
+      "path": "平安创享盛世金越（尊享版26）终身寿险（分红型）/保险条款.pdf",
+      "size_bytes": 534850,
+      "sha256": "b2260a6162930fc01341ac988aa830116c6092efca079926556b3ce58d3718de"
+    },
+    {
+      "path": "平安创享盛世金越（尊享版26）终身寿险（分红型）/费率表.pdf",
+      "size_bytes": 125683,
+      "sha256": "ac99d646fe63e8256c65dc0c38513cd03fe7001f446ee7f1fdfd2beb6fb8ebbf"
+    },
+    {
+      "path": "平安创尊享安心百分百（2026）两全保险/product_meta.json",
+      "size_bytes": 694,
+      "sha256": "3efbedb4a9f329f20f302743e51a8690b77f38bbf4699224c2c5d2c61d0a40d4"
+    },
+    {
+      "path": "平安创尊享安心百分百（2026）两全保险/产品说明书.pdf",
+      "size_bytes": 248674,
+      "sha256": "3b013bef0013fb4a438ff38cd7e02dc90b0e77605ec22e5bb4f078618cada154"
+    },
+    {
+      "path": "平安创尊享安心百分百（2026）两全保险/保险条款.pdf",
+      "size_bytes": 716932,
+      "sha256": "2e94bffbb45a88d54fbede23b67fe6ea5490419ca13e3acd5cc2498ecb4446c3"
+    },
+    {
+      "path": "平安创尊享安心百分百（2026）两全保险/费率表.pdf",
+      "size_bytes": 103256,
+      "sha256": "0e692212574a78191b77394d4bfff6b5864a0fa20cc05095ab1f53fa5c2afb3c"
+    },
+    {
+      "path": "平安创御享金越（2026）终身寿险（分红型）/product_meta.json",
+      "size_bytes": 700,
+      "sha256": "13740326ce0fe4c96f0a3de084ff95d1e6fd837cc3e2ec5826609d8f38c1e621"
+    },
+    {
+      "path": "平安创御享金越（2026）终身寿险（分红型）/产品说明书.pdf",
+      "size_bytes": 427745,
+      "sha256": "59977d32afa7cd37df7f372f3cf870b27d9350051c972be88c2747c2ad6472d9"
+    },
+    {
+      "path": "平安创御享金越（2026）终身寿险（分红型）/保险条款.pdf",
+      "size_bytes": 535621,
+      "sha256": "ec46ae9d5fe9cd2bd41c152a09d80e96e2d3abc3517a91696060236ef7203ca4"
+    },
+    {
+      "path": "平安创御享金越（2026）终身寿险（分红型）/费率表.pdf",
+      "size_bytes": 124041,
+      "sha256": "9e5cc503480bd48855f2b456e18e83537a8e70682b885a82a10653df908bc353"
+    },
+    {
+      "path": "平安团体意外伤害保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "092259ae700d133951f0c4c2cbd039418b9a8e0781f7b75de2ac116354a603aa"
+    },
+    {
+      "path": "平安团体意外伤害保险/产品说明书.pdf",
+      "size_bytes": 285864,
+      "sha256": "ade2e76e768a63d58009c243ec53a7bbe222adc630b89736c0ab472dd8d537b7"
+    },
+    {
+      "path": "平安团体意外伤害保险/保险条款.pdf",
+      "size_bytes": 537006,
+      "sha256": "7d99cec61185030f0e79f3c7e775f44dd57de2dc597ba635668202989f828b8f"
+    },
+    {
+      "path": "平安团体意外伤害保险/费率表.pdf",
+      "size_bytes": 77078,
+      "sha256": "2ecaf4c5c7196d0e9dc90cdfa7d0f254f83b4f50875acb698babd3ee7e7255b5"
+    },
+    {
+      "path": "平安团体重大疾病保险/product_meta.json",
+      "size_bytes": 659,
+      "sha256": "1d0aaf237fafae84406181c27b9348efdb3016cfd744e93c29c76c136b0da893"
+    },
+    {
+      "path": "平安团体重大疾病保险/产品说明书.pdf",
+      "size_bytes": 188519,
+      "sha256": "b20b4165cfd7f0882411ef870d0dbb23697bf84cf7f9fe475903eb7347aa81be"
+    },
+    {
+      "path": "平安团体重大疾病保险/保险条款.pdf",
+      "size_bytes": 681253,
+      "sha256": "7f554059db26b70afb021181b28d396da00394939b32f6976ee4899ea3c98831"
+    },
+    {
+      "path": "平安团体重大疾病保险/费率表.pdf",
+      "size_bytes": 125274,
+      "sha256": "7ffacb89dcf95453ec4129b288ae3070b783c24d8116d0a8cee27b5fb0c6af1a"
+    },
+    {
+      "path": "平安女性安康团体疾病保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "5117c71f19df09d181125bdb059e07d30ab98b38158e605805d4ed070981ae0d"
+    },
+    {
+      "path": "平安女性安康团体疾病保险/产品说明书.pdf",
+      "size_bytes": 170671,
+      "sha256": "046ed939d37221ebb1b26d9b12b7858ba0ffc8ee191f041a75832a3808a23a5b"
+    },
+    {
+      "path": "平安女性安康团体疾病保险/保险条款.pdf",
+      "size_bytes": 428712,
+      "sha256": "43a4617d78c7315f879bebc641b84ea71c4d796730d0cde4e813cb234ae53897"
+    },
+    {
+      "path": "平安女性安康团体疾病保险/费率表.pdf",
+      "size_bytes": 75636,
+      "sha256": "7cfd8c3a5d453228a3bc10fd6aa41057f54289dfef1d26c167f6835087887996"
+    },
+    {
+      "path": "平安如意惠享（2026）年金保险/product_meta.json",
+      "size_bytes": 682,
+      "sha256": "e6479036eda20c0396fdf8f6b1e45114017cfb11a8191bbb5283d099ff8c8aba"
+    },
+    {
+      "path": "平安如意惠享（2026）年金保险/产品说明书.pdf",
+      "size_bytes": 200112,
+      "sha256": "e88128d0369970edfd128cffb2c1afb6ed029bf7e589007bf961801cbd23d560"
+    },
+    {
+      "path": "平安如意惠享（2026）年金保险/保险条款.pdf",
+      "size_bytes": 499837,
+      "sha256": "2a17f311ec247e7965869bc7476a5ff0ada3617ccd4f51c71c67de334a0a434e"
+    },
+    {
+      "path": "平安如意惠享（2026）年金保险/费率表.pdf",
+      "size_bytes": 137967,
+      "sha256": "0e0e8c08601b7c659efc7ba932d97d4032c581bb9c65aa103ca4993bc8b916c1"
+    },
+    {
+      "path": "平安学生住院医疗保险/product_meta.json",
+      "size_bytes": 658,
+      "sha256": "41b0cf27722880b2b51030794c32c25f50efa67040d8df364d977429eccc7b68"
+    },
+    {
+      "path": "平安学生住院医疗保险/产品说明书.pdf",
+      "size_bytes": 231211,
+      "sha256": "9242335941c2d4ef2e8e63b14a75a27fa76b093a316fe9ba0cf52507acb9e3e0"
+    },
+    {
+      "path": "平安学生住院医疗保险/保险条款.pdf",
+      "size_bytes": 436310,
+      "sha256": "71ae14d11f61ef720c9ccd292fd3ecd860b121078231a0155becb5183124be68"
+    },
+    {
+      "path": "平安学生住院医疗保险/费率表.pdf",
+      "size_bytes": 675373,
+      "sha256": "69673a063208c6e30e4ef17e22ce4d73314838b81789bbb1593cec7711197b22"
+    },
+    {
+      "path": "平安学生幼儿住院（A款）医疗保险/product_meta.json",
+      "size_bytes": 675,
+      "sha256": "f8fe8a0e8e07348fbb5a52dbf74eb5a44bcc1c2c8e3b67afc472d4bf93d72aa9"
+    },
+    {
+      "path": "平安学生幼儿住院（A款）医疗保险/产品说明书.pdf",
+      "size_bytes": 209500,
+      "sha256": "951ad852939b28cbe99ff57d96b078f4ef256436ebb7f3deb9b7b62fb8bb3f1c"
+    },
+    {
+      "path": "平安学生幼儿住院（A款）医疗保险/保险条款.pdf",
+      "size_bytes": 441554,
+      "sha256": "3bc9a43e4ce93e2bdab3716e759a4bba0b5e2808c10bccc1ebb0775d39f3dc34"
+    },
+    {
+      "path": "平安学生幼儿住院（A款）医疗保险/费率表.pdf",
+      "size_bytes": 320018,
+      "sha256": "952e190935f30ef05cc469a49a1a7aa2441606893ff4f8d4d0c8449ff97c251a"
+    },
+    {
+      "path": "平安学生幼儿住院（B款）医疗保险/product_meta.json",
+      "size_bytes": 675,
+      "sha256": "aa1242f42e635774faa8b3305ba95c34bbc005651750c41b0e44b1667ea771a6"
+    },
+    {
+      "path": "平安学生幼儿住院（B款）医疗保险/产品说明书.pdf",
+      "size_bytes": 207561,
+      "sha256": "80eaf2bf9f8fdb5edbc56db03132dbbe3ff698206dfa888842c7d22acba0f351"
+    },
+    {
+      "path": "平安学生幼儿住院（B款）医疗保险/保险条款.pdf",
+      "size_bytes": 438899,
+      "sha256": "4d79948818fdb613dba2835756f4d343ad759c3602f78c3a196c56b7031095cb"
+    },
+    {
+      "path": "平安学生幼儿住院（B款）医疗保险/费率表.pdf",
+      "size_bytes": 181534,
+      "sha256": "d83e0860871ee0f19beb18cfc2f3bad9dc2b541f18145ca5f985e8493e2b11ea"
+    },
+    {
+      "path": "平安学生幼儿门诊急诊医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "ad8012c0b1f7e6c5d3be9acc25801f4c70213abc0b7d911380dbb25484934ce7"
+    },
+    {
+      "path": "平安学生幼儿门诊急诊医疗保险/产品说明书.pdf",
+      "size_bytes": 208726,
+      "sha256": "5a1e58f9b3fe638034329c6a373d15cb5ed4e85cb12196285791f7d0d4e447a7"
+    },
+    {
+      "path": "平安学生幼儿门诊急诊医疗保险/保险条款.pdf",
+      "size_bytes": 440658,
+      "sha256": "e2bf7d36c4852199b9c6c9919adcc390cd2f45b75adb0ae8605ff68b75a3daf6"
+    },
+    {
+      "path": "平安学生幼儿门诊急诊医疗保险/费率表.pdf",
+      "size_bytes": 150892,
+      "sha256": "48151024618f1cf580385e2f99ecc8c3a1799148f86b0a55a05bcf148fb2ab9e"
+    },
+    {
+      "path": "平安守护百分百（2026）两全保险/product_meta.json",
+      "size_bytes": 685,
+      "sha256": "e6f62472a211d408d02361e29117af0807a3d2c26c7277393b5b0d4827fd30cb"
+    },
+    {
+      "path": "平安守护百分百（2026）两全保险/产品说明书.pdf",
+      "size_bytes": 354102,
+      "sha256": "d4c9611b7a0b0f59e9b37aef6ff0e5d12d42b00ba20daff670630f2d04e5c08a"
+    },
+    {
+      "path": "平安守护百分百（2026）两全保险/保险条款.pdf",
+      "size_bytes": 476226,
+      "sha256": "829346499a67156e77e2778a4c5542e88456f8918beda055162f85ab3a30d007"
+    },
+    {
+      "path": "平安守护百分百（2026）两全保险/费率表.pdf",
+      "size_bytes": 168159,
+      "sha256": "9ea421ad68d443e5e6572b7c2c91fcd2302ab18103a7b85f733c0ea29439ea19"
+    },
+    {
+      "path": "平安安佑福重大疾病保险/product_meta.json",
+      "size_bytes": 675,
+      "sha256": "9dd6423fb41f5687a69c8169059c3f27dc744dfdedaa109bcdfda059d65f59a7"
+    },
+    {
+      "path": "平安安佑福重大疾病保险/产品说明书.pdf",
+      "size_bytes": 186638,
+      "sha256": "e1b6f07efe217356f758baa64d408ad752eab7ae028ca16c04876dc276832f65"
+    },
+    {
+      "path": "平安安佑福重大疾病保险/保险条款.pdf",
+      "size_bytes": 1077307,
+      "sha256": "6fb2fc56f7e2cccc1ca36e3be507a22cb07c4fd4d2d19e677b8fd12673e61211"
+    },
+    {
+      "path": "平安安佑福重大疾病保险/费率表.pdf",
+      "size_bytes": 106347,
+      "sha256": "62b7c75958120effcba98adc71e6236f18728d900a05f312efc405f8be1aa5b8"
+    },
+    {
+      "path": "平安安佑福（全能版）重大疾病保险/product_meta.json",
+      "size_bytes": 690,
+      "sha256": "6842f82ada88bc4780a227633a96bbff793411875068898a99e65b7f7486aac6"
+    },
+    {
+      "path": "平安安佑福（全能版）重大疾病保险/产品说明书.pdf",
+      "size_bytes": 209004,
+      "sha256": "1c3e868b8d2acbf018087af5e345f70f0a934f94e75c2dc5a09fd9c41190b933"
+    },
+    {
+      "path": "平安安佑福（全能版）重大疾病保险/保险条款.pdf",
+      "size_bytes": 1180305,
+      "sha256": "d68c2d3f88af277b392d4c8f3f8665620b9873a31d8411ce5e1763b8e129d474"
+    },
+    {
+      "path": "平安安佑福（全能版）重大疾病保险/费率表.pdf",
+      "size_bytes": 109263,
+      "sha256": "600e95faf04a8268c90a2a0d08448c140b8a323f6e24bccfce186d96e0c9aa52"
+    },
+    {
+      "path": "平安安佑福（惠享版）定期重大疾病保险/product_meta.json",
+      "size_bytes": 696,
+      "sha256": "da2ac9276e61382fe4d35526bc5913cfc97bec6e63ca66a74b8a98c607be0e93"
+    },
+    {
+      "path": "平安安佑福（惠享版）定期重大疾病保险/产品说明书.pdf",
+      "size_bytes": 205427,
+      "sha256": "0ef210f6b5d9a6b640268f20272d09dd8fbf9b7afe204d9df938e3d11d4c2691"
+    },
+    {
+      "path": "平安安佑福（惠享版）定期重大疾病保险/保险条款.pdf",
+      "size_bytes": 1145719,
+      "sha256": "2230e4ff25b21348431caf21edb9af8e8bb5f016423af3266d03014e51780856"
+    },
+    {
+      "path": "平安安佑福（惠享版）定期重大疾病保险/费率表.pdf",
+      "size_bytes": 122564,
+      "sha256": "31928dffad338d2373ccf93d04b7001a8db6495edb516b647dbd47ef179fc31b"
+    },
+    {
+      "path": "平安安医保（尊享易核版）医疗保险/product_meta.json",
+      "size_bytes": 658,
+      "sha256": "2680b254563cf52e46eab3428d85d1e4c0078216960bd28873ece410cec0a923"
+    },
+    {
+      "path": "平安安医保（尊享易核版）医疗保险/产品说明书.pdf",
+      "size_bytes": 363615,
+      "sha256": "79d135d34b25bc053cdf8841009e4d83148728d9ba323435e3c818252239eab6"
+    },
+    {
+      "path": "平安安医保（尊享易核版）医疗保险/保险条款.pdf",
+      "size_bytes": 1380324,
+      "sha256": "acb3b3043d60cd5f07c37dc22f15950aa0778010a1719cf03c984dcbaf242cb6"
+    },
+    {
+      "path": "平安安医保（尊享易核版）医疗保险/费率表.pdf",
+      "size_bytes": 130108,
+      "sha256": "f9bdb322aa8c5aa6808f1822c927f18cddd9a81d6b1eb52b154e18319d1852a9"
+    },
+    {
+      "path": "平安安医保（尊享版）医疗保险/product_meta.json",
+      "size_bytes": 653,
+      "sha256": "a59ed0ab1665110153e66328d562325d8cd3a0a0ec22bb4f664736bbf4fe3610"
+    },
+    {
+      "path": "平安安医保（尊享版）医疗保险/产品说明书.pdf",
+      "size_bytes": 331661,
+      "sha256": "ad3b18a4b15944f8f1f24447a929c9e557a1f57008823211e9dce39360ba7e3d"
+    },
+    {
+      "path": "平安安医保（尊享版）医疗保险/保险条款.pdf",
+      "size_bytes": 1488054,
+      "sha256": "68c90d63977ff287fa30fd7b6ab31460514514112b2d306366c5f26e97caeb7e"
+    },
+    {
+      "path": "平安安医保（尊享版）医疗保险/费率表.pdf",
+      "size_bytes": 119828,
+      "sha256": "3e85d4727f3486342803dfba32c3cdf389e6a60079a91e81a71a42f694d28181"
+    },
+    {
+      "path": "平安安医保（易核26）医疗保险/product_meta.json",
+      "size_bytes": 651,
+      "sha256": "906a0001a107192e1f187532d25896d3f7b8b741b6e693a1646fd41306df4d32"
+    },
+    {
+      "path": "平安安医保（易核26）医疗保险/产品说明书.pdf",
+      "size_bytes": 373617,
+      "sha256": "845e9e23659968aebf825df7a458c02af9988181e1edf9927be3a1b113df27dd"
+    },
+    {
+      "path": "平安安医保（易核26）医疗保险/保险条款.pdf",
+      "size_bytes": 1320085,
+      "sha256": "cb5a4cb17cb40a25ab9de8e51856a325d1bb5fd5f5db3cce722e36ab7c40b7b7"
+    },
+    {
+      "path": "平安安医保（易核26）医疗保险/费率表.pdf",
+      "size_bytes": 128438,
+      "sha256": "bd1a3f791fd2629013b28258d4b72d7601c755b1fbe639df799a969ed61bf08e"
+    },
+    {
+      "path": "平安安医保（星耀版）医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "f08b0fb63421b63120058a0a7b29c8f7af6dea43917c53b7efd7c14962e54e6e"
+    },
+    {
+      "path": "平安安医保（星耀版）医疗保险/产品说明书.pdf",
+      "size_bytes": 322999,
+      "sha256": "d0f0a19232c6ed097eeb27fa6dc5ec6434a0128ab99b6c3dcb911aa89f0bb01d"
+    },
+    {
+      "path": "平安安医保（星耀版）医疗保险/保险条款.pdf",
+      "size_bytes": 1334149,
+      "sha256": "85e18de2d8131929b7f56c0946eb85e7ee4a0ac4c7f7ef209334b9be8ab0d208"
+    },
+    {
+      "path": "平安安医保（星耀版）医疗保险/费率表.pdf",
+      "size_bytes": 119855,
+      "sha256": "79458038cd75630e10a29b21f9ff29d13216500bd9ef2f60d049d7335a1d2122"
+    },
+    {
+      "path": "平安安医保（畅享版）医疗保险（互联网）/product_meta.json",
+      "size_bytes": 653,
+      "sha256": "9f59f9f6974b596b3c09bf4183c02b3746f146e2d65f05a202930f8d9d65d96f"
+    },
+    {
+      "path": "平安安医保（畅享版）医疗保险（互联网）/产品说明书.pdf",
+      "size_bytes": 279070,
+      "sha256": "3a92ef22d24001dcb11c30ec1032891e8b7c2854e9a35186a4968fa8b8faa11f"
+    },
+    {
+      "path": "平安安医保（畅享版）医疗保险（互联网）/保险条款.pdf",
+      "size_bytes": 1338809,
+      "sha256": "67db85df6392c6f96aec6c4047df394aa8ad301857b944cd4c5618dee8d0887a"
+    },
+    {
+      "path": "平安安医保（畅享版）医疗保险（互联网）/费率表.pdf",
+      "size_bytes": 127467,
+      "sha256": "f58c1f9f48e52da23fdcd7d6ad011191b4410700d10dfbaecffc91f02b65e84c"
+    },
+    {
+      "path": "平安安心百分百（智享版A）两全保险/product_meta.json",
+      "size_bytes": 690,
+      "sha256": "91795c16a98ead6b4c793e6385eb34691d85c7775320d93ee34af32b2d5551ed"
+    },
+    {
+      "path": "平安安心百分百（智享版A）两全保险/产品说明书.pdf",
+      "size_bytes": 232170,
+      "sha256": "3bd0ed399e4ce36de402d4eb63761e8637fe34857b28d8ecc4b2f54f76fa6cdd"
+    },
+    {
+      "path": "平安安心百分百（智享版A）两全保险/保险条款.pdf",
+      "size_bytes": 780028,
+      "sha256": "b99c6c06b190e3bfbf4c44c7c06e0d8091de414a9de010117902412cbb86c1bf"
+    },
+    {
+      "path": "平安安心百分百（智享版A）两全保险/费率表.pdf",
+      "size_bytes": 164667,
+      "sha256": "df15facf4cbc7f6020c4840c8034386e3ea96ec3f2891c8c6fcccc48b9b0c976"
+    },
+    {
+      "path": "平安安盈年金保险（分红型）/product_meta.json",
+      "size_bytes": 666,
+      "sha256": "7c3e5a06eada7d9662630e3e074e98169aa02e8a2d93c4b1dea5918b49e9fa99"
+    },
+    {
+      "path": "平安安盈年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 637454,
+      "sha256": "3959039320732d97ad21a460b81f8bb6be3072d1614c86525122a0b812074269"
+    },
+    {
+      "path": "平安安盈年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 456641,
+      "sha256": "961dd18fd66be3be655e118ba27ad017f4d9d81d6e96f62a95e296a447c5104b"
+    },
+    {
+      "path": "平安安盈年金保险（分红型）/费率表.pdf",
+      "size_bytes": 110387,
+      "sha256": "cfd6f6936ce8103227df8ed1129549c5fa7c908a3e515a9330759b179e0dc6d7"
+    },
+    {
+      "path": "平安安颐尊享年金保险（分红型）/product_meta.json",
+      "size_bytes": 656,
+      "sha256": "85bb0b21c011d5cf2fd69f90e4148c5f234e693f271fef3f5f724377c9bb5234"
+    },
+    {
+      "path": "平安安颐尊享年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 287507,
+      "sha256": "32fe9ae8cb16b5f3e95d2c2cd55e69315e4658cfb3b1bd810c8c47763fb75b05"
+    },
+    {
+      "path": "平安安颐尊享年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 531223,
+      "sha256": "7c48ce0afffd9747ed59a1618d1d62ee96e5512117bda41dacd3ca4ff60a16ed"
+    },
+    {
+      "path": "平安安颐尊享年金保险（分红型）/费率表.pdf",
+      "size_bytes": 939975,
+      "sha256": "0e168ba5850a161d6d95ab23c53f6dfaf35f131c3e3acc92d20372d7d0c5ec54"
+    },
+    {
+      "path": "平安尊享安心百分百（2026）两全保险/product_meta.json",
+      "size_bytes": 691,
+      "sha256": "1b84201d935cbcdbd483393845c884e841e78d9ebc391b2263c35b894be6ce45"
+    },
+    {
+      "path": "平安尊享安心百分百（2026）两全保险/产品说明书.pdf",
+      "size_bytes": 238212,
+      "sha256": "8da9901c211730addf965d70bdbc79bb12eeff0524670b6f132f8d2205a79b3b"
+    },
+    {
+      "path": "平安尊享安心百分百（2026）两全保险/保险条款.pdf",
+      "size_bytes": 717162,
+      "sha256": "fe21637ba2fe7c5e91315091326ee67f0ff6df4316c89dd5dc7bc5b08b3d0caf"
+    },
+    {
+      "path": "平安尊享安心百分百（2026）两全保险/费率表.pdf",
+      "size_bytes": 99628,
+      "sha256": "baff379c2eebc846fa6fa4319b0411dd082ea885cc7fed274ad82190fb9885c0"
+    },
+    {
+      "path": "平安尊享盈年年金保险（分红型）/product_meta.json",
+      "size_bytes": 672,
+      "sha256": "2140293207124bcac1fd76272faa1557cffa8cbafee98b7b43109bd9305453a9"
+    },
+    {
+      "path": "平安尊享盈年年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 794775,
+      "sha256": "af745851ec5bb07a922fb93385a32c492090683d8bcc0cb664fdac1a822542fe"
+    },
+    {
+      "path": "平安尊享盈年年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 472188,
+      "sha256": "ad6b1b01d20598a6e2920914c61960a20d5f1fcda8d5b84a9bfe85be442f6d37"
+    },
+    {
+      "path": "平安尊享盈年年金保险（分红型）/费率表.pdf",
+      "size_bytes": 158190,
+      "sha256": "799468a08d19947eb6c2c6319a4f522f115a90594e255eef326881eb67a5e561"
+    },
+    {
+      "path": "平安广东学生幼儿综合医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "f4817fb1a4099d539bd97d3672e5af447a90a26ed52f1fcb33d30d710cbedee3"
+    },
+    {
+      "path": "平安广东学生幼儿综合医疗保险/产品说明书.pdf",
+      "size_bytes": 209377,
+      "sha256": "5d6a79cea854af281ed61d6c29541b952b09ecceaf3818996eb74a53ff1bd5de"
+    },
+    {
+      "path": "平安广东学生幼儿综合医疗保险/保险条款.pdf",
+      "size_bytes": 571635,
+      "sha256": "3008be2cd556269c7b22f83d9ea5a0ad83d0d3c4145d3bd1569aabad67789373"
+    },
+    {
+      "path": "平安广东学生幼儿综合医疗保险/费率表.pdf",
+      "size_bytes": 121344,
+      "sha256": "7d9b5f74b5fbb7b11cee43064ae09687198e51cf84f1385ed8e3dd4707557e1d"
+    },
+    {
+      "path": "平安广西学生综合健康医疗保险/product_meta.json",
+      "size_bytes": 670,
+      "sha256": "a98fa15b8ae4ee25f140e80d9cf43e82bbc42c2850031e90678f6b268cb6578a"
+    },
+    {
+      "path": "平安广西学生综合健康医疗保险/产品说明书.pdf",
+      "size_bytes": 199914,
+      "sha256": "cc69ba4ac2136e8cbd90e2d8be377245a1a9f8ee73fba2257f8869165c6a95a8"
+    },
+    {
+      "path": "平安广西学生综合健康医疗保险/保险条款.pdf",
+      "size_bytes": 434481,
+      "sha256": "bd376a9053b7caa12bd9e129e9afb0f33ea789c9f8908e60e331a41f68d6664c"
+    },
+    {
+      "path": "平安广西学生综合健康医疗保险/费率表.pdf",
+      "size_bytes": 68484,
+      "sha256": "a852e736b4ebeae28f9c391c490e27e0255a0ab3161078fc599093525ced404e"
+    },
+    {
+      "path": "平安御享一生终身寿险（分红型）/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "12d6cfb99dfaa9ed3eab4959cccd1d07cfb7aa807615faa7fd491fc57c97c80c"
+    },
+    {
+      "path": "平安御享一生终身寿险（分红型）/产品说明书.pdf",
+      "size_bytes": 458981,
+      "sha256": "dcbc2402b7d1e208519e26c66ef23b7ee440fd4e9850a4bbb3601d6cf43ecd33"
+    },
+    {
+      "path": "平安御享一生终身寿险（分红型）/保险条款.pdf",
+      "size_bytes": 475260,
+      "sha256": "ac70f30f0725e689f127284742d2d9cdea0f2f456f4b6e1085cd2afa88ffc175"
+    },
+    {
+      "path": "平安御享一生终身寿险（分红型）/费率表.pdf",
+      "size_bytes": 1733585,
+      "sha256": "61cfa276fb06d42a4f89ff4d6ba54649a83d6e763aa49922e5c69471a212643b"
+    },
+    {
+      "path": "平安御享金越年金保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "9698af0ed361ad973ec393a400bc7a335ab4649519bb38118e0f4a964b7753f7"
+    },
+    {
+      "path": "平安御享金越年金保险/产品说明书.pdf",
+      "size_bytes": 245753,
+      "sha256": "b24916ce3b5637ae2515e355df964768a6765a0a264452125be19f2d32e727ef"
+    },
+    {
+      "path": "平安御享金越年金保险/保险条款.pdf",
+      "size_bytes": 481718,
+      "sha256": "9997af68480ad4d4830c1901030d64cb917dad40df8b42c42b5683d1a3550a35"
+    },
+    {
+      "path": "平安御享金越年金保险/费率表.pdf",
+      "size_bytes": 2618666,
+      "sha256": "b834d0f4e35637adde6b90a3bf77b8836bd27f93e983ac8f22cca7a4cfc3b88d"
+    },
+    {
+      "path": "平安御享金越年金保险（分红型）/product_meta.json",
+      "size_bytes": 692,
+      "sha256": "26eab38202f4828ba676183173573dcb089cd958cb97779d331a847413779846"
+    },
+    {
+      "path": "平安御享金越年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 280240,
+      "sha256": "f019399c691fadcdf91b188174a4d42d465d2acc9f0501a47e317a2280190ada"
+    },
+    {
+      "path": "平安御享金越年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 501721,
+      "sha256": "965111a951915ae12028557cb3a1a70eb72ca9aad0c959ec7b8d2639c540917e"
+    },
+    {
+      "path": "平安御享金越年金保险（分红型）/费率表.pdf",
+      "size_bytes": 2421163,
+      "sha256": "af29969ff51eeffe54e60a3689105b03b3a13f2e54d5abcc6feacf36c2b86332"
+    },
+    {
+      "path": "平安御享金越（2026）终身寿险（分红型）/product_meta.json",
+      "size_bytes": 703,
+      "sha256": "60d2dd0220512a1d194ae33c53b32d573fa0e8a61992c24d3aaa820d7cae9889"
+    },
+    {
+      "path": "平安御享金越（2026）终身寿险（分红型）/产品说明书.pdf",
+      "size_bytes": 286798,
+      "sha256": "c5d59185c8507e7c237381c8e04411782c954d24db3fb7f2dfc6f2f5f4c68861"
+    },
+    {
+      "path": "平安御享金越（2026）终身寿险（分红型）/保险条款.pdf",
+      "size_bytes": 535656,
+      "sha256": "7d5706efecf56d2192b79f1ae9943585312c3845120dc7cb0a2f17485c7c7549"
+    },
+    {
+      "path": "平安御享金越（2026）终身寿险（分红型）/费率表.pdf",
+      "size_bytes": 72816,
+      "sha256": "4268a88cf055dc3645d282c9e2ea51e9847d8a574b9455a23897646ce417bf8a"
+    },
+    {
+      "path": "平安恶性肿瘤及原位癌医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "1a08aa79a9a1edce1ce11e41ab7d4b5a3c3615b55c5588857016359f7a2d9739"
+    },
+    {
+      "path": "平安恶性肿瘤及原位癌医疗保险/产品说明书.pdf",
+      "size_bytes": 241263,
+      "sha256": "9860167c0bf40a1b16f1a979626ae696384ff41a3a7a93b38422a44a7c825f95"
+    },
+    {
+      "path": "平安恶性肿瘤及原位癌医疗保险/保险条款.pdf",
+      "size_bytes": 505856,
+      "sha256": "ecfbbaa641d68e3faa04d3baf1962839868eb251fef77eda2313549a5a88824d"
+    },
+    {
+      "path": "平安恶性肿瘤及原位癌医疗保险/费率表.pdf",
+      "size_bytes": 98892,
+      "sha256": "3c7e11d49f28561f7c947b607c220164e0bc30f8e03f75a9751f261c98130f1e"
+    },
+    {
+      "path": "平安意外（A款）医疗保险/product_meta.json",
+      "size_bytes": 663,
+      "sha256": "1b7533d64918a52b86d6cff8bafd58df809e09c015b7b67fac26b90e7fd8f4ee"
+    },
+    {
+      "path": "平安意外（A款）医疗保险/产品说明书.pdf",
+      "size_bytes": 199166,
+      "sha256": "db20fca9b277cc213d7b028c63afdee0b75c707def3b67307d3e8ac79b1318e2"
+    },
+    {
+      "path": "平安意外（A款）医疗保险/保险条款.pdf",
+      "size_bytes": 450499,
+      "sha256": "18c8baee53c3c5fa380f5aca621a8e3bbd6c5cb1030e594d200e8602459f8d96"
+    },
+    {
+      "path": "平安意外（A款）医疗保险/费率表.pdf",
+      "size_bytes": 185433,
+      "sha256": "e43c6a7a0f9a1f713b5b629dad330e7234dd25956f093d34627011e756dce164"
+    },
+    {
+      "path": "平安意外（B款）医疗保险/product_meta.json",
+      "size_bytes": 663,
+      "sha256": "b962e906517cb01c4631e15cad5f54da74cdc99d4acf2ee590263f38fde47804"
+    },
+    {
+      "path": "平安意外（B款）医疗保险/产品说明书.pdf",
+      "size_bytes": 216218,
+      "sha256": "cf6ad1a088aade8e8c81dc1b706b49123555baa5d886bdbe970bfdeaf6b692ef"
+    },
+    {
+      "path": "平安意外（B款）医疗保险/保险条款.pdf",
+      "size_bytes": 458569,
+      "sha256": "6ac2a1848d1d2c6695b3192bcbeebc0d2f996ebfba73bcbe0a17ab3bf877a0ec"
+    },
+    {
+      "path": "平安意外（B款）医疗保险/费率表.pdf",
+      "size_bytes": 279347,
+      "sha256": "7bd861df8b60fc7c0acd7892fb0bb657971a72ed34d0910396743259a70020ef"
+    },
+    {
+      "path": "平安招财宝（2026）终身寿险（万能型）/product_meta.json",
+      "size_bytes": 624,
+      "sha256": "b1fc8b282a9c74fa5b234e72b7f8050694c591b582e4aab21a5caa7516e17f5f"
+    },
+    {
+      "path": "平安招财宝（2026）终身寿险（万能型）/产品说明书.pdf",
+      "size_bytes": 231177,
+      "sha256": "9b76c3d32039470754c5f7284f29a4cd767da0621625d33f5ab5ae153ad95755"
+    },
+    {
+      "path": "平安招财宝（2026）终身寿险（万能型）/保险条款.pdf",
+      "size_bytes": 546854,
+      "sha256": "5cd9610d011192ae055e8e6cb8067fab6e0ba71fe4fb17c3f36e7092ead80720"
+    },
+    {
+      "path": "平安招财宝（欣享版）终身寿险（万能型）/product_meta.json",
+      "size_bytes": 659,
+      "sha256": "135159860d216d6bbfcaa1ad24ec530d298adbeae2884c069d778875eba50265"
+    },
+    {
+      "path": "平安招财宝（欣享版）终身寿险（万能型）/产品说明书.pdf",
+      "size_bytes": 478548,
+      "sha256": "ac466939939099e8785f836eb1b1c80945ae94b03b6682286edf0b4a5494970c"
+    },
+    {
+      "path": "平安招财宝（欣享版）终身寿险（万能型）/保险条款.pdf",
+      "size_bytes": 488528,
+      "sha256": "221124e12642e7dd5a37b7210db21dafb8f02c9ae67e9d4fd2a04660052fe68c"
+    },
+    {
+      "path": "平安招财宝（欣享版）终身寿险（万能型）/费率表.pdf",
+      "size_bytes": 87334,
+      "sha256": "0a76f6c06d5b9e66eb0c5029e3147a43d86226d6e5c4a39fc6b5640b23c3ae7e"
+    },
+    {
+      "path": "平安旅行团体意外伤害保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "d315d252b0b5da68ac33c43b5cc372e35a5c04d8cf8034b33ec7dc11bd8cf433"
+    },
+    {
+      "path": "平安旅行团体意外伤害保险/产品说明书.pdf",
+      "size_bytes": 209611,
+      "sha256": "3d1f0bda3be23cd600e914d93cc3e6ea44dcf6ae2b8d00ff02adb273cbb8c201"
+    },
+    {
+      "path": "平安旅行团体意外伤害保险/保险条款.pdf",
+      "size_bytes": 444561,
+      "sha256": "e8aabd3275aa2c9d1fc793219b6abdb4a568a3396b36cc879629e5cd7a2666ef"
+    },
+    {
+      "path": "平安旅行团体意外伤害保险/费率表.pdf",
+      "size_bytes": 65317,
+      "sha256": "2c88d403712b729f63517f3a06f6006515de3e34f1cd01200936d9468d439c38"
+    },
+    {
+      "path": "平安旅行意外伤害保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "ee7383d69c8abf96f7a11966178a0a4f6f4b2b5d49a7885cfdd757b153b8f6f3"
+    },
+    {
+      "path": "平安旅行意外伤害保险/产品说明书.pdf",
+      "size_bytes": 188618,
+      "sha256": "e44b1e44359a0ca97e3ae04f50616963ecbe9733ec3102e46ad05b1f596e923e"
+    },
+    {
+      "path": "平安旅行意外伤害保险/保险条款.pdf",
+      "size_bytes": 404079,
+      "sha256": "01f64cca0680836b11631e29d12da6645971e791cba3b4b5ff350642312dd231"
+    },
+    {
+      "path": "平安旅行意外伤害保险/费率表.pdf",
+      "size_bytes": 57314,
+      "sha256": "d1db7192af1f91db471f9537deb1417c6cc20c905d79264f169e9c77937d50b5"
+    },
+    {
+      "path": "平安旅行综合团体医疗保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "e6ea6922a5249f43e468dcb3db3b0f01731afa93c50c4ccbaccb7a4953e14d6e"
+    },
+    {
+      "path": "平安旅行综合团体医疗保险/产品说明书.pdf",
+      "size_bytes": 198224,
+      "sha256": "0d0394cf39ea24a533f281e882bc45904b9e7924255302d4f5a307c9b3b76308"
+    },
+    {
+      "path": "平安旅行综合团体医疗保险/保险条款.pdf",
+      "size_bytes": 435834,
+      "sha256": "42c002ba295047940b043e8fcf36a16d47fd26d000d7f8fa447d9834c960d489"
+    },
+    {
+      "path": "平安旅行综合团体医疗保险/费率表.pdf",
+      "size_bytes": 63511,
+      "sha256": "1f0280183a37a91413119c387335f0b8cc5ed0de68503b9bc5b6c0c6d4716d96"
+    },
+    {
+      "path": "平安智盈倍护（2026）终身护理保险/product_meta.json",
+      "size_bytes": 688,
+      "sha256": "f5095824077f3e637660b2f913bd3d25946d652240060e86957792f1028069b2"
+    },
+    {
+      "path": "平安智盈倍护（2026）终身护理保险/产品说明书.pdf",
+      "size_bytes": 140021,
+      "sha256": "fe240644e794b642d51a2d0636b3d2e8a4fca2bae739d7305404ff8da43d535d"
+    },
+    {
+      "path": "平安智盈倍护（2026）终身护理保险/保险条款.pdf",
+      "size_bytes": 696913,
+      "sha256": "b2ade27cf1c05ac48b1319ba0480f6c92951db5bbe6e611432b5394a0944d85e"
+    },
+    {
+      "path": "平安智盈倍护（2026）终身护理保险/费率表.pdf",
+      "size_bytes": 88186,
+      "sha256": "3f8b09d45ba85fe38523d0048b8c9adc6882a6539fae7af26a1d5e0d7d4b1f87"
+    },
+    {
+      "path": "平安智盈金生专属商业养老保险/product_meta.json",
+      "size_bytes": 681,
+      "sha256": "b70abd69dcf2ddf1b46825de4c83d80159649dd53c27fab96269b2a8840d2e92"
+    },
+    {
+      "path": "平安智盈金生专属商业养老保险/产品说明书.pdf",
+      "size_bytes": 293752,
+      "sha256": "9002fb63680323c7ab38f38d36999ec14da361077aeae10b90c334731cc85a80"
+    },
+    {
+      "path": "平安智盈金生专属商业养老保险/保险条款.pdf",
+      "size_bytes": 828912,
+      "sha256": "7e138c8f08dfadfedf7bf2a80c48755ba797a6e50c603dc85f69999f5549952b"
+    },
+    {
+      "path": "平安智盈金生专属商业养老保险/费率表.pdf",
+      "size_bytes": 90144,
+      "sha256": "c43cb554ec0c3031fbd6c9d2cedf14e8a57b8a8536c134456ff03fd52bdcb34c"
+    },
+    {
+      "path": "平安爱满分（2026）两全保险/product_meta.json",
+      "size_bytes": 679,
+      "sha256": "4cd29c76d84104720ba4a8be72372d3e0442b4c548de648e1e083cd8fc50ad17"
+    },
+    {
+      "path": "平安爱满分（2026）两全保险/产品说明书.pdf",
+      "size_bytes": 230676,
+      "sha256": "d2119896e15b0fed076db80a2f780fd08ffd2498b260eb95fc7f1957c5169208"
+    },
+    {
+      "path": "平安爱满分（2026）两全保险/保险条款.pdf",
+      "size_bytes": 502973,
+      "sha256": "2e31eaf4dd259c4a04c04d5870bc6f6fdc2f4e3019d2d93b273db3f4a16bb932"
+    },
+    {
+      "path": "平安爱满分（2026）两全保险/费率表.pdf",
+      "size_bytes": 88995,
+      "sha256": "48f4e5ba20c270947e9473a95bf12f4861d0ec6d3d9625565c94ac4f08e79ac4"
+    },
+    {
+      "path": "平安生财宝（2026）终身寿险（万能型）/product_meta.json",
+      "size_bytes": 649,
+      "sha256": "1282261c74d1f2aa6a025f2f6f7f89e572922ba62d99c2e4f4735a94053353ea"
+    },
+    {
+      "path": "平安生财宝（2026）终身寿险（万能型）/产品说明书.pdf",
+      "size_bytes": 275270,
+      "sha256": "390f433a866f0dcdfa92323a14446f6557ab2266a17b1f96fbd8e0923c619db3"
+    },
+    {
+      "path": "平安生财宝（2026）终身寿险（万能型）/保险条款.pdf",
+      "size_bytes": 546436,
+      "sha256": "419e595019662c75fe0b42e29a8e96bc7b0d920d86d63ae146ea61776b51caf0"
+    },
+    {
+      "path": "平安生财宝（2026）终身寿险（万能型）/费率表.pdf",
+      "size_bytes": 67751,
+      "sha256": "fdd933185163eb96bf022bd1ab17d1bb738371d5ff909620b1ac9d5afea1d532"
+    },
+    {
+      "path": "平安男女性特定疾病保险/product_meta.json",
+      "size_bytes": 662,
+      "sha256": "6ac2eb44a426f3e3d5ee0bace16c1d2569f384dafe059c944f0d2ac0239d735c"
+    },
+    {
+      "path": "平安男女性特定疾病保险/产品说明书.pdf",
+      "size_bytes": 165156,
+      "sha256": "bf659a9e6c727fa99ce278e608e20622dfa7000fa2c70aeab51a1da1e152a319"
+    },
+    {
+      "path": "平安男女性特定疾病保险/保险条款.pdf",
+      "size_bytes": 441528,
+      "sha256": "6531fd9902480fa1159152fb55aef7145cf00ae46a4bfd476063b2b93b87b923"
+    },
+    {
+      "path": "平安男女性特定疾病保险/费率表.pdf",
+      "size_bytes": 81430,
+      "sha256": "0e5860a4287f71cc28c7fc6c787025cba3f4a5e9a36e8733f0a5ee9138ff71f6"
+    },
+    {
+      "path": "平安疾病综合团体医疗保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "7487a8d7946ae71b9c1e54b9626ce96f729825e514844e93cfeef720740ea3a2"
+    },
+    {
+      "path": "平安疾病综合团体医疗保险/产品说明书.pdf",
+      "size_bytes": 210770,
+      "sha256": "513f348e5863669511d3bc5cb3d169c79d6525e853a94db7fc156bb70c28e968"
+    },
+    {
+      "path": "平安疾病综合团体医疗保险/保险条款.pdf",
+      "size_bytes": 527496,
+      "sha256": "c4cfa03a6361b5b1fb69325e55472919155f2813bf5119522a10c5236beab983"
+    },
+    {
+      "path": "平安疾病综合团体医疗保险/费率表.pdf",
+      "size_bytes": 89498,
+      "sha256": "328d9b2fadeaef50b97dfdec54fb3b6b97d3f5e6eefd627d2001dcd926d91e1c"
+    },
+    {
+      "path": "平安白血病医疗保险/product_meta.json",
+      "size_bytes": 656,
+      "sha256": "e6c579f62e194d8bdfc1ec42ba78ce0e6964f8af2acba8d8fe8f05e912435690"
+    },
+    {
+      "path": "平安白血病医疗保险/产品说明书.pdf",
+      "size_bytes": 243125,
+      "sha256": "6b2ec30145be3f8662036fd1aea23be70614583e03ec8e74b698420e53eb2dde"
+    },
+    {
+      "path": "平安白血病医疗保险/保险条款.pdf",
+      "size_bytes": 501838,
+      "sha256": "149acc991e970888fbfe5ae38de2033dee23f838574d97f7b3869e4cf3a52efc"
+    },
+    {
+      "path": "平安白血病医疗保险/费率表.pdf",
+      "size_bytes": 127300,
+      "sha256": "a31550af82683a2e9f328dda5a33666bd9a25ce289560beecd7f560a0dc9cf29"
+    },
+    {
+      "path": "平安盈尊优享（A款）终身寿险（分红型）/product_meta.json",
+      "size_bytes": 682,
+      "sha256": "fc6f0e34e45eea815fd64c8377f698595314853b396f771f1eaf5f6736200ea1"
+    },
+    {
+      "path": "平安盈尊优享（A款）终身寿险（分红型）/产品说明书.pdf",
+      "size_bytes": 777629,
+      "sha256": "a3937f9938a6f9927cdea709c563b3d2181b61c974bd893e80c6c2970bb275a3"
+    },
+    {
+      "path": "平安盈尊优享（A款）终身寿险（分红型）/保险条款.pdf",
+      "size_bytes": 487857,
+      "sha256": "dd132400c58e5006d07b781eb51713085a90e9cf58815ea52e5735300a9616f9"
+    },
+    {
+      "path": "平安盈尊优享（A款）终身寿险（分红型）/费率表.pdf",
+      "size_bytes": 125242,
+      "sha256": "51592912e3bfc76c74b398a903cc983421ef09de2987bce364adf3eff60d49ae"
+    },
+    {
+      "path": "平安盈尊优享（B款）终身寿险（分红型）/product_meta.json",
+      "size_bytes": 682,
+      "sha256": "45289e07a895e51880cb325a31a209ca7940f0854a3e2d986d07e2567659d7d2"
+    },
+    {
+      "path": "平安盈尊优享（B款）终身寿险（分红型）/产品说明书.pdf",
+      "size_bytes": 828857,
+      "sha256": "1837356c0182ca5da3d617b986830315af13a1357af2ff8dc047c44598ba1d7b"
+    },
+    {
+      "path": "平安盈尊优享（B款）终身寿险（分红型）/保险条款.pdf",
+      "size_bytes": 489662,
+      "sha256": "c1f10cde39f3f462427ac033530fab4edfeca7da458f37bbabe605beb9dde3af"
+    },
+    {
+      "path": "平安盈尊优享（B款）终身寿险（分红型）/费率表.pdf",
+      "size_bytes": 108058,
+      "sha256": "427d5903d3cef54f5b49fccc1a8ed601edb43a99f926339fdb34776ddf2d5dd4"
+    },
+    {
+      "path": "平安盈尊优享（C款）终身寿险（分红型）/product_meta.json",
+      "size_bytes": 682,
+      "sha256": "bb9e68ac6ad0b145ae143342e4472a6f332b7807b127d1ec24fe680a41908176"
+    },
+    {
+      "path": "平安盈尊优享（C款）终身寿险（分红型）/产品说明书.pdf",
+      "size_bytes": 1009776,
+      "sha256": "193b84d0332221891a8d6e1f94224c2a3aa7d92ced97de4d162049581fe278df"
+    },
+    {
+      "path": "平安盈尊优享（C款）终身寿险（分红型）/保险条款.pdf",
+      "size_bytes": 489729,
+      "sha256": "b10011e807b9b15c956c236d63e8fe9932592ed0d5cbaf2e981c0c834e8945ed"
+    },
+    {
+      "path": "平安盈尊优享（C款）终身寿险（分红型）/费率表.pdf",
+      "size_bytes": 2755142,
+      "sha256": "0eabf11ad3253ea204ab64cfa90845ca94741cf6023efa172a1f29aab9289fde"
+    },
+    {
+      "path": "平安盈尊（A款）终身寿险/product_meta.json",
+      "size_bytes": 661,
+      "sha256": "99e744ad11fc4e285d974e5d9fcf6e6f5426eb5d6261968404c5e150a805caec"
+    },
+    {
+      "path": "平安盈尊（A款）终身寿险/产品说明书.pdf",
+      "size_bytes": 151691,
+      "sha256": "a20221e4184bfaec4e57511a723c250dd5429014767d83d50bf0895d72186a23"
+    },
+    {
+      "path": "平安盈尊（A款）终身寿险/保险条款.pdf",
+      "size_bytes": 482306,
+      "sha256": "134eee1e4f6851c2925f7ea0fea956368871859fbd8303991d228e5c9de17790"
+    },
+    {
+      "path": "平安盈尊（A款）终身寿险/费率表.pdf",
+      "size_bytes": 99717,
+      "sha256": "d0bb0f3019883d6f6d433c197715b96ba34b572b0373491760257e9f8729e5a5"
+    },
+    {
+      "path": "平安盈尊（B款）终身寿险/product_meta.json",
+      "size_bytes": 661,
+      "sha256": "1554008e92e240300d361e244a3f61e1f115073e6ecacbf6f33e37b3fef0be97"
+    },
+    {
+      "path": "平安盈尊（B款）终身寿险/产品说明书.pdf",
+      "size_bytes": 195188,
+      "sha256": "8c4e751ac3b6dee3cac80f490670dc57c84d806247ddeb476f1e5b27a39db589"
+    },
+    {
+      "path": "平安盈尊（B款）终身寿险/保险条款.pdf",
+      "size_bytes": 649326,
+      "sha256": "44415e7b5c5883572606020b6349708142f7727af2285ecfe77e46f152c076ff"
+    },
+    {
+      "path": "平安盈尊（B款）终身寿险/费率表.pdf",
+      "size_bytes": 107915,
+      "sha256": "295d1b5de8f7ff68103d238e0b0e57a3eb812a3e25030ca7cc4b57e768a37888"
+    },
+    {
+      "path": "平安盈添利（尊享版）年金保险（分红型）/product_meta.json",
+      "size_bytes": 684,
+      "sha256": "9a618f631afc24238f644bc5f4aa81e3acf8406f4b09bcbd98e0f7e0740522f3"
+    },
+    {
+      "path": "平安盈添利（尊享版）年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 388537,
+      "sha256": "46a776b3a1a35b1153c71e0f8fe5f8738b6733f3edf17199cd4cb049147811a8"
+    },
+    {
+      "path": "平安盈添利（尊享版）年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 458956,
+      "sha256": "a91e3bcc210297caa2dd289428179a5f1db0de5d73c06d6bed28ad09918ece34"
+    },
+    {
+      "path": "平安盈添利（尊享版）年金保险（分红型）/费率表.pdf",
+      "size_bytes": 97738,
+      "sha256": "a97c7d563fda0edd7417097dcbb0f7f9a9224242a4a9d88c2097d20a680fe1f4"
+    },
+    {
+      "path": "平安盈添悦两全保险（分红型）/product_meta.json",
+      "size_bytes": 669,
+      "sha256": "811f4ecbb3972d83dfd26cc0e9833f4d16f0648214305c38f6d3515f9ec6bfb6"
+    },
+    {
+      "path": "平安盈添悦两全保险（分红型）/产品说明书.pdf",
+      "size_bytes": 321886,
+      "sha256": "8dc77238e593870a01459e1545ddf3c4e0b1709d3e2d8ec9f68802ba3fc954a7"
+    },
+    {
+      "path": "平安盈添悦两全保险（分红型）/保险条款.pdf",
+      "size_bytes": 494571,
+      "sha256": "af931ffcca16d8d467e32b604a1589e2eeca36d7280b282b5b740b083b71b859"
+    },
+    {
+      "path": "平安盈添悦两全保险（分红型）/费率表.pdf",
+      "size_bytes": 124394,
+      "sha256": "f30fa65d06c81d6b492cce437e110395a290b04d0cf648995be9273caad3581f"
+    },
+    {
+      "path": "平安盈添悦（欣享版）两全保险/product_meta.json",
+      "size_bytes": 669,
+      "sha256": "fb6357bec062d00f909fae9b68822c905fd679f5126b567fa1a1ab8bf05fe306"
+    },
+    {
+      "path": "平安盈添悦（欣享版）两全保险/产品说明书.pdf",
+      "size_bytes": 174961,
+      "sha256": "f07e0388274269658ff2aa825532e2f9b52dbd7cb856af6931d19f48bd2121e2"
+    },
+    {
+      "path": "平安盈添悦（欣享版）两全保险/保险条款.pdf",
+      "size_bytes": 459388,
+      "sha256": "258ab344bc9c7f28a4f50e83f22200295b610722a4772d600e74544be2f673c2"
+    },
+    {
+      "path": "平安盈添悦（欣享版）两全保险/费率表.pdf",
+      "size_bytes": 72267,
+      "sha256": "a5c0a95827febf1eac0909c18090e6640ea1f39b3266add7f96075937b9a7394"
+    },
+    {
+      "path": "平安盈添悦（长享版）两全保险/product_meta.json",
+      "size_bytes": 669,
+      "sha256": "abf717659198d83ebb0c937713cf6aa0ed708bdf044d8508b7680f56998e1b32"
+    },
+    {
+      "path": "平安盈添悦（长享版）两全保险/产品说明书.pdf",
+      "size_bytes": 174971,
+      "sha256": "26dd1c93472b98babb39b8b596d431c682fab58755fa4578dda6420251cdb40c"
+    },
+    {
+      "path": "平安盈添悦（长享版）两全保险/保险条款.pdf",
+      "size_bytes": 459104,
+      "sha256": "b26488034aaa843530f9fe85a1b08185c1ecde1548a1ba2dd3412f76a870737a"
+    },
+    {
+      "path": "平安盈添悦（长享版）两全保险/费率表.pdf",
+      "size_bytes": 102392,
+      "sha256": "ab353e51598336a13ecbe6304246134055e6e397cd3c12a57870b40da20b8fc6"
+    },
+    {
+      "path": "平安盛世优享（2026）养老年金保险/product_meta.json",
+      "size_bytes": 688,
+      "sha256": "6092ce8bea01d78a46cddb86c563e595d4c3b7dbf7dfd166370aa34e7c8437b2"
+    },
+    {
+      "path": "平安盛世优享（2026）养老年金保险/产品说明书.pdf",
+      "size_bytes": 209780,
+      "sha256": "e873542392bb761c59f99f1cf580418c76b27502034097a8aaeb767e4b99a76d"
+    },
+    {
+      "path": "平安盛世优享（2026）养老年金保险/保险条款.pdf",
+      "size_bytes": 499582,
+      "sha256": "8acdebdee49497bd6a0df9621e8c45aff002f96190a400b622d7a4a4ea349fc8"
+    },
+    {
+      "path": "平安盛世优享（2026）养老年金保险/费率表.pdf",
+      "size_bytes": 273985,
+      "sha256": "694dfcc937a8e2b85bfe5e404baaa023a77ac70e82d416a89bd626f258af40a9"
+    },
+    {
+      "path": "平安盛世优享（2026）养老年金保险（分红型）/product_meta.json",
+      "size_bytes": 703,
+      "sha256": "72c5fd45005ee2a3192025324cdde1bb307f4f50bb6ebd9b7f3322f2036bcc52"
+    },
+    {
+      "path": "平安盛世优享（2026）养老年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 244121,
+      "sha256": "a529434e9a79f6e64619fecd620d8612f9a72542d3b7a2e52ac54acc61daaf8c"
+    },
+    {
+      "path": "平安盛世优享（2026）养老年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 518386,
+      "sha256": "d46e7d6deb719e09b5bf40bec383dbd7d0077a9dc06283bad290ae93dc4b3803"
+    },
+    {
+      "path": "平安盛世优享（2026）养老年金保险（分红型）/费率表.pdf",
+      "size_bytes": 271090,
+      "sha256": "d89583a3fb58a5eb24cf540b21d413cffda7d3306c357d00e2b45c2712b33289"
+    },
+    {
+      "path": "平安盛世金越养老年金保险（分红型）/product_meta.json",
+      "size_bytes": 695,
+      "sha256": "df1a95b66232489bb4b1a98af4d8e09878c70ad0d355cfe43b06ad9cec42a99d"
+    },
+    {
+      "path": "平安盛世金越养老年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 277160,
+      "sha256": "fb2e5cffee374f728fe8ea935292cff5c83091aba786fca9a8b1900d00b22007"
+    },
+    {
+      "path": "平安盛世金越养老年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 530302,
+      "sha256": "b242772f134dfcd75b6033fb7ed19f654b41875d8dfff09e276ff6c05d93a92f"
+    },
+    {
+      "path": "平安盛世金越养老年金保险（分红型）/费率表.pdf",
+      "size_bytes": 852255,
+      "sha256": "1456e4ba6c68d9d5cf64d5d513a44cc00069c7205eb9db718f111a617b5df6ae"
+    },
+    {
+      "path": "平安盛世金越未来年金保险（分红型）/product_meta.json",
+      "size_bytes": 618,
+      "sha256": "7912e130a00c31d3fcfe12352082bebde536f81355aac62bfcf550e22392fed7"
+    },
+    {
+      "path": "平安盛世金越未来年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 289252,
+      "sha256": "8831545f53dd72159379842c64d942dd5a06ad6f22858e5d0c69bdfb3f832c78"
+    },
+    {
+      "path": "平安盛世金越未来年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 540698,
+      "sha256": "da09fccc084e35f1b2af910eb6256bbab688f286acb6e9a522482aab94b16b90"
+    },
+    {
+      "path": "平安盛世金越未来年金保险（分红型）/费率表.pdf",
+      "size_bytes": 87519,
+      "sha256": "54cd40487f7be620a4dd329e111864cb7c6b6b991bb919ec1f8f2922fbedef95"
+    },
+    {
+      "path": "平安盛世金越（尊享版26Ⅱ）终身寿险（分红型）/product_meta.json",
+      "size_bytes": 709,
+      "sha256": "9233c45ad717fa6f13c49d41b09b6dee291e65f65f0759fe68af8d96b994a507"
+    },
+    {
+      "path": "平安盛世金越（尊享版26Ⅱ）终身寿险（分红型）/产品说明书.pdf",
+      "size_bytes": 287850,
+      "sha256": "a5bef2d88b5c1c7f4fd762638780bcf5926196c8bc7b9810889750f516233f36"
+    },
+    {
+      "path": "平安盛世金越（尊享版26Ⅱ）终身寿险（分红型）/保险条款.pdf",
+      "size_bytes": 533419,
+      "sha256": "c9415ecac40a4d880f5f86316858e99e336d463578239753385db0a8fab7e26a"
+    },
+    {
+      "path": "平安盛世金越（尊享版26Ⅱ）终身寿险（分红型）/费率表.pdf",
+      "size_bytes": 68787,
+      "sha256": "0a98e638efe88c65b2aeb7a32ab8101b3d9ff3d2a8b1d2b026edbd7ae520bbb2"
+    },
+    {
+      "path": "平安盛世金越（尊享版26）终身寿险/product_meta.json",
+      "size_bytes": 689,
+      "sha256": "ec2cff56d3f67946272ffa45f10cac5bb29ca217c81460bbed808a4b610fc8d5"
+    },
+    {
+      "path": "平安盛世金越（尊享版26）终身寿险/产品说明书.pdf",
+      "size_bytes": 219287,
+      "sha256": "a484e0757d1989ef2fd3f3700273a081b30f026547b4f965a77854c028a713f6"
+    },
+    {
+      "path": "平安盛世金越（尊享版26）终身寿险/保险条款.pdf",
+      "size_bytes": 496516,
+      "sha256": "42c9536acddd41d77e3d56e238bb47060cb36ac96a798317d875ec51cd967911"
+    },
+    {
+      "path": "平安盛世金越（尊享版26）终身寿险/费率表.pdf",
+      "size_bytes": 65878,
+      "sha256": "9811367acd0d3875260e926fe64901e3423c07569ae06bf1438926769860c66f"
+    },
+    {
+      "path": "平安盛世金越（尊享版26）终身寿险（分红型）/product_meta.json",
+      "size_bytes": 704,
+      "sha256": "d14a47a2b37aad9db2acfab6e2d60776449c26b7dac6d63ff3c1138dbfc33c7b"
+    },
+    {
+      "path": "平安盛世金越（尊享版26）终身寿险（分红型）/产品说明书.pdf",
+      "size_bytes": 289663,
+      "sha256": "0c204b5c34746dfb77a6b2d04cbe85549bee7a2f961c5bec7723e15e88f97cc1"
+    },
+    {
+      "path": "平安盛世金越（尊享版26）终身寿险（分红型）/保险条款.pdf",
+      "size_bytes": 534475,
+      "sha256": "d4a09a8005d03e7ce2ef122a632fb4fabf8613238e1f7ba6cca7b744a28f321d"
+    },
+    {
+      "path": "平安盛世金越（尊享版26）终身寿险（分红型）/费率表.pdf",
+      "size_bytes": 121227,
+      "sha256": "4055b6f4143110cd0ec8495b2f69383a434c0cca6a36bbd1d285bc253af98d4b"
+    },
+    {
+      "path": "平安盛世金越（至尊版26）年金保险（分红型）/product_meta.json",
+      "size_bytes": 703,
+      "sha256": "3b48b3d24151b7e972b21940321fd8a18e572e7964c891510bab022218a0f96b"
+    },
+    {
+      "path": "平安盛世金越（至尊版26）年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 281446,
+      "sha256": "7025fd26e5c6e37c3f861a46036935bbc516b747a3f9074199599deed4afd5be"
+    },
+    {
+      "path": "平安盛世金越（至尊版26）年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 522552,
+      "sha256": "ad56b02e0c25599e26cd409f9d5e216af9582ea95967ec81a14a236043b59c8c"
+    },
+    {
+      "path": "平安盛世金越（至尊版26）年金保险（分红型）/费率表.pdf",
+      "size_bytes": 3691302,
+      "sha256": "bf8951ca84880229cef503191ce78db14b16fdfa4313dfb4deccfd4ff96683e9"
+    },
+    {
+      "path": "平安盛世鑫禧（2026）终身寿险（分红型）/product_meta.json",
+      "size_bytes": 682,
+      "sha256": "0ac2826c867f09af57a074e3684ab057cf727b230e5e4fd00ebab3daa6ea6877"
+    },
+    {
+      "path": "平安盛世鑫禧（2026）终身寿险（分红型）/产品说明书.pdf",
+      "size_bytes": 222076,
+      "sha256": "4d2ade0e7b0f38436bddf13d0aac3e3ad2bbf98387971a380540d7341e12c1c1"
+    },
+    {
+      "path": "平安盛世鑫禧（2026）终身寿险（分红型）/保险条款.pdf",
+      "size_bytes": 705682,
+      "sha256": "a9af5e81f947875e5c61f62bb6b534ffde37a17b4d08ffeb2fae20d21d6f3ac7"
+    },
+    {
+      "path": "平安盛世鑫禧（2026）终身寿险（分红型）/费率表.pdf",
+      "size_bytes": 112492,
+      "sha256": "8202f464e12d13558c4101fac3b6b4265af9bfb299312ef854f6c9fc2af76998"
+    },
+    {
+      "path": "平安盛世长鑫（2026）终身寿险/product_meta.json",
+      "size_bytes": 667,
+      "sha256": "5dfd1c1ae0ee39273710130bcee809f3ae9012d76fe3bd9527d1b340dc9f0d95"
+    },
+    {
+      "path": "平安盛世长鑫（2026）终身寿险/产品说明书.pdf",
+      "size_bytes": 200054,
+      "sha256": "13bff2df5ad56d2d443fd7d6ddf485bc0febba544ee0a16c3ab50b815f46881b"
+    },
+    {
+      "path": "平安盛世长鑫（2026）终身寿险/保险条款.pdf",
+      "size_bytes": 470252,
+      "sha256": "cf9af89b8e9a547816b9b43df3b5dd25babf4d1ab84646ae41667584a0054e10"
+    },
+    {
+      "path": "平安盛世长鑫（2026）终身寿险/费率表.pdf",
+      "size_bytes": 105216,
+      "sha256": "40a2e0708943f72e834c905832686d03cad767daf6d83ed774b7bade1b518f7f"
+    },
+    {
+      "path": "平安短期住院医疗保险/product_meta.json",
+      "size_bytes": 659,
+      "sha256": "c39088b9fa5a365f15021e6c97021c4db99e853b833fb5d9586aba801f25586c"
+    },
+    {
+      "path": "平安短期住院医疗保险/产品说明书.pdf",
+      "size_bytes": 197175,
+      "sha256": "e7c5dee379a6891cf289d1a52b27939df084a35bc47f7d71546bdad5bb0f3c06"
+    },
+    {
+      "path": "平安短期住院医疗保险/保险条款.pdf",
+      "size_bytes": 431548,
+      "sha256": "ed896134639966a7ee5171c899ab438fd1c6bd6eb67245c04002714c1d5f78b4"
+    },
+    {
+      "path": "平安短期住院医疗保险/费率表.pdf",
+      "size_bytes": 392818,
+      "sha256": "6e0b213226e618461cd86d6558a8fc0faf36314ebd8cd8c68d2275f7276a455a"
+    },
+    {
+      "path": "平安短期学生幼儿意外伤害保险/product_meta.json",
+      "size_bytes": 677,
+      "sha256": "ca62e215d41191332bb164490d9ffb5c50db93bf6c151cd12af2d829ba44a225"
+    },
+    {
+      "path": "平安短期学生幼儿意外伤害保险/产品说明书.pdf",
+      "size_bytes": 255757,
+      "sha256": "29b070d0b305716c740b0fcf27e4e42cbe1c8d49faf1daad2d503a06c6f073cf"
+    },
+    {
+      "path": "平安短期学生幼儿意外伤害保险/保险条款.pdf",
+      "size_bytes": 548715,
+      "sha256": "8131810d0e6d1494641781c47336a76227228e590e00e1231594d771fe306b7f"
+    },
+    {
+      "path": "平安短期学生幼儿意外伤害保险/费率表.pdf",
+      "size_bytes": 78494,
+      "sha256": "b415901a678cce076e28d018f21b8a3d3c7945c0b86eedad05f9d6c3564d3a86"
+    },
+    {
+      "path": "平安短期恶性肿瘤（重度）疾病保险（互联网）/product_meta.json",
+      "size_bytes": 662,
+      "sha256": "362d93ab47a11bac64eb37d7a715d6b0576ce56abdddbdf644714f8ab48e7022"
+    },
+    {
+      "path": "平安短期恶性肿瘤（重度）疾病保险（互联网）/产品说明书.pdf",
+      "size_bytes": 161211,
+      "sha256": "4f72c12f27d751c1411a8f6b3982697d9b065219045cc425f6e20e14665763b7"
+    },
+    {
+      "path": "平安短期恶性肿瘤（重度）疾病保险（互联网）/保险条款.pdf",
+      "size_bytes": 547456,
+      "sha256": "68e4afb85464c1b79e8a362323cb75caff169dfea87f9dc64cdf7b94f3543489"
+    },
+    {
+      "path": "平安短期恶性肿瘤（重度）疾病保险（互联网）/费率表.pdf",
+      "size_bytes": 74166,
+      "sha256": "06a3fb209501df53c1264fd6cbdd9f8b6a6d75eb491cba59409884734e6fddb9"
+    },
+    {
+      "path": "平安短期意外医疗保险/product_meta.json",
+      "size_bytes": 659,
+      "sha256": "5c1b9182f0d833c1d199cdbba27752e7097e79c72f960af9d4a6553d9d8573a7"
+    },
+    {
+      "path": "平安短期意外医疗保险/产品说明书.pdf",
+      "size_bytes": 208844,
+      "sha256": "64e773db9eb7187b0f88eebbad999033e2ee258577aef1b3e97ca1a4965c16d2"
+    },
+    {
+      "path": "平安短期意外医疗保险/保险条款.pdf",
+      "size_bytes": 445598,
+      "sha256": "c855f327cfc973de07313489a36eae9914c3a8ad9771d31eabb3c1da36af19e7"
+    },
+    {
+      "path": "平安短期意外医疗保险/费率表.pdf",
+      "size_bytes": 282940,
+      "sha256": "2a091dc8331938b5eddbf3e4a458d0770cfdf251b44abeb01b9f9f2a16358fa2"
+    },
+    {
+      "path": "平安短期（B款）意外伤害保险/product_meta.json",
+      "size_bytes": 675,
+      "sha256": "bf3cbf14e9cb705503ae41ca96f4a333805390ea4887c461480c8c03889c0d13"
+    },
+    {
+      "path": "平安短期（B款）意外伤害保险/产品说明书.pdf",
+      "size_bytes": 235065,
+      "sha256": "73a6d643ca1f1fce8ded92b8f46c8e8fd38019ef6d9d35bf904fd60a4208bc89"
+    },
+    {
+      "path": "平安短期（B款）意外伤害保险/保险条款.pdf",
+      "size_bytes": 531259,
+      "sha256": "909c25f4b25a388e2dd865e00fb231ab02bb152c41f952a601c48e63c9b82ee8"
+    },
+    {
+      "path": "平安短期（B款）意外伤害保险/费率表.pdf",
+      "size_bytes": 79711,
+      "sha256": "ae8a93e6719625d91761e8814a5a8abffecc338e180ee15f21dd323024b7f5d5"
+    },
+    {
+      "path": "平安福满分（2026）养老年金保险/product_meta.txt",
+      "size_bytes": 654,
+      "sha256": "f074916cec067cfd1c173afba2a0460a22c6e24a2d7085518ae49ffc531aa9ae"
+    },
+    {
+      "path": "平安福满分（2026）养老年金保险/产品说明书.pdf",
+      "size_bytes": 191232,
+      "sha256": "1febb7571f4249d6ea45bfb8e833cb929c96050abd473ef3a6847472d2634934"
+    },
+    {
+      "path": "平安福满分（2026）养老年金保险/保险条款.pdf",
+      "size_bytes": 572413,
+      "sha256": "3186c86986c0af2d3620001203eae88c0545a9b80ca8038452d93f26e8c66589"
+    },
+    {
+      "path": "平安福满分（2026）养老年金保险/费率表.pdf",
+      "size_bytes": 186701,
+      "sha256": "cb8a022d63a1a7aa063c68eac85f73927153c89eda856f02a861c8cc61feb08e"
+    },
+    {
+      "path": "平安福耀年金保险（分红型）/product_meta.json",
+      "size_bytes": 666,
+      "sha256": "ad44a93d6bff898fdb67edc87873b96e98d4d13a60ac06dbe259ef23476eb328"
+    },
+    {
+      "path": "平安福耀年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 715091,
+      "sha256": "3df612fa53248098551c6d137a310b07f1b3c5a8aa3a259d61aa6bf9dcc22502"
+    },
+    {
+      "path": "平安福耀年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 468748,
+      "sha256": "2af6e016773ee6d6539535b40a9361f0ebc393e1de00cd38e85d44b409abb764"
+    },
+    {
+      "path": "平安福耀年金保险（分红型）/费率表.pdf",
+      "size_bytes": 123366,
+      "sha256": "35cdf3d1e8706eb9ba0ef9a91513cae23b5bde4c603ea7cc8f9aafbf98fcd842"
+    },
+    {
+      "path": "平安细胞免疫疗法团体医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "0779ca57febf9b1d286188a9bdd78fd8e36c90763c225c8d14620fab88c69c8f"
+    },
+    {
+      "path": "平安细胞免疫疗法团体医疗保险/产品说明书.pdf",
+      "size_bytes": 283490,
+      "sha256": "3a9597c9f480dac10b3e718ca66b847a1dae05d1b6e963d8c2f9caebef9cf10c"
+    },
+    {
+      "path": "平安细胞免疫疗法团体医疗保险/保险条款.pdf",
+      "size_bytes": 530409,
+      "sha256": "87ddb7a099102fa5fd0db1c4fb0888e59a5d8f4460ad8669c3f481f37a2c61bc"
+    },
+    {
+      "path": "平安细胞免疫疗法团体医疗保险/费率表.pdf",
+      "size_bytes": 118677,
+      "sha256": "afd51e70d6d93531373a3b60093862874ae8f0e86899bd3dc61d0850278c7ef8"
+    },
+    {
+      "path": "平安综合交通意外伤害保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "dbde84dedc59ccdc0d75399e343f39ccf9358dae4b050f5e56de764f3e16bd87"
+    },
+    {
+      "path": "平安综合交通意外伤害保险/产品说明书.pdf",
+      "size_bytes": 204068,
+      "sha256": "4036c9fb33013f9860fbb535cfade6c7a90b27368a4959d7bda6d8a81fc43cea"
+    },
+    {
+      "path": "平安综合交通意外伤害保险/保险条款.pdf",
+      "size_bytes": 442145,
+      "sha256": "da0fe4460cda1d7777b5bccf1eb0ffd1c9a311bff9a0e53d765c7861e541f33d"
+    },
+    {
+      "path": "平安综合交通意外伤害保险/费率表.pdf",
+      "size_bytes": 74196,
+      "sha256": "350ad5c136aa6ae7b94de192a37b1e4def3177c0542d3566157759aa327da7a8"
+    },
+    {
+      "path": "平安重大疾病住院津贴团体医疗保险/product_meta.json",
+      "size_bytes": 677,
+      "sha256": "e3c102fc639af09a2511d3b56c70b1883ad0d8a5cd62c442eb8bdbe964cc179a"
+    },
+    {
+      "path": "平安重大疾病住院津贴团体医疗保险/产品说明书.pdf",
+      "size_bytes": 230666,
+      "sha256": "9aa406374eb5b30902c3414926f998d6cea02110be86c56e049e304250e53289"
+    },
+    {
+      "path": "平安重大疾病住院津贴团体医疗保险/保险条款.pdf",
+      "size_bytes": 720770,
+      "sha256": "57b91a108af8b948b79696bfd67bcf81390e02c554b57edd7406e6e1d8214923"
+    },
+    {
+      "path": "平安重大疾病住院津贴团体医疗保险/费率表.pdf",
+      "size_bytes": 230904,
+      "sha256": "0e4e3a3dd7f0ce6b6dccd44a26ab4a7d36dfaa6ca592e37a8d49d2901f8f4649"
+    },
+    {
+      "path": "平安鑫安优享养老年金保险（分红型）/product_meta.json",
+      "size_bytes": 678,
+      "sha256": "f1c2ebc9ac8a8fe7e49922264404f723017296b8b5f01bf3b48a0ff24b7f990f"
+    },
+    {
+      "path": "平安鑫安优享养老年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 366147,
+      "sha256": "fc9c01564b8fafe5576be7bc2baed11f413ce4b3151dcb7bc5a51456301bc5e4"
+    },
+    {
+      "path": "平安鑫安优享养老年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 509434,
+      "sha256": "2d4145486bd3b866f8f2f7403c75b566a235276896845587f2e108670e82cb60"
+    },
+    {
+      "path": "平安鑫安优享养老年金保险（分红型）/费率表.pdf",
+      "size_bytes": 200140,
+      "sha256": "a7119bd691265656e5b9d97d365c2e877c0e0a9f7eb77146f6b6c35d217d8e35"
+    },
+    {
+      "path": "平安鑫瑞优享养老年金保险（分红型）/product_meta.json",
+      "size_bytes": 678,
+      "sha256": "e8999903b978b5c1c841f5a2f73f0cd31e175a6af96e89b25272e3a90d1251aa"
+    },
+    {
+      "path": "平安鑫瑞优享养老年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 349338,
+      "sha256": "d3939074f1c89d3868b1dd618d6bff5f5bf93eea9e8195e4b9d83b8eec436482"
+    },
+    {
+      "path": "平安鑫瑞优享养老年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 550898,
+      "sha256": "014c137e54fe320193f0f9f1298585df1e027adb797abe9be27262957df37550"
+    },
+    {
+      "path": "平安鑫瑞优享养老年金保险（分红型）/费率表.pdf",
+      "size_bytes": 173491,
+      "sha256": "c483148f51ff52af062b57b6c5f98263e3bb3dd857245b46246c07676bfab979"
+    },
+    {
+      "path": "平安鑫瑞养老年金保险/product_meta.json",
+      "size_bytes": 657,
+      "sha256": "15b8a3e8ab6b5d81f40b2b2983abba46bab4b36617875bb70cffee35ddc1b517"
+    },
+    {
+      "path": "平安鑫瑞养老年金保险/产品说明书.pdf",
+      "size_bytes": 155113,
+      "sha256": "573c8238dadc74896d51e0dda55590ab6bba8a061d1b1fa0a7511618a240cb57"
+    },
+    {
+      "path": "平安鑫瑞养老年金保险/保险条款.pdf",
+      "size_bytes": 532531,
+      "sha256": "d9b83f8cda35a3957fbd6fe2ed60891402a8c7d9b61b92c00c6f457224247c99"
+    },
+    {
+      "path": "平安鑫瑞养老年金保险/费率表.pdf",
+      "size_bytes": 132221,
+      "sha256": "bd1509b7c3a4a9fd1bf1999ba2fab32835dbc405511b52fcb40dfb4cf6797d74"
+    },
+    {
+      "path": "平安附加个人（A款）重大疾病保险/product_meta.json",
+      "size_bytes": 674,
+      "sha256": "c07d768a82cef6d5038a673aab4cacc4c1ed325898f8ea97d77417200c8d9c5a"
+    },
+    {
+      "path": "平安附加个人（A款）重大疾病保险/产品说明书.pdf",
+      "size_bytes": 212463,
+      "sha256": "608b55cb3a9bf701d4ab191c99cee661b5f58ecdc8e33fc2572161f634c62559"
+    },
+    {
+      "path": "平安附加个人（A款）重大疾病保险/保险条款.pdf",
+      "size_bytes": 561781,
+      "sha256": "89bcc5136a26f638a74b399d36583e4982fb11f07d44fbb58151ab5b3695a959"
+    },
+    {
+      "path": "平安附加个人（A款）重大疾病保险/费率表.pdf",
+      "size_bytes": 130548,
+      "sha256": "d6751ac3cf558b3eb351d0c4d7e324ccfc0e687df51190e5275141649890e225"
+    },
+    {
+      "path": "平安附加个人（B款）重大疾病保险/product_meta.json",
+      "size_bytes": 675,
+      "sha256": "df7627f119eedab70fad03ac839e2821f23c49f7f6533f01285be0a4655eedc6"
+    },
+    {
+      "path": "平安附加个人（B款）重大疾病保险/产品说明书.pdf",
+      "size_bytes": 179128,
+      "sha256": "689a90eae6d72c87d1fd7e4c12074addae5a78fdec0af3551e7e3db08ee8627a"
+    },
+    {
+      "path": "平安附加个人（B款）重大疾病保险/保险条款.pdf",
+      "size_bytes": 672526,
+      "sha256": "c5cee0b1c1bbcc09803dd0825451e5ea1b24135327cabeb67ad4bd9c8923f99d"
+    },
+    {
+      "path": "平安附加个人（B款）重大疾病保险/费率表.pdf",
+      "size_bytes": 146471,
+      "sha256": "3887b2a037bbb1532a304cbc7f11e5e669c00fccc1023b9832feb55c260a4e79"
+    },
+    {
+      "path": "平安附加住院救护车医疗保险/product_meta.json",
+      "size_bytes": 668,
+      "sha256": "1e4d8a85eb3e97b14793bf082f7858def25d0de6bd7e31e1a45db52041bc13a6"
+    },
+    {
+      "path": "平安附加住院救护车医疗保险/产品说明书.pdf",
+      "size_bytes": 198740,
+      "sha256": "f76d73a1feac2b2e6cf75dc7ca87e01ce4e3eb79d687ead11a1e0de6aae4d3ab"
+    },
+    {
+      "path": "平安附加住院救护车医疗保险/保险条款.pdf",
+      "size_bytes": 416922,
+      "sha256": "50e04e9c895a8e6f9b71a9914dc78a7f88585fb1a1b2d67ff1d464007d1e725a"
+    },
+    {
+      "path": "平安附加住院救护车医疗保险/费率表.pdf",
+      "size_bytes": 70636,
+      "sha256": "0b3ecc071e085b693bced2522209772b2e7172557ff1e13401175ce6d08ed284"
+    },
+    {
+      "path": "平安附加住院日额（2021）医疗保险/product_meta.json",
+      "size_bytes": 653,
+      "sha256": "5fc10c39dda5c5cdc750dddf5b6673956d6cf7610da426a1e0f3fcc5599cc75e"
+    },
+    {
+      "path": "平安附加住院日额（2021）医疗保险/产品说明书.pdf",
+      "size_bytes": 281918,
+      "sha256": "28870dada7825c027aed3169c378640fa65da7208ac56e7b1a13c05cb48bf5cb"
+    },
+    {
+      "path": "平安附加住院日额（2021）医疗保险/保险条款.pdf",
+      "size_bytes": 1100085,
+      "sha256": "b334646f53c3bd375a101a073ac467e2ca03d11c392b60b6560abb959f98563d"
+    },
+    {
+      "path": "平安附加住院日额（2021）医疗保险/费率表.pdf",
+      "size_bytes": 79605,
+      "sha256": "a1f746ccdbc312258afd6909f1ac55737700942a7db3b835892c5c98d317ed36"
+    },
+    {
+      "path": "平安附加住院津贴医疗保险/product_meta.json",
+      "size_bytes": 664,
+      "sha256": "fedfc88783f59d4740c0a97b1f4e84f47b5b575a297d3733c5c2b8688abcb2f2"
+    },
+    {
+      "path": "平安附加住院津贴医疗保险/产品说明书.pdf",
+      "size_bytes": 208093,
+      "sha256": "893176f46e7f83f7968ee81833d745b3f605c0badabf6da83ff09865b3f5c761"
+    },
+    {
+      "path": "平安附加住院津贴医疗保险/保险条款.pdf",
+      "size_bytes": 507979,
+      "sha256": "976f955ec0c3b4cf36ec064c1dd191a5d412771311b2ccb3593dfb7ac32185be"
+    },
+    {
+      "path": "平安附加住院津贴医疗保险/费率表.pdf",
+      "size_bytes": 80431,
+      "sha256": "b5f5e4e7669b86693b1387d7c099dc333c7ee5d797afa1efbc7f71f4aeff6e58"
+    },
+    {
+      "path": "平安附加住院（A款）医疗保险/product_meta.json",
+      "size_bytes": 669,
+      "sha256": "3feb290d0237179f42dde125a38ffd7cb10ca8b8f28ed18498eaef89dfde5a1d"
+    },
+    {
+      "path": "平安附加住院（A款）医疗保险/产品说明书.pdf",
+      "size_bytes": 205891,
+      "sha256": "a3678346059a421352d61e457bb3c9f42b6a625b83fa9d480fe6bad59ddfb494"
+    },
+    {
+      "path": "平安附加住院（A款）医疗保险/保险条款.pdf",
+      "size_bytes": 442408,
+      "sha256": "e330a3e2bd1b0bca3f7a6458b5024b7ef1e59a0ecc3cc5c71bc48d8873e115f0"
+    },
+    {
+      "path": "平安附加住院（A款）医疗保险/费率表.pdf",
+      "size_bytes": 132383,
+      "sha256": "fb6a9f2dd5ea01ab4fb733189ccdbd7d532a02dd04ac18f0a68468462aee46b6"
+    },
+    {
+      "path": "平安附加住院（B款）医疗保险/product_meta.json",
+      "size_bytes": 669,
+      "sha256": "a58e4752bfce7dfbdba3060ccee226b64b3e98307a0c7b7fa426a689c44eb613"
+    },
+    {
+      "path": "平安附加住院（B款）医疗保险/产品说明书.pdf",
+      "size_bytes": 206738,
+      "sha256": "6b9cd953d1cf6335375956944d2d5e86263a3136266463746a29f1f9b7f7ccf6"
+    },
+    {
+      "path": "平安附加住院（B款）医疗保险/保险条款.pdf",
+      "size_bytes": 435372,
+      "sha256": "1c2b3a6e8be2816f4db436d828941f9034bc277e2c5ca9831904a08e124b4394"
+    },
+    {
+      "path": "平安附加住院（B款）医疗保险/费率表.pdf",
+      "size_bytes": 326700,
+      "sha256": "0208ce3ae80b4b12688cbf443301f421e0aee94efce004e2ba1e576d2dc27c00"
+    },
+    {
+      "path": "平安附加健康守护少儿传染病医疗保险/product_meta.json",
+      "size_bytes": 679,
+      "sha256": "74cdd9567bd461e7b7a0fb1a891789d1038290771dc7704491bb15a540f25af9"
+    },
+    {
+      "path": "平安附加健康守护少儿传染病医疗保险/产品说明书.pdf",
+      "size_bytes": 218572,
+      "sha256": "aea75ff5676899ba9980876e4d4ee5b3f5fce152be37be80c6186970702505c8"
+    },
+    {
+      "path": "平安附加健康守护少儿传染病医疗保险/保险条款.pdf",
+      "size_bytes": 431396,
+      "sha256": "e50ebe2dd23ee26d606957c19e8048e5f8420c46c41addf215ee50e1d0da1866"
+    },
+    {
+      "path": "平安附加健康守护少儿传染病医疗保险/费率表.pdf",
+      "size_bytes": 138347,
+      "sha256": "9cd31064808dd77b05bc5db639d340e6fea950ac7eab2791024b774e7b9a841f"
+    },
+    {
+      "path": "平安附加创享爱（2026）提前给付重大疾病保险/product_meta.json",
+      "size_bytes": 703,
+      "sha256": "1c903bc7c97030665d0cb9c3ca190e8cc13664f76c9456a0fc1e0650d1cb6e2d"
+    },
+    {
+      "path": "平安附加创享爱（2026）提前给付重大疾病保险/产品说明书.pdf",
+      "size_bytes": 204881,
+      "sha256": "ff910974ff12ba4d016e8844bae5fe632a2ddad743d2bd3c6d93f87630d3e9bf"
+    },
+    {
+      "path": "平安附加创享爱（2026）提前给付重大疾病保险/保险条款.pdf",
+      "size_bytes": 1184641,
+      "sha256": "c29bc5e97ccef7dc9566bf2ab16c45d9997f329701779c56e51ce043960e5c2e"
+    },
+    {
+      "path": "平安附加创享爱（2026）提前给付重大疾病保险/费率表.pdf",
+      "size_bytes": 117433,
+      "sha256": "f00d611aace08d9f0612f29e475797072e536f2baaafe4d6290c1ba124cf124b"
+    },
+    {
+      "path": "平安附加团体意外伤害保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "8916a1dcc29aee7210ee2ccf28dddf4b942b4ddc745036ba6bf72026265a8a18"
+    },
+    {
+      "path": "平安附加团体意外伤害保险/产品说明书.pdf",
+      "size_bytes": 266945,
+      "sha256": "c8d28d7abae1b20e3cd2fb98fe33117f0b1ab15a88af9104e3534fcbb9d6f811"
+    },
+    {
+      "path": "平安附加团体意外伤害保险/保险条款.pdf",
+      "size_bytes": 550776,
+      "sha256": "d2d2b94d269ac4f3e2a5ef2366f6933c5ac7234ed082eace172d2caa12117bad"
+    },
+    {
+      "path": "平安附加团体意外伤害保险/费率表.pdf",
+      "size_bytes": 105330,
+      "sha256": "7362a3435857985ec50ae78571d5adea212589d02c2b5e3005804b038a083932"
+    },
+    {
+      "path": "平安附加失能收入损失保险/product_meta.json",
+      "size_bytes": 690,
+      "sha256": "73cafa577ea186e7e48a1816cf1c6c146a390d8e4a2ba66da02ed188d1871540"
+    },
+    {
+      "path": "平安附加失能收入损失保险/产品说明书.pdf",
+      "size_bytes": 222489,
+      "sha256": "ba4d6e8c28940d9508c376e58bf90c8b5928a12c1a252f51e496fd38cae9322f"
+    },
+    {
+      "path": "平安附加失能收入损失保险/保险条款.pdf",
+      "size_bytes": 1146424,
+      "sha256": "1851369ef7d2885966841fbbb22e8041f643b0fcc2f05bdf4bcec43873a6a438"
+    },
+    {
+      "path": "平安附加失能收入损失保险/费率表.pdf",
+      "size_bytes": 96272,
+      "sha256": "ecf1e31d2d2f1c86d53dcb05c0ec274cc38f3ca33dac0b2c732ee82e926a1ae7"
+    },
+    {
+      "path": "平安附加女性特种药品费用医疗保险/product_meta.json",
+      "size_bytes": 676,
+      "sha256": "8a888dc9ae4a34e4c3383aaae1dae6b6f588a9e7054747c1879b681bfb1ff314"
+    },
+    {
+      "path": "平安附加女性特种药品费用医疗保险/产品说明书.pdf",
+      "size_bytes": 207113,
+      "sha256": "76b143a66721c4010d964b12626d7d56ab2e9a66c42f667dc4aac014ea5e37bc"
+    },
+    {
+      "path": "平安附加女性特种药品费用医疗保险/保险条款.pdf",
+      "size_bytes": 517096,
+      "sha256": "13af64c521dd2b1bd86ce8bd6d4fd245f1405f2fbdcbe8b472edd7be0e419550"
+    },
+    {
+      "path": "平安附加女性特种药品费用医疗保险/费率表.pdf",
+      "size_bytes": 83372,
+      "sha256": "3aecda0efe0c2ec171d0bce76a2f126ab7549065f6fc72f62189fae9c2a551eb"
+    },
+    {
+      "path": "平安附加学生住院津贴医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "7367f16d9deb3081d3c5521bcdedaf23ffbfa7d5320739486c3c370cc9d4d921"
+    },
+    {
+      "path": "平安附加学生住院津贴医疗保险/产品说明书.pdf",
+      "size_bytes": 202077,
+      "sha256": "046c13797362b19ac85adf42a6190f1dcabdd664f389b4ddff39d82a9472ef5e"
+    },
+    {
+      "path": "平安附加学生住院津贴医疗保险/保险条款.pdf",
+      "size_bytes": 502086,
+      "sha256": "63613fc2a9a21dfd7f104884d0e432fa34988b40d8bb758d6aece8a828a55aba"
+    },
+    {
+      "path": "平安附加学生住院津贴医疗保险/费率表.pdf",
+      "size_bytes": 120209,
+      "sha256": "9a38931ef19a27a5c3188f7106fe4f82351b1fae7180e1e3a4e6a2fd5e25fb77"
+    },
+    {
+      "path": "平安附加学生住院（A款）医疗保险/product_meta.json",
+      "size_bytes": 675,
+      "sha256": "d7202a4ae94e581f00e36db921fa5a4b6ef0673d6c083f3b51527742a7ff20c0"
+    },
+    {
+      "path": "平安附加学生住院（A款）医疗保险/产品说明书.pdf",
+      "size_bytes": 199542,
+      "sha256": "036063960348d3d36c39e7a51468ef820f582b53339ddae28e76413bc7fae022"
+    },
+    {
+      "path": "平安附加学生住院（A款）医疗保险/保险条款.pdf",
+      "size_bytes": 431852,
+      "sha256": "f712a16b9be52fcc474e01ad5198c2059b4029dec4c4daa35d6e716402f09a12"
+    },
+    {
+      "path": "平安附加学生住院（A款）医疗保险/费率表.pdf",
+      "size_bytes": 211792,
+      "sha256": "acfc91f5f5c9cf0db224ddfa215f3053302b94db6c233a28f140e6874f1c0219"
+    },
+    {
+      "path": "平安附加学生住院（C款）医疗保险/product_meta.json",
+      "size_bytes": 675,
+      "sha256": "1b3fe8f44d29b83ca9825a4937124db13b2917573edc4d80cff7d75e94cc209a"
+    },
+    {
+      "path": "平安附加学生住院（C款）医疗保险/产品说明书.pdf",
+      "size_bytes": 232688,
+      "sha256": "778852542be16b4f2c50e58a0e87e5b15d0432960584e6c88f2ebf6761bd19b7"
+    },
+    {
+      "path": "平安附加学生住院（C款）医疗保险/保险条款.pdf",
+      "size_bytes": 434324,
+      "sha256": "c34e88d0c6e741036afb9aedbf782bfe7c570af2021195a13f2c154faef0c91a"
+    },
+    {
+      "path": "平安附加学生住院（C款）医疗保险/费率表.pdf",
+      "size_bytes": 908503,
+      "sha256": "08b45ab9fbb86fd5aebd06ade38870c6f33c2850e37d70450215b7b543bacffc"
+    },
+    {
+      "path": "平安附加学生幼儿住院（A款）医疗保险/product_meta.json",
+      "size_bytes": 681,
+      "sha256": "a53f95470c9499473f2942230ddb17b0756c1aba1c6305597210c226df0afb19"
+    },
+    {
+      "path": "平安附加学生幼儿住院（A款）医疗保险/产品说明书.pdf",
+      "size_bytes": 207657,
+      "sha256": "e99b646b770fce5f59086977341ad112c0db48deebb731f05fb89af2a555ef19"
+    },
+    {
+      "path": "平安附加学生幼儿住院（A款）医疗保险/保险条款.pdf",
+      "size_bytes": 444547,
+      "sha256": "ec7109e289663cdd3bff1e2c161ea43288d66d597c49fc93240fd1f3c8e63b04"
+    },
+    {
+      "path": "平安附加学生幼儿住院（A款）医疗保险/费率表.pdf",
+      "size_bytes": 272952,
+      "sha256": "dd121cf09642376a0f74dcb4b597e2eb2ef3f34cfaa376378aed12fc6fb80f57"
+    },
+    {
+      "path": "平安附加学生幼儿特定疾病住院医疗保险/product_meta.json",
+      "size_bytes": 683,
+      "sha256": "274720c9211301777bad29176af1bcca26011b1719e995c69c382a18a5fab1b4"
+    },
+    {
+      "path": "平安附加学生幼儿特定疾病住院医疗保险/产品说明书.pdf",
+      "size_bytes": 204595,
+      "sha256": "e442bf19314ae78f8b6fea6d2ec6052b1895b05038e582e53c80c3347c065a81"
+    },
+    {
+      "path": "平安附加学生幼儿特定疾病住院医疗保险/保险条款.pdf",
+      "size_bytes": 584162,
+      "sha256": "091328093a75ca3a8114bfa7cc883c9f0f46102c7943de7c17b15217f6377196"
+    },
+    {
+      "path": "平安附加学生幼儿特定疾病住院医疗保险/费率表.pdf",
+      "size_bytes": 118786,
+      "sha256": "d7423f4210b903e00311a32f5cec06e9eef3c55a3b6bbfd136c954f934c1cc41"
+    },
+    {
+      "path": "平安附加学生幼儿门诊急诊医疗保险/product_meta.json",
+      "size_bytes": 677,
+      "sha256": "b6afa6558ff2bc803993605b45316bf636814195bddb084049721cfd3ef75e12"
+    },
+    {
+      "path": "平安附加学生幼儿门诊急诊医疗保险/产品说明书.pdf",
+      "size_bytes": 208900,
+      "sha256": "fe1265cefc9db6d58c58d353941a5ca37429186d4d5c50ff24fb054f03ebc1dc"
+    },
+    {
+      "path": "平安附加学生幼儿门诊急诊医疗保险/保险条款.pdf",
+      "size_bytes": 443900,
+      "sha256": "95e8ab72dff89e8eb0f6db3a84949f983fceafb912c6dc36fa3e4f9937393361"
+    },
+    {
+      "path": "平安附加学生幼儿门诊急诊医疗保险/费率表.pdf",
+      "size_bytes": 171336,
+      "sha256": "e21e859e19006c9eeca040d4b8d366a075276c16f00a2e75ea75f617daa5454a"
+    },
+    {
+      "path": "平安附加学生意外（A款）医疗保险/product_meta.json",
+      "size_bytes": 675,
+      "sha256": "904768d99cf301043cb56abc74e5e9a29aa695781a1300b2d52c1bc1500bbe74"
+    },
+    {
+      "path": "平安附加学生意外（A款）医疗保险/产品说明书.pdf",
+      "size_bytes": 201272,
+      "sha256": "c6f7a88be7e279ded43724ef1c203bc9326e55d513a8de0a98d45d20578a3196"
+    },
+    {
+      "path": "平安附加学生意外（A款）医疗保险/保险条款.pdf",
+      "size_bytes": 427136,
+      "sha256": "52ee47085e3205180c4bdf6ba43df7572585670a64dde15a05734187c95f2398"
+    },
+    {
+      "path": "平安附加学生意外（A款）医疗保险/费率表.pdf",
+      "size_bytes": 156593,
+      "sha256": "efc798e96540dee77a61f998fcc88c7c730f6f9ee5f65c9ada2f74d4803e6208"
+    },
+    {
+      "path": "平安附加学生意外（B款）医疗保险/product_meta.json",
+      "size_bytes": 674,
+      "sha256": "76bb3110251ea3db35ba03e9af676aa796a4daaaa1ed8189d7608f35289a06ba"
+    },
+    {
+      "path": "平安附加学生意外（B款）医疗保险/产品说明书.pdf",
+      "size_bytes": 213321,
+      "sha256": "2e836c563c6027048dd73a398724cd2e14a9280724123e124025fa76bde267b9"
+    },
+    {
+      "path": "平安附加学生意外（B款）医疗保险/保险条款.pdf",
+      "size_bytes": 457815,
+      "sha256": "b969b585fa1acaa88f36ee1af31b45d2a74bae0a764cefbe2710879f96cce39b"
+    },
+    {
+      "path": "平安附加学生意外（B款）医疗保险/费率表.pdf",
+      "size_bytes": 228623,
+      "sha256": "1676b654bbdc8efaf58834b7140d54d03f77c9fcfccfc70c99ac07e8d2a99057"
+    },
+    {
+      "path": "平安附加学生短期重疾住院津贴医疗保险/product_meta.json",
+      "size_bytes": 683,
+      "sha256": "091c9ca172f5d984ad4c3e19e14ba8fbf976ef100a102e554257fc07fa809d7a"
+    },
+    {
+      "path": "平安附加学生短期重疾住院津贴医疗保险/产品说明书.pdf",
+      "size_bytes": 270586,
+      "sha256": "7f3b200814c417d063a5e3ff85fcd7652f9f948eedf99c144a8efe6a96ec7a9a"
+    },
+    {
+      "path": "平安附加学生短期重疾住院津贴医疗保险/保险条款.pdf",
+      "size_bytes": 708959,
+      "sha256": "b401ffba077f9a0823300b3153f636fc6cd1defa1e948a5f535bde6a560d346e"
+    },
+    {
+      "path": "平安附加学生短期重疾住院津贴医疗保险/费率表.pdf",
+      "size_bytes": 156943,
+      "sha256": "fd59b089f37727007f7e8faeeffa2603e09b7d82a152f63bc178053282fb473a"
+    },
+    {
+      "path": "平安附加学生重大疾病保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "a7a9c8bc4d1f9422bf29578404972a807dd0ed4f547de95e7bac89b9d12262e0"
+    },
+    {
+      "path": "平安附加学生重大疾病保险/产品说明书.pdf",
+      "size_bytes": 189737,
+      "sha256": "e1f0502494d5c0156e1771a9cbfe33fc0eb7063ad4a92a07c03d130b9b5e8d85"
+    },
+    {
+      "path": "平安附加学生重大疾病保险/保险条款.pdf",
+      "size_bytes": 683712,
+      "sha256": "d5c3c021e049b6c8ddf5330942538e1eb9c6afba07303942e5c3e9a2e8b4d407"
+    },
+    {
+      "path": "平安附加学生重大疾病保险/费率表.pdf",
+      "size_bytes": 113172,
+      "sha256": "8a424b872d36be3b6556374d8f08f17100fb540b3d00199f88fd9633bc870efc"
+    },
+    {
+      "path": "平安附加学生门诊急诊医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "d1c403ba56311da50710d3803d9a53bf63640aaf8374b83877684ad5d80fca54"
+    },
+    {
+      "path": "平安附加学生门诊急诊医疗保险/产品说明书.pdf",
+      "size_bytes": 199166,
+      "sha256": "db20fca9b277cc213d7b028c63afdee0b75c707def3b67307d3e8ac79b1318e2"
+    },
+    {
+      "path": "平安附加学生门诊急诊医疗保险/保险条款.pdf",
+      "size_bytes": 435551,
+      "sha256": "29cae60570a17861ea1d99dbbb6831de8f51059eb052703ee266edba8f6caded"
+    },
+    {
+      "path": "平安附加学生门诊急诊医疗保险/费率表.pdf",
+      "size_bytes": 166854,
+      "sha256": "876541476ea45794454d484ceebfa39dd66baa592228d81825e7128713187909"
+    },
+    {
+      "path": "平安附加守护百分百（2026）提前给付重大疾病保险/product_meta.json",
+      "size_bytes": 709,
+      "sha256": "b8e8eb55ec5f5e7af7b2bd36b89b29551e40f10b3f0a1674907b68105bdbcfc5"
+    },
+    {
+      "path": "平安附加守护百分百（2026）提前给付重大疾病保险/产品说明书.pdf",
+      "size_bytes": 432387,
+      "sha256": "02bb2f2bd0247d19d097b65d880334bf0e8401cf9c9f61b431c123070ac91c95"
+    },
+    {
+      "path": "平安附加守护百分百（2026）提前给付重大疾病保险/保险条款.pdf",
+      "size_bytes": 1163899,
+      "sha256": "49042161ab876fdf4815f8f935ba0d4866f5631b76e6fddf05845c6ceb4306f1"
+    },
+    {
+      "path": "平安附加守护百分百（2026）提前给付重大疾病保险/费率表.pdf",
+      "size_bytes": 141225,
+      "sha256": "890a5902ec9b21ba0a1053ec8a514cf8ad3ef5536a9e9a823683ab0ab4f1a3d3"
+    },
+    {
+      "path": "平安附加安佑福（超能版）多次给付重大疾病保险/product_meta.json",
+      "size_bytes": 708,
+      "sha256": "1ac188c4d13eed1142554229c1d688e4e13b8d03784d18ac0ac429441171c136"
+    },
+    {
+      "path": "平安附加安佑福（超能版）多次给付重大疾病保险/产品说明书.pdf",
+      "size_bytes": 174597,
+      "sha256": "f3602cc9a6262fff935d835b7880aeadc6389dc1f8db1454c22ff3018b3f57ea"
+    },
+    {
+      "path": "平安附加安佑福（超能版）多次给付重大疾病保险/保险条款.pdf",
+      "size_bytes": 1004450,
+      "sha256": "7f0b525f3af4bad53e693ab36596fa7dc885f37b04421c558e8dd73de4d0486a"
+    },
+    {
+      "path": "平安附加安佑福（超能版）多次给付重大疾病保险/费率表.pdf",
+      "size_bytes": 107288,
+      "sha256": "fae022281d034be09542c3b32f3b0cfb849bd55d1b5ba7f7dab074ae1ba58c4a"
+    },
+    {
+      "path": "平安附加安守护护理保险/product_meta.json",
+      "size_bytes": 600,
+      "sha256": "2e739dbb86d6bed49ad43485344c685647103203f03728beacd761755c519895"
+    },
+    {
+      "path": "平安附加安守护护理保险/产品说明书.pdf",
+      "size_bytes": 234559,
+      "sha256": "54380f8cbc33bc40be354899dce1270ea7013859d1224e1cd6fbf39918f84294"
+    },
+    {
+      "path": "平安附加安守护护理保险/保险条款.pdf",
+      "size_bytes": 654370,
+      "sha256": "37c49fb676f0bfda734d5affd935fc9ebda799aa2385ba32303d566083346072"
+    },
+    {
+      "path": "平安附加安守护护理保险/费率表.pdf",
+      "size_bytes": 65671,
+      "sha256": "72715cadf78d6bb4aae965d80908da61f58099519b4162d41a5a00ef5327347d"
+    },
+    {
+      "path": "平安附加定期（2026）两全保险/product_meta.json",
+      "size_bytes": 682,
+      "sha256": "b600d79e8d3a8e2653fc647f2c4c23e1add7e96ee65f0227a3bfc26483dd9d4a"
+    },
+    {
+      "path": "平安附加定期（2026）两全保险/产品说明书.pdf",
+      "size_bytes": 127009,
+      "sha256": "a808dd4e1e54dbc4e6c27490122fccbb9f2cdbb461ad6fbf9dbc03e83c6ce553"
+    },
+    {
+      "path": "平安附加定期（2026）两全保险/保险条款.pdf",
+      "size_bytes": 396795,
+      "sha256": "9f779310dcb2beac3464532ac0837950c760a421bb568b05737dce571e247cb4"
+    },
+    {
+      "path": "平安附加定期（2026）两全保险/费率表.pdf",
+      "size_bytes": 102253,
+      "sha256": "21a7c55aa2bd88c8e151b2f0baee43ad2bb1a5a16c6a3a67016eb33ee3c7ad3e"
+    },
+    {
+      "path": "平安附加定期（2026）意外伤害保险/product_meta.json",
+      "size_bytes": 694,
+      "sha256": "d63d73678481a453e19d49ce6bef133ba2e7cd5a0dfca1db0320cfe947abd96d"
+    },
+    {
+      "path": "平安附加定期（2026）意外伤害保险/产品说明书.pdf",
+      "size_bytes": 146386,
+      "sha256": "733da5f8b62930d896ab5dfa26ed9d1d207e02c89edf25a24c320cd73641b213"
+    },
+    {
+      "path": "平安附加定期（2026）意外伤害保险/保险条款.pdf",
+      "size_bytes": 454637,
+      "sha256": "cea2f7ae308425ad81cd0a2de1ba3d1a75008bd680bbe4f3e9e814c3f3011ded"
+    },
+    {
+      "path": "平安附加定期（2026）意外伤害保险/费率表.pdf",
+      "size_bytes": 102516,
+      "sha256": "18e5718db0ee51923f5598b691fc7bb332e52f9adb75004cb9f8a22d29b84e2f"
+    },
+    {
+      "path": "平安附加少儿特疾豁免保险费疾病保险/product_meta.json",
+      "size_bytes": 692,
+      "sha256": "965dfe6f80ef96dea10e715cc72668d6f058378d8d87f8fc24cf4d13e0de2c21"
+    },
+    {
+      "path": "平安附加少儿特疾豁免保险费疾病保险/产品说明书.pdf",
+      "size_bytes": 144867,
+      "sha256": "0c4fd6f250668235af87b0f5fcba3d11d5b74f0260f610e37312bb5332a2d660"
+    },
+    {
+      "path": "平安附加少儿特疾豁免保险费疾病保险/保险条款.pdf",
+      "size_bytes": 556004,
+      "sha256": "6a51d9449aec36f81a28f170574347be67672813f549868986e16f99ec4f9ced"
+    },
+    {
+      "path": "平安附加少儿特疾豁免保险费疾病保险/费率表.pdf",
+      "size_bytes": 86067,
+      "sha256": "80010285a8e45ee1a0dc116e1bf2956f064d57b3b68d931333901447084bb687"
+    },
+    {
+      "path": "平安附加少儿（2026）定期寿险/product_meta.json",
+      "size_bytes": 682,
+      "sha256": "b2cc3a275553bfb7d1252ac9e7691f47c4beab91dd3599f9bf3b59cfcb54b779"
+    },
+    {
+      "path": "平安附加少儿（2026）定期寿险/产品说明书.pdf",
+      "size_bytes": 174964,
+      "sha256": "0b4d25903b7ec9e7d8ee681a33f975a87e697d4933075c0946e5ec98e1fe1658"
+    },
+    {
+      "path": "平安附加少儿（2026）定期寿险/保险条款.pdf",
+      "size_bytes": 421587,
+      "sha256": "881f20c24279404eab72fdae8b98b15f1d1ee010041b96dedd64896c95132ce9"
+    },
+    {
+      "path": "平安附加少儿（2026）定期寿险/费率表.pdf",
+      "size_bytes": 95107,
+      "sha256": "5aaf56ff59d699806a5d9fbca83ec3159bb31fdd1eec5929d7208d7adfcdf3c2"
+    },
+    {
+      "path": "平安附加广西学生意外伤害保险/product_meta.json",
+      "size_bytes": 676,
+      "sha256": "e02c1d293e3cd9369b697a2292ee5153ce08c4a2d806fa999cde08c4faef60a7"
+    },
+    {
+      "path": "平安附加广西学生意外伤害保险/产品说明书.pdf",
+      "size_bytes": 201638,
+      "sha256": "3a058836ad38ad86695088bfc9114351c1844d9b84993d7da9d8e4999496c378"
+    },
+    {
+      "path": "平安附加广西学生意外伤害保险/保险条款.pdf",
+      "size_bytes": 397273,
+      "sha256": "945d2fa03a4ecaa0df66b3a8eca96f56b16eb692626f7144f24e3c06aa3c4f99"
+    },
+    {
+      "path": "平安附加广西学生意外伤害保险/费率表.pdf",
+      "size_bytes": 61669,
+      "sha256": "44e5e0a072e9ef6afbe5fbf7dee6a1aa4f59bf56f9c5b96cd8aaaf9a2d7c2b74"
+    },
+    {
+      "path": "平安附加恶性肿瘤及原位癌医疗保险/product_meta.json",
+      "size_bytes": 677,
+      "sha256": "04fc476409d8e3c86e2ef84ec58946a547766f5d6b41795f110bfdf969e0fcc5"
+    },
+    {
+      "path": "平安附加恶性肿瘤及原位癌医疗保险/产品说明书.pdf",
+      "size_bytes": 231206,
+      "sha256": "ede4d2feaec3d95b5daaf38c0f7e454638c3c54d8d69fa0bd735d116cf0c730b"
+    },
+    {
+      "path": "平安附加恶性肿瘤及原位癌医疗保险/保险条款.pdf",
+      "size_bytes": 509635,
+      "sha256": "6108b27f900e6a71b39fe597710090f81e12c01f384871020603b5cccd76fc84"
+    },
+    {
+      "path": "平安附加恶性肿瘤及原位癌医疗保险/费率表.pdf",
+      "size_bytes": 99379,
+      "sha256": "35ff74d193437d8e6676197c1e7377e78226e7f7157e20e146ca4ea8d894b855"
+    },
+    {
+      "path": "平安附加恶性肿瘤团体医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "1089bd7b57033e046cdb888b94fdb60a19c3513cc90e2b6a031798c0b8cb9206"
+    },
+    {
+      "path": "平安附加恶性肿瘤团体医疗保险/产品说明书.pdf",
+      "size_bytes": 176824,
+      "sha256": "6c0d868b455451caf425fb5024b78400643bb547f38b3a58d6cd06c6a594a3e0"
+    },
+    {
+      "path": "平安附加恶性肿瘤团体医疗保险/保险条款.pdf",
+      "size_bytes": 469683,
+      "sha256": "1eaa5dae5bf0fd7aa2e91b311d91d46c36fa9f8bafaa0d4872a3e8f1e29a8583"
+    },
+    {
+      "path": "平安附加恶性肿瘤团体医疗保险/费率表.pdf",
+      "size_bytes": 58254,
+      "sha256": "c738c7a983ee612db8ac4185dbfec9f8dee882e86fb10fa9a5b5c18ab711f8f6"
+    },
+    {
+      "path": "平安附加意外伤害住院日额医疗保险（2008）/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "f9fb8e4f79be6c730858b55e5f7bd7c68f1bb8907b399e837331be6909475039"
+    },
+    {
+      "path": "平安附加意外伤害住院日额医疗保险（2008）/产品说明书.pdf",
+      "size_bytes": 206271,
+      "sha256": "fb6ce88b35d850b6321e164642ed2c3f1b9b4a8b08be78e356c5977687591d7c"
+    },
+    {
+      "path": "平安附加意外伤害住院日额医疗保险（2008）/保险条款.pdf",
+      "size_bytes": 473597,
+      "sha256": "38fb48e7decc4a684c3282163c77565ca5f7053d7ab68a2f5c3db09f5e842b16"
+    },
+    {
+      "path": "平安附加意外伤害住院日额医疗保险（2008）/费率表.pdf",
+      "size_bytes": 74932,
+      "sha256": "9db39896927a6f2525b4150000203fa8e7ec00e7b5dfe817cd5a6432ce977411"
+    },
+    {
+      "path": "平安附加意外伤害医疗保险（A）/product_meta.json",
+      "size_bytes": 650,
+      "sha256": "3e3a2c830533afa7d697872b89f8fbcda0dc55824ba73713ce6d0da3e4eb0902"
+    },
+    {
+      "path": "平安附加意外伤害医疗保险（A）/产品说明书.pdf",
+      "size_bytes": 209360,
+      "sha256": "79d69b38f9fef0da154b8b686a0e353252c8a025b33d2b863ce5536b26629678"
+    },
+    {
+      "path": "平安附加意外伤害医疗保险（A）/保险条款.pdf",
+      "size_bytes": 497944,
+      "sha256": "2e023eab46e66da9aa7a20a51bf7e9886529d694bbaffa5451d2ce64c158e559"
+    },
+    {
+      "path": "平安附加意外伤害医疗保险（A）/费率表.pdf",
+      "size_bytes": 78164,
+      "sha256": "819dc1f80fa5f688bc89774f5e6c5356a05cbe4f3ebd4f5ffb358bef9e26f430"
+    },
+    {
+      "path": "平安附加意外伤害团体医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "fbef07d7cf220ba203b5f8eff24613455daf8a3cc036d63cf772645bb6fec819"
+    },
+    {
+      "path": "平安附加意外伤害团体医疗保险/产品说明书.pdf",
+      "size_bytes": 190685,
+      "sha256": "207259c69022fff01c7bf760f5901a7fe2d9be927d71273e9f7dad1188be8008"
+    },
+    {
+      "path": "平安附加意外伤害团体医疗保险/保险条款.pdf",
+      "size_bytes": 421676,
+      "sha256": "d459f7f26a0e1af1ad8e92acb873322c094566deadcb88b7c6b63d6ed5894767"
+    },
+    {
+      "path": "平安附加意外伤害团体医疗保险/费率表.pdf",
+      "size_bytes": 73061,
+      "sha256": "7b831aa0a3c2284349e7a2e6dcfc66bbc64a7264cc81f73ebedbc9795780bdb8"
+    },
+    {
+      "path": "平安附加意外住院津贴团体医疗保险/product_meta.json",
+      "size_bytes": 677,
+      "sha256": "579f0f7fe8aad7e6b6b95caa12dd8cc8af3057558fcfc110ef5e144640ccf788"
+    },
+    {
+      "path": "平安附加意外住院津贴团体医疗保险/产品说明书.pdf",
+      "size_bytes": 171643,
+      "sha256": "4deff31191337fade07d349bb77e55440520cfd092ea02aadb8639085a0008ba"
+    },
+    {
+      "path": "平安附加意外住院津贴团体医疗保险/保险条款.pdf",
+      "size_bytes": 386604,
+      "sha256": "968f71d9396d57d272b87bad2715bb140347601916fd61cb5ec6e9de1fcb243e"
+    },
+    {
+      "path": "平安附加意外住院津贴团体医疗保险/费率表.pdf",
+      "size_bytes": 53363,
+      "sha256": "eeb339a252a59a99dec5b15644effb708772f98ec673bb6ffd8b895dfc060ca2"
+    },
+    {
+      "path": "平安附加意外（A款）医疗保险/product_meta.json",
+      "size_bytes": 669,
+      "sha256": "6cd4c0ed7eb12b48fe66a5dc2383f5716de9f7c05cde0d1d1b21184aab4f1ed9"
+    },
+    {
+      "path": "平安附加意外（A款）医疗保险/产品说明书.pdf",
+      "size_bytes": 204412,
+      "sha256": "fe4ce3a30c95c06cc316e1a40e19b4bb85718beada480e174403dda7b4eb646e"
+    },
+    {
+      "path": "平安附加意外（A款）医疗保险/保险条款.pdf",
+      "size_bytes": 436557,
+      "sha256": "77d45dca58f7725c8bdbd9d5ef0c330bf353b39def5e81d4f589166312da1a1e"
+    },
+    {
+      "path": "平安附加意外（A款）医疗保险/费率表.pdf",
+      "size_bytes": 149537,
+      "sha256": "1160e0922fe30f0f62de2364333b3f56c8334cbfc47451b53df754dfa9607315"
+    },
+    {
+      "path": "平安附加旅行意外伤害保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "62b0e3dc7651049bca6b901d49198ee1cdefcfa657356ae7119f09ca994717f2"
+    },
+    {
+      "path": "平安附加旅行意外伤害保险/产品说明书.pdf",
+      "size_bytes": 191148,
+      "sha256": "fcdfe3e1a388235c770bbf337de0e1f5f2a74699da3e3d85b1c79856f55e1b5d"
+    },
+    {
+      "path": "平安附加旅行意外伤害保险/保险条款.pdf",
+      "size_bytes": 409470,
+      "sha256": "54e52a3842c357e9589b20b5c6a15d4ebfb887af191ace702294ab6138787bf0"
+    },
+    {
+      "path": "平安附加旅行意外伤害保险/费率表.pdf",
+      "size_bytes": 58608,
+      "sha256": "646f6e71b64da712255fbc9f63cc5577893a756acbb11f025dfba4a4bbfe013b"
+    },
+    {
+      "path": "平安附加旅行综合医疗保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "4bc567d9891f753b098268f372daec562fb1109b14f497a51f3d273eca8623ce"
+    },
+    {
+      "path": "平安附加旅行综合医疗保险/产品说明书.pdf",
+      "size_bytes": 192787,
+      "sha256": "e286874643006c800f43f555d35665ac44150ff07abc6f1609e799ca716dfc27"
+    },
+    {
+      "path": "平安附加旅行综合医疗保险/保险条款.pdf",
+      "size_bytes": 439711,
+      "sha256": "caae458b7f83b0aa57b4445f1110149d5f93c97decb90a75c22d0e395bb7136f"
+    },
+    {
+      "path": "平安附加旅行综合医疗保险/费率表.pdf",
+      "size_bytes": 124450,
+      "sha256": "d4f31bd04fcc0361acce94d8a8f7bf06607cce86942483b3c8fc5b07ca97ddf0"
+    },
+    {
+      "path": "平安附加爱满分（2026）提前给付重大疾病保险/product_meta.json",
+      "size_bytes": 703,
+      "sha256": "6bda8ad33943fa7767aac0d4d19b651a4f27bc84406f71b54687e30c1829c6da"
+    },
+    {
+      "path": "平安附加爱满分（2026）提前给付重大疾病保险/产品说明书.pdf",
+      "size_bytes": 193525,
+      "sha256": "c2c1fe920f4ba1003a7846566d9ff45514215c0e2eaa217b569797462b95acf1"
+    },
+    {
+      "path": "平安附加爱满分（2026）提前给付重大疾病保险/保险条款.pdf",
+      "size_bytes": 1185973,
+      "sha256": "a52cd36242a7a226ae76ee1b75b8d7b820272efb83f64c1e32473b0b9e1183e5"
+    },
+    {
+      "path": "平安附加爱满分（2026）提前给付重大疾病保险/费率表.pdf",
+      "size_bytes": 90107,
+      "sha256": "501d3228aa9c9941a66ba5d21b6daf49c719b99f459ff362092e9f6ccc3486fd"
+    },
+    {
+      "path": "平安附加特定传染病津贴医疗保险/product_meta.json",
+      "size_bytes": 674,
+      "sha256": "34f820af7206c86a3f6d585f950df438ddd1a69c7028442c48aad552812a5db0"
+    },
+    {
+      "path": "平安附加特定传染病津贴医疗保险/产品说明书.pdf",
+      "size_bytes": 192191,
+      "sha256": "e1b042a2f2747be3672873bda81841faafe4b815eb2d087d02a15467001f8e88"
+    },
+    {
+      "path": "平安附加特定传染病津贴医疗保险/保险条款.pdf",
+      "size_bytes": 435356,
+      "sha256": "409173cb14e6874519906d3908db8c2da3a8ec163e7669fb1f9dfb1a6f5695be"
+    },
+    {
+      "path": "平安附加特定传染病津贴医疗保险/费率表.pdf",
+      "size_bytes": 75866,
+      "sha256": "c73c177a2ec1669a2c4379f32bd0bc04a6cf3b9b043c090efedf275421e9d604"
+    },
+    {
+      "path": "平安附加特定意外医疗保险/product_meta.json",
+      "size_bytes": 664,
+      "sha256": "700231781b8a7af1ce0fc7f95d82a8ea95b93b409551c48f7c34d3d426eee922"
+    },
+    {
+      "path": "平安附加特定意外医疗保险/产品说明书.pdf",
+      "size_bytes": 223484,
+      "sha256": "6f70d4a9884988177586f00cf688ef08357015b594423598ff18a0dac59b7454"
+    },
+    {
+      "path": "平安附加特定意外医疗保险/保险条款.pdf",
+      "size_bytes": 424432,
+      "sha256": "90cd53fe36d1fdc766e57cd6892cc7e9e6c78172069d61eb83b48b5c076b2878"
+    },
+    {
+      "path": "平安附加特定意外医疗保险/费率表.pdf",
+      "size_bytes": 83377,
+      "sha256": "39aecaf99da30cd54d6b66e29a4758d923794f914ca6113577efc51a186f480a"
+    },
+    {
+      "path": "平安附加特定流感住院医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "2fb60f28543131b7e36feb3cafe37f7be50792a95a7ce96654362eabae8d69be"
+    },
+    {
+      "path": "平安附加特定流感住院医疗保险/产品说明书.pdf",
+      "size_bytes": 180286,
+      "sha256": "192cbf1607d9e5c02b95150a24caba7ca744ac9a874752dc314a33876f87610e"
+    },
+    {
+      "path": "平安附加特定流感住院医疗保险/保险条款.pdf",
+      "size_bytes": 402694,
+      "sha256": "e0e63e0707ca1c018e37bb46afc8a67f35207c62b951327628a218f097a6a65b"
+    },
+    {
+      "path": "平安附加特定流感住院医疗保险/费率表.pdf",
+      "size_bytes": 92290,
+      "sha256": "9fdf36589b3abbfc0bbbbb3384041976f16cf7de27f5549ab75e15d8c335002c"
+    },
+    {
+      "path": "平安附加特定药械医疗保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "94aee3505ca5ec38158145e6cc597d29674756903386d549b508b474ae0eb12b"
+    },
+    {
+      "path": "平安附加特定药械医疗保险/产品说明书.pdf",
+      "size_bytes": 288433,
+      "sha256": "678c0464ce04bfbdca353c49d676bc8736de5d616bf2e7a73effd074316d2d82"
+    },
+    {
+      "path": "平安附加特定药械医疗保险/保险条款.pdf",
+      "size_bytes": 609004,
+      "sha256": "43ade6e50c72a050f868aecd9e0d6fdf26756bd2b403a050760b7806a7d4db91"
+    },
+    {
+      "path": "平安附加特定药械医疗保险/费率表.pdf",
+      "size_bytes": 76234,
+      "sha256": "a43fdc6ab795de1e65d6a1fb706f7298f9184ede3341f284711323a33e92eeed"
+    },
+    {
+      "path": "平安附加生殖系统疾病住院津贴医疗保险/product_meta.json",
+      "size_bytes": 683,
+      "sha256": "99e1414e436d17a20652497e8f740f8b40e82ce54273e1f00174e359c6c03b71"
+    },
+    {
+      "path": "平安附加生殖系统疾病住院津贴医疗保险/产品说明书.pdf",
+      "size_bytes": 190121,
+      "sha256": "07907d226f5c5d1281aa406f58d9821dea8234c81e39173fbb5f7986109cd24d"
+    },
+    {
+      "path": "平安附加生殖系统疾病住院津贴医疗保险/保险条款.pdf",
+      "size_bytes": 477401,
+      "sha256": "4c444dd277d4605cbaaec6db2b3423fc89c5b99e9ce933ebc91121a31ecf59c5"
+    },
+    {
+      "path": "平安附加生殖系统疾病住院津贴医疗保险/费率表.pdf",
+      "size_bytes": 63880,
+      "sha256": "d00eb8de8cb62d643f3b7e5ceabbd091bc906de2ba3ff99f8bc29665585c95c4"
+    },
+    {
+      "path": "平安附加男女性特定疾病保险/product_meta.json",
+      "size_bytes": 668,
+      "sha256": "d3c84858b6c7430c0e6e5e9bf8f2523599a8b2441c5169833d8cefc0e0f19070"
+    },
+    {
+      "path": "平安附加男女性特定疾病保险/产品说明书.pdf",
+      "size_bytes": 162931,
+      "sha256": "e16a1d445883ec19b9f5cc8fbb76f38b6c0b2472e39225e78c05d3353c6e16b3"
+    },
+    {
+      "path": "平安附加男女性特定疾病保险/保险条款.pdf",
+      "size_bytes": 456964,
+      "sha256": "cb3cce5a1e880d8200c0666b7769ce86bdf00beb50276272235b7bb99f1f880b"
+    },
+    {
+      "path": "平安附加男女性特定疾病保险/费率表.pdf",
+      "size_bytes": 81614,
+      "sha256": "89da8695d6ebcd13bfe25312ba28ed2624a72e654c0aa5405caf197293d26d74"
+    },
+    {
+      "path": "平安附加短期住院医疗保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "ebf96777874e48fdd6883183705d65e2906b5cc8c5efee6a2dbf7eb4080abe25"
+    },
+    {
+      "path": "平安附加短期住院医疗保险/产品说明书.pdf",
+      "size_bytes": 197580,
+      "sha256": "8d4321384cf8b40e3d03f2ea7bb39823ba7df2aedb0eedf893d25ef31e7a7607"
+    },
+    {
+      "path": "平安附加短期住院医疗保险/保险条款.pdf",
+      "size_bytes": 433967,
+      "sha256": "4147449929fcc054d781602da33ef908387b617d5d9ead931ae8e96f3d3a814d"
+    },
+    {
+      "path": "平安附加短期住院医疗保险/费率表.pdf",
+      "size_bytes": 275853,
+      "sha256": "e5383f7b82e25dd86ad85d194d89d12463d3f893c6d118b9d87d155425c8beff"
+    },
+    {
+      "path": "平安附加短期住院津贴医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "9a5200bb0980e491301d29248c9ddc3f69f846b175ce93f58a157376140c1640"
+    },
+    {
+      "path": "平安附加短期住院津贴医疗保险/产品说明书.pdf",
+      "size_bytes": 205309,
+      "sha256": "49d009ee114ce3fcd3650a901c1a552adfb5f87b59a6e51d99a6081d7d09c2a6"
+    },
+    {
+      "path": "平安附加短期住院津贴医疗保险/保险条款.pdf",
+      "size_bytes": 509879,
+      "sha256": "f08a2e1995c2cbf2aeca8fd0cd2c0d4260e5b9cade797ec1f17967972e1cd8e8"
+    },
+    {
+      "path": "平安附加短期住院津贴医疗保险/费率表.pdf",
+      "size_bytes": 82322,
+      "sha256": "cafa27b9eb4b0e7d43bb5782c32b3ba8fec1b007602caf0d9db18cb9c508b0ba"
+    },
+    {
+      "path": "平安附加短期学生传染病医疗保险/product_meta.json",
+      "size_bytes": 674,
+      "sha256": "381fd9f29a3b9d65cacb73d3b3878259f1b31a5c5890b02c1b661cda3107999c"
+    },
+    {
+      "path": "平安附加短期学生传染病医疗保险/产品说明书.pdf",
+      "size_bytes": 185021,
+      "sha256": "33f501a8f96223389ce9bded041d5f8f3ac4bb435d4d12214f8aef6870db5fb1"
+    },
+    {
+      "path": "平安附加短期学生传染病医疗保险/保险条款.pdf",
+      "size_bytes": 424457,
+      "sha256": "b3cf52c297f19156de1470e7d017dfafaac34b095f188431f8e4ed1330949ec4"
+    },
+    {
+      "path": "平安附加短期学生传染病医疗保险/费率表.pdf",
+      "size_bytes": 131071,
+      "sha256": "3dcabf4184f53955dd6aebeedab0d061ab1f922a87b6814c2c3c3fba92f5fa3f"
+    },
+    {
+      "path": "平安附加短期学生幼儿意外伤害保险/product_meta.json",
+      "size_bytes": 682,
+      "sha256": "8158b162874281f0a8d9d1a575e1a00736500faf3a37fa3d20e23d6a3e2875ad"
+    },
+    {
+      "path": "平安附加短期学生幼儿意外伤害保险/产品说明书.pdf",
+      "size_bytes": 244611,
+      "sha256": "98b01c22cb661706106ea8d94ecc8f411fd93ee9c43df24d30de4e8a6f90a855"
+    },
+    {
+      "path": "平安附加短期学生幼儿意外伤害保险/保险条款.pdf",
+      "size_bytes": 545683,
+      "sha256": "2b614fac4c676c7d3f6deee983cca296f674e5a902d8e287b94a2bca92ad546a"
+    },
+    {
+      "path": "平安附加短期学生幼儿意外伤害保险/费率表.pdf",
+      "size_bytes": 78848,
+      "sha256": "0de193273ad315842a1ea86b3d9c770695b038c29b2dda2ebc3667bc1c155661"
+    },
+    {
+      "path": "平安附加短期学生意外医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "6529a07b201f6e386f40e9c543674237e7d5faf6330ff618260c8f7506f88bc6"
+    },
+    {
+      "path": "平安附加短期学生意外医疗保险/产品说明书.pdf",
+      "size_bytes": 209729,
+      "sha256": "500d639b3240e5c4d67bdcc7bd45d4eabec29b0c4396f21bed175aea106263fc"
+    },
+    {
+      "path": "平安附加短期学生意外医疗保险/保险条款.pdf",
+      "size_bytes": 454614,
+      "sha256": "18bdddd1456f4407b9f5288e64386fcf6bd1f8ef4d2895e6b63ad0e8999fa375"
+    },
+    {
+      "path": "平安附加短期学生意外医疗保险/费率表.pdf",
+      "size_bytes": 172704,
+      "sha256": "f5cded61a0549b17e83f80d882fabaaf6cac8433afd4b896f2a4bd3abc368314"
+    },
+    {
+      "path": "平安附加短期学生重大疾病保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "663566e9b97fd3573f3e531a28fbb339971cd83d2d0fca9deaaab8d8d508f528"
+    },
+    {
+      "path": "平安附加短期学生重大疾病保险/产品说明书.pdf",
+      "size_bytes": 190037,
+      "sha256": "3819eee5788c34caf18d1e2293ea65ba6dee7074cd19073178db1d6e3e3a845d"
+    },
+    {
+      "path": "平安附加短期学生重大疾病保险/保险条款.pdf",
+      "size_bytes": 683587,
+      "sha256": "b1086d4936c62cfee73f2a0376bed807d6669301bb92a9920c0893202318ef69"
+    },
+    {
+      "path": "平安附加短期学生重大疾病保险/费率表.pdf",
+      "size_bytes": 141064,
+      "sha256": "bb5a98ef1836e7e806afa35603e1e1d0e9c3c71b6521e8ef1c44f92b698772d8"
+    },
+    {
+      "path": "平安附加短期学生食物中毒住院医疗保险/product_meta.json",
+      "size_bytes": 683,
+      "sha256": "ca7e1e55b345c73a93c74e9ae6bbd58035a52c346f29f52572754a41d9e22a7c"
+    },
+    {
+      "path": "平安附加短期学生食物中毒住院医疗保险/产品说明书.pdf",
+      "size_bytes": 172872,
+      "sha256": "6a58cf36615ff708f416354baf027c03fce445ef50dafacc99a5d47fee891df3"
+    },
+    {
+      "path": "平安附加短期学生食物中毒住院医疗保险/保险条款.pdf",
+      "size_bytes": 381143,
+      "sha256": "9154c10915340af7bbff00abcdc831cff7b185f5e275de819d16d26dfa56de68"
+    },
+    {
+      "path": "平安附加短期学生食物中毒住院医疗保险/费率表.pdf",
+      "size_bytes": 96998,
+      "sha256": "e8ad17ac29fbf36a14761f3147f1c12c0b50bfcc63d577cd3e0f3aec75659444"
+    },
+    {
+      "path": "平安附加短期意外医疗保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "ba5cfcb781996b3bccd84b370bde462b88afdace5bee2b15bdd1c8871b68a77c"
+    },
+    {
+      "path": "平安附加短期意外医疗保险/产品说明书.pdf",
+      "size_bytes": 210397,
+      "sha256": "f1f8923076b4f07db0183a1f456e927609015de613097ef4d8c971708f2612ea"
+    },
+    {
+      "path": "平安附加短期意外医疗保险/保险条款.pdf",
+      "size_bytes": 448182,
+      "sha256": "c3029f99afd389858e342ace60eb6ddddafc07da7a50d6e8e5c3a9a1646d97fd"
+    },
+    {
+      "path": "平安附加短期意外医疗保险/费率表.pdf",
+      "size_bytes": 280786,
+      "sha256": "8ee858a77f9ea39700f9eef92072f410a638edd5327e18cd872c4e3c55eb2499"
+    },
+    {
+      "path": "平安附加短期重大疾病住院津贴医疗保险/product_meta.json",
+      "size_bytes": 683,
+      "sha256": "93b21a4d0859eca69b07071b7ae5207bfb2feb29205bbf14246633ef225a9bd8"
+    },
+    {
+      "path": "平安附加短期重大疾病住院津贴医疗保险/产品说明书.pdf",
+      "size_bytes": 206094,
+      "sha256": "a82eff2080298c755fc8b6bcce4f3e98dd87ac098190c16fd665bcc8d7553aea"
+    },
+    {
+      "path": "平安附加短期重大疾病住院津贴医疗保险/保险条款.pdf",
+      "size_bytes": 585718,
+      "sha256": "94b42b9cd2144346225bfcc85fe0298beb2977529358709ce9f8506043d51e3f"
+    },
+    {
+      "path": "平安附加短期重大疾病住院津贴医疗保险/费率表.pdf",
+      "size_bytes": 148498,
+      "sha256": "2c7ab63a53791f4f12878177a5c8ef78dd24bafc5581a838419850f2508656fc"
+    },
+    {
+      "path": "平安附加短期（A款）意外伤害保险/product_meta.json",
+      "size_bytes": 681,
+      "sha256": "cd4b518e7de13a7b587d9836845667ddfb281e075475c0e92fff2fe9c781f144"
+    },
+    {
+      "path": "平安附加短期（A款）意外伤害保险/产品说明书.pdf",
+      "size_bytes": 242403,
+      "sha256": "d9608a47046fc7b0ca92247af2a295388531a794c40aab8152c3298a391b6dfe"
+    },
+    {
+      "path": "平安附加短期（A款）意外伤害保险/保险条款.pdf",
+      "size_bytes": 524427,
+      "sha256": "8be202f5666d8babdb5c5ddac23b30ca60bbb23786873e2a53e3ea278cb31e36"
+    },
+    {
+      "path": "平安附加短期（A款）意外伤害保险/费率表.pdf",
+      "size_bytes": 80113,
+      "sha256": "ef7c4a6c68dde1b3d413a6bc772e20848888883dedfd74c4d4c8ab12d734718a"
+    },
+    {
+      "path": "平安附加短期（B款）意外伤害保险/product_meta.json",
+      "size_bytes": 680,
+      "sha256": "76176a03d0f4c23f95a6ee9557ef98b451a0ba3d140a7754de5f5e89ad4a638f"
+    },
+    {
+      "path": "平安附加短期（B款）意外伤害保险/产品说明书.pdf",
+      "size_bytes": 207772,
+      "sha256": "626be0c5aeba1504066e83f46cfa7fcbed8e73c20bdb6c30bbe6f41b034acbd4"
+    },
+    {
+      "path": "平安附加短期（B款）意外伤害保险/保险条款.pdf",
+      "size_bytes": 541806,
+      "sha256": "d770e6080e1033c3d8755652040efd0e8a4dc1ad3af2e6246e7cabf655ab524b"
+    },
+    {
+      "path": "平安附加短期（B款）意外伤害保险/费率表.pdf",
+      "size_bytes": 79163,
+      "sha256": "462e9cd1c3d0b74ff9f6f4c13db8009218fe925f28c21b3546eea27ed346efc0"
+    },
+    {
+      "path": "平安附加福满分（2026）提前给付重大疾病保险/product_meta.json",
+      "size_bytes": 703,
+      "sha256": "c025c8e92e170b5ee306c849e210d0f294a2f842513296daad898deff5016933"
+    },
+    {
+      "path": "平安附加福满分（2026）提前给付重大疾病保险/产品说明书.pdf",
+      "size_bytes": 221252,
+      "sha256": "c5d44352eb6cee874ebcf969254f5c0b3d870d1fdbedc84e0c5e58b1db60827f"
+    },
+    {
+      "path": "平安附加福满分（2026）提前给付重大疾病保险/保险条款.pdf",
+      "size_bytes": 1159469,
+      "sha256": "8dca381ed2c0852594a716dbb807b8337002e5ffc6c4c590782ba52d91ee91d9"
+    },
+    {
+      "path": "平安附加福满分（2026）提前给付重大疾病保险/费率表.pdf",
+      "size_bytes": 193423,
+      "sha256": "01f81b870b9b5bb46f067dd447acf507b7ff00cda2eab6aa005ef95780ac4a93"
+    },
+    {
+      "path": "平安附加综合健康医疗保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "705c7f4db6454385388692e7f55c5512fa9da25090b11887eeabd53a361ef5f0"
+    },
+    {
+      "path": "平安附加综合健康医疗保险/产品说明书.pdf",
+      "size_bytes": 211382,
+      "sha256": "51c2ff1b5d0c5a9ce26ecfc99a9d20dbe42a1630fb0f40942df41d5117b32876"
+    },
+    {
+      "path": "平安附加综合健康医疗保险/保险条款.pdf",
+      "size_bytes": 682981,
+      "sha256": "201fca06a0c51aa18c639016484b7b8cfdf5701fb81aec04992632f2862f4868"
+    },
+    {
+      "path": "平安附加综合健康医疗保险/费率表.pdf",
+      "size_bytes": 307094,
+      "sha256": "fadd96ae74711ba3ee56caed397177872f7ed506882e0284617cc5fa2cf7709c"
+    },
+    {
+      "path": "平安附加老年人住院医疗保险/product_meta.json",
+      "size_bytes": 668,
+      "sha256": "4f748b8961d07a7edd948d55acba81b7e86fe1c7de4ddc7959115052e431b493"
+    },
+    {
+      "path": "平安附加老年人住院医疗保险/产品说明书.pdf",
+      "size_bytes": 205046,
+      "sha256": "c5826b84e2dc56da0b02e8d5b55427af7eae8ebbc00f08daaec71f5efd2b8a4c"
+    },
+    {
+      "path": "平安附加老年人住院医疗保险/保险条款.pdf",
+      "size_bytes": 435451,
+      "sha256": "30d30af189292e2cd8be412cef1814a5bda33348af423b35212e07a0e393b25d"
+    },
+    {
+      "path": "平安附加老年人住院医疗保险/费率表.pdf",
+      "size_bytes": 394992,
+      "sha256": "03f6bc7e90f1d2474658d7562ebfc0b213a3ffa456516cd0314f2ebcda49cdfb"
+    },
+    {
+      "path": "平安附加老年人重大疾病医疗保险/product_meta.json",
+      "size_bytes": 674,
+      "sha256": "4851c762a50143ec2fed6d77f3e6d66f1598a49a8e8b49b04b140c0b47dcaa6f"
+    },
+    {
+      "path": "平安附加老年人重大疾病医疗保险/产品说明书.pdf",
+      "size_bytes": 227527,
+      "sha256": "249133140215f720a37bcda347059ce7b0efb6be13065f812d80148bc91607f5"
+    },
+    {
+      "path": "平安附加老年人重大疾病医疗保险/保险条款.pdf",
+      "size_bytes": 693065,
+      "sha256": "37fb09aac90570cb8f1b114afae3e930f098852cd5a7784692a0a903f4207659"
+    },
+    {
+      "path": "平安附加老年人重大疾病医疗保险/费率表.pdf",
+      "size_bytes": 106056,
+      "sha256": "cabe21770d719fa84be75a72eb7d988047eeaf3784174ca483d1569c9bcb3429"
+    },
+    {
+      "path": "平安附加舒享住院费用医疗保险/product_meta.json",
+      "size_bytes": 648,
+      "sha256": "63b2fe6121410f65c6c01c9f59b336e205e0ebc4b4ff476af858e8a2e0a3e0b0"
+    },
+    {
+      "path": "平安附加舒享住院费用医疗保险/产品说明书.pdf",
+      "size_bytes": 248132,
+      "sha256": "ca6feac5c252b71b34e9d8f675274c0dd20d6c0315b69ee25165eeba29149f6d"
+    },
+    {
+      "path": "平安附加舒享住院费用医疗保险/保险条款.pdf",
+      "size_bytes": 686003,
+      "sha256": "569c7f558185b384b3a4a5bc8bc3cfa869f156288405027ae3815e98b07dad0a"
+    },
+    {
+      "path": "平安附加舒享住院费用医疗保险/费率表.pdf",
+      "size_bytes": 53628,
+      "sha256": "a1d9b65258e43c4cad8958c3c93df00a1baaba1432b3497b266ff5449a100154"
+    },
+    {
+      "path": "平安附加轻中症倍护疾病保险/product_meta.json",
+      "size_bytes": 649,
+      "sha256": "d89a011d2129df9044b8faa7069531fae83aaff413752fa6c7a5d485d6a4e950"
+    },
+    {
+      "path": "平安附加轻中症倍护疾病保险/产品说明书.pdf",
+      "size_bytes": 199686,
+      "sha256": "1f2108feedc02b20ca0144a6ca6218adfd9c953651f764bee8f0c5eec48f069d"
+    },
+    {
+      "path": "平安附加轻中症倍护疾病保险/保险条款.pdf",
+      "size_bytes": 836786,
+      "sha256": "48807a648c7a969b3dfff2f717196016ddff93ed401caba395f8744cd2706f86"
+    },
+    {
+      "path": "平安附加轻中症倍护疾病保险/费率表.pdf",
+      "size_bytes": 59146,
+      "sha256": "7c147ed8dee686776ef26c86ae88b52063ad1fa60f0d8bbbc10c3ccb04a5c117"
+    },
+    {
+      "path": "平安附加轻中重豁免保险费（A）重大疾病保险/product_meta.json",
+      "size_bytes": 703,
+      "sha256": "015270842f707bec6bdc4b8a463463dd9f50f591359cd1b496409b1abd8ab398"
+    },
+    {
+      "path": "平安附加轻中重豁免保险费（A）重大疾病保险/产品说明书.pdf",
+      "size_bytes": 167650,
+      "sha256": "b09f6be74357099f36a0e5cc97be4b1bc95c1462bea44e3a87a4008e792ec626"
+    },
+    {
+      "path": "平安附加轻中重豁免保险费（A）重大疾病保险/保险条款.pdf",
+      "size_bytes": 1220274,
+      "sha256": "db748ff7ccf8090dc25f7ab8042f38c1b84c90e10f80eb53195b22a874ec5a91"
+    },
+    {
+      "path": "平安附加轻中重豁免保险费（A）重大疾病保险/费率表.pdf",
+      "size_bytes": 658767,
+      "sha256": "dedb94ec6ed4b5359d264d0b278e1fbfa9c5b804dd3c6852f7aec9235f0fb85d"
+    },
+    {
+      "path": "平安附加轻中重豁免保险费（B）重大疾病保险/product_meta.json",
+      "size_bytes": 703,
+      "sha256": "9fb4190bc62370b37b15503dc65b2ffff6b53f940c35034e4ec846bf3d1192d5"
+    },
+    {
+      "path": "平安附加轻中重豁免保险费（B）重大疾病保险/产品说明书.pdf",
+      "size_bytes": 162264,
+      "sha256": "088a900faab8c4bfb50d48c630561480526093615a16f68478cc902f0be39022"
+    },
+    {
+      "path": "平安附加轻中重豁免保险费（B）重大疾病保险/保险条款.pdf",
+      "size_bytes": 1083847,
+      "sha256": "ed0f966e233d716265943389e0396957b3492e7b186e8133e4274b627052b56f"
+    },
+    {
+      "path": "平安附加轻中重豁免保险费（B）重大疾病保险/费率表.pdf",
+      "size_bytes": 870874,
+      "sha256": "fbaa0d5d8fe568b6a59900c211bfb81203453c1673ae82fdbf4ae17f20a74acb"
+    },
+    {
+      "path": "平安附加轻症中症豁免保险费（B）疾病保险/product_meta.json",
+      "size_bytes": 700,
+      "sha256": "c4416ce7196accbb536bb038961e21cbb93dfd11eead7c77bcaf8532afb297c9"
+    },
+    {
+      "path": "平安附加轻症中症豁免保险费（B）疾病保险/产品说明书.pdf",
+      "size_bytes": 161415,
+      "sha256": "4b017c9ade46a05329de317757276a3678fa79b1acf023c07134ef59bc9a67f7"
+    },
+    {
+      "path": "平安附加轻症中症豁免保险费（B）疾病保险/保险条款.pdf",
+      "size_bytes": 819427,
+      "sha256": "7f748deb4238ca73582d5f3729cb8a934116fe9946a8f1e42b9cd25b4635729a"
+    },
+    {
+      "path": "平安附加轻症中症豁免保险费（B）疾病保险/费率表.pdf",
+      "size_bytes": 869550,
+      "sha256": "97afbf46700eb7834114d26d0c0e422e6a87b154cc08a9a66bfd92c3646a2da4"
+    },
+    {
+      "path": "平安附加重大疾病住院津贴（A款）医疗保险/product_meta.json",
+      "size_bytes": 686,
+      "sha256": "a3955f5ac50d3a88429b53fa42a095f5b9d8b9d18e7bb669444f219926e92685"
+    },
+    {
+      "path": "平安附加重大疾病住院津贴（A款）医疗保险/产品说明书.pdf",
+      "size_bytes": 210000,
+      "sha256": "6962b23dce686b0574aa83ddae3a8d587ad60d0f5ffe5d2b9374bbdb8eb651dc"
+    },
+    {
+      "path": "平安附加重大疾病住院津贴（A款）医疗保险/保险条款.pdf",
+      "size_bytes": 584093,
+      "sha256": "6cbab6a164668a96d859ab3a7bd8c33529793580ded3e6a6d4653d22e5533dff"
+    },
+    {
+      "path": "平安附加重大疾病住院津贴（A款）医疗保险/费率表.pdf",
+      "size_bytes": 211039,
+      "sha256": "3ba593d2aac01908024bd1e1f9ab22a1cd25a873b62b469252c82d9ec5ad054d"
+    },
+    {
+      "path": "平安附加重大疾病住院津贴（B款）医疗保险/product_meta.json",
+      "size_bytes": 687,
+      "sha256": "9976bd3a8d138a917cd962a496a102e23b5193e4d71331007bbb53b79f6c8bf5"
+    },
+    {
+      "path": "平安附加重大疾病住院津贴（B款）医疗保险/产品说明书.pdf",
+      "size_bytes": 200437,
+      "sha256": "c836ceadc5f28e644cc4442e9c250fb0f68c875c4811e54bf81f9abf2e37d63f"
+    },
+    {
+      "path": "平安附加重大疾病住院津贴（B款）医疗保险/保险条款.pdf",
+      "size_bytes": 686872,
+      "sha256": "bbab76978424d601f4cc8b49c6839755d60179ced3a1088f8ad872a16a425d26"
+    },
+    {
+      "path": "平安附加重大疾病住院津贴（B款）医疗保险/费率表.pdf",
+      "size_bytes": 127338,
+      "sha256": "480e238f7a6620b0f1edbd63e7f9c9f07da91cd6f14fc428f4fc01f25654a082"
+    },
+    {
+      "path": "平安附加重疾豁免保险费（A）重大疾病保险/product_meta.json",
+      "size_bytes": 700,
+      "sha256": "110ab9b481d344a6e991a371efd962946af64a741491bad8c83b39da98eb1209"
+    },
+    {
+      "path": "平安附加重疾豁免保险费（A）重大疾病保险/产品说明书.pdf",
+      "size_bytes": 165503,
+      "sha256": "ff9ea91676e9a5da0bb7aa508fa8af268c95b93774f48469383314d148852c08"
+    },
+    {
+      "path": "平安附加重疾豁免保险费（A）重大疾病保险/保险条款.pdf",
+      "size_bytes": 1125336,
+      "sha256": "100163c23510dd9d23e903e6e339675b7ae3561b95deb382b52272d231820f2f"
+    },
+    {
+      "path": "平安附加重疾豁免保险费（A）重大疾病保险/费率表.pdf",
+      "size_bytes": 658027,
+      "sha256": "6e897d5de812e32105eb0e828c0b99393a7a397ec3a7c8302105659a6dc41a19"
+    },
+    {
+      "path": "平安附加重疾豁免保险费（B）重大疾病保险/product_meta.json",
+      "size_bytes": 700,
+      "sha256": "bd278be370ba1f4f5b57398ba6449db19dc9fdbf3aaa2dab4b6ad485cd319ccc"
+    },
+    {
+      "path": "平安附加重疾豁免保险费（B）重大疾病保险/产品说明书.pdf",
+      "size_bytes": 160055,
+      "sha256": "8df7a294df2d581719b112e084b1af8e2dbe2cd39e401a43efcda61cf6b68aca"
+    },
+    {
+      "path": "平安附加重疾豁免保险费（B）重大疾病保险/保险条款.pdf",
+      "size_bytes": 984116,
+      "sha256": "9de7785dca1f3d5c8591b4313bb2e06e24b3d538d4a3e77cfa519ee2b5ac2e47"
+    },
+    {
+      "path": "平安附加重疾豁免保险费（B）重大疾病保险/费率表.pdf",
+      "size_bytes": 869389,
+      "sha256": "c650b174912540cd319c2d3fa0ab4c40448acfc282bc3732d5b36240fbbc896f"
+    },
+    {
+      "path": "平安附加门诊急诊医疗保险/product_meta.json",
+      "size_bytes": 665,
+      "sha256": "b05b24c2e9d3f4b4ff331b43e4fa9366e1eb9450d39288d8f8d86a442d2cc18a"
+    },
+    {
+      "path": "平安附加门诊急诊医疗保险/产品说明书.pdf",
+      "size_bytes": 206849,
+      "sha256": "918e4acc3fefde18a82f8172ea8fe8197e992eda63b91ae49f7493ab3fcd12ea"
+    },
+    {
+      "path": "平安附加门诊急诊医疗保险/保险条款.pdf",
+      "size_bytes": 441757,
+      "sha256": "9e9be69027e0c38d7c02ea59c5107cbb808ed89886b5a6ed9fb0ac5df4a9f9f4"
+    },
+    {
+      "path": "平安附加门诊急诊医疗保险/费率表.pdf",
+      "size_bytes": 171059,
+      "sha256": "ff64d3701819bcb766fa552f3352154882978176cd5e0d4c8bbdb575cfca9917"
+    },
+    {
+      "path": "平安附加食物中毒住院医疗保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "868fb9902d1e0767c01c6b6b5b2396fa95b8fcbdd49f58cba01e7f55f9dcc0ea"
+    },
+    {
+      "path": "平安附加食物中毒住院医疗保险/产品说明书.pdf",
+      "size_bytes": 171748,
+      "sha256": "ff776d9c81cd526b80d12d7770bb21ca6691f04d9275ec9eff7114f034227d7c"
+    },
+    {
+      "path": "平安附加食物中毒住院医疗保险/保险条款.pdf",
+      "size_bytes": 386418,
+      "sha256": "a7e913c476fa2c9e9adf7b3de2058b6a38d4e56cc7c7de6a1b8a833067483d59"
+    },
+    {
+      "path": "平安附加食物中毒住院医疗保险/费率表.pdf",
+      "size_bytes": 90852,
+      "sha256": "dfbb4172d014d348a12f7f1b57f60b30ec7da5db863022ccdf138b7e9dc5057f"
+    },
+    {
+      "path": "平安附加驾乘人员意外伤害保险/product_meta.json",
+      "size_bytes": 677,
+      "sha256": "dc1c10429749b2907b6f2a70b084945c6e90d3fa7bff61e7fcab22addf513d20"
+    },
+    {
+      "path": "平安附加驾乘人员意外伤害保险/产品说明书.pdf",
+      "size_bytes": 179287,
+      "sha256": "500753e6fc4ff1b0e34c78fd40a81b00f2f3e67f59aaf158cd0dda363a0f89e3"
+    },
+    {
+      "path": "平安附加驾乘人员意外伤害保险/保险条款.pdf",
+      "size_bytes": 389471,
+      "sha256": "e245141d623d5d08333c0934868447297ddb03f99bf57e2c3b186a603f2adeba"
+    },
+    {
+      "path": "平安附加驾乘人员意外伤害保险/费率表.pdf",
+      "size_bytes": 62212,
+      "sha256": "07f33dd53fcb0ef82bb77510e099903765fd68e507c37eb199371a0235f66d70"
+    },
+    {
+      "path": "平安附加驾乘车辆（2026）意外伤害保险/product_meta.json",
+      "size_bytes": 700,
+      "sha256": "d5ee7e9f0c98766d0e142745288e1ab265689d2c56dc3b10173f69d0f2f77188"
+    },
+    {
+      "path": "平安附加驾乘车辆（2026）意外伤害保险/产品说明书.pdf",
+      "size_bytes": 206303,
+      "sha256": "cb5f598e28796b9982691f5b20f868d5ce4b6ac8954c8583e44dbbbc09b91474"
+    },
+    {
+      "path": "平安附加驾乘车辆（2026）意外伤害保险/保险条款.pdf",
+      "size_bytes": 464402,
+      "sha256": "ff1260cdc09b78be99fb387d54b66ff13a522da94ab6a32eddfc0ef0b6a2e4da"
+    },
+    {
+      "path": "平安附加驾乘车辆（2026）意外伤害保险/费率表.pdf",
+      "size_bytes": 96998,
+      "sha256": "46c778e3d7d561d12c02844c9360625d5be3375f728b316dab69a169cb9649cd"
+    },
+    {
+      "path": "平安附加骨折意外伤害保险/product_meta.json",
+      "size_bytes": 671,
+      "sha256": "df276000a46d9977700bbc977b8734a30243e6d6cda6d1f9bbf10d07bd013308"
+    },
+    {
+      "path": "平安附加骨折意外伤害保险/产品说明书.pdf",
+      "size_bytes": 218497,
+      "sha256": "890ed12124224a7210aad74fdff15295fc09098d1025560a773da373eaa47bf3"
+    },
+    {
+      "path": "平安附加骨折意外伤害保险/保险条款.pdf",
+      "size_bytes": 494853,
+      "sha256": "460a825818d42cf198130fbaa2425761c32b5d68aadce0a13c9c798e5b13726e"
+    },
+    {
+      "path": "平安附加骨折意外伤害保险/费率表.pdf",
+      "size_bytes": 137264,
+      "sha256": "df99376094a8db19915ceb5718d341c9b338568a0f4576c6896ab2f54ddfcd8f"
+    },
+    {
+      "path": "平安附加（2026）失能收入损失保险/product_meta.json",
+      "size_bytes": 700,
+      "sha256": "23c1a56861c1141a4c0388afdeab307e12ca28a2cffa50f613a478810530034c"
+    },
+    {
+      "path": "平安附加（2026）失能收入损失保险/产品说明书.pdf",
+      "size_bytes": 187715,
+      "sha256": "c156596bb234188ec324a5a9e56efb905e91804ee5bc29fd4ece1bc62dbc7db7"
+    },
+    {
+      "path": "平安附加（2026）失能收入损失保险/保险条款.pdf",
+      "size_bytes": 1100736,
+      "sha256": "5da2822c7367682d64d7f2f2b4b5564891018a0ee714a464fb45833f6c4b492f"
+    },
+    {
+      "path": "平安附加（2026）失能收入损失保险/费率表.pdf",
+      "size_bytes": 95713,
+      "sha256": "b081ec26d0f318921c0374bdf86da3a13e057c1b4fa41cb46fa8e6c53d95043a"
+    },
+    {
+      "path": "平安附加（2026）定期寿险/product_meta.json",
+      "size_bytes": 676,
+      "sha256": "d728597689d2908b6fa109ceca758254fc12dc770041e1976efc85d4b69f030c"
+    },
+    {
+      "path": "平安附加（2026）定期寿险/产品说明书.pdf",
+      "size_bytes": 239443,
+      "sha256": "0f17a04eb7512c325d50aa20c1198cb40689c8f87af49aa188393571bcc7567c"
+    },
+    {
+      "path": "平安附加（2026）定期寿险/保险条款.pdf",
+      "size_bytes": 400192,
+      "sha256": "e85297ed8c3f19a27945e0f15364067164b343f551ae01ae3ac3beba0096b54f"
+    },
+    {
+      "path": "平安附加（2026）定期寿险/费率表.pdf",
+      "size_bytes": 134350,
+      "sha256": "1e37b3b2c4f0c41a172a2d5f5e27ed5a1c164e29ee65227dddc086405928cb1b"
+    },
+    {
+      "path": "平安附加（2026）意外伤害保险/product_meta.json",
+      "size_bytes": 688,
+      "sha256": "75e2c64f92760dd73f195f40254919f8f6e7908f8e26d619ca2f30b3db3ffca5"
+    },
+    {
+      "path": "平安附加（2026）意外伤害保险/产品说明书.pdf",
+      "size_bytes": 213555,
+      "sha256": "68105656802ea7ad267d9d1def1f78c1fb706a807bc75fc93ba8ef1aeae83abf"
+    },
+    {
+      "path": "平安附加（2026）意外伤害保险/保险条款.pdf",
+      "size_bytes": 578026,
+      "sha256": "0ef33683ec95d5b0976cf6b567956333aedf32eaf5f49aeae7012b00d50b795c"
+    },
+    {
+      "path": "平安附加（2026）意外伤害保险/费率表.pdf",
+      "size_bytes": 271736,
+      "sha256": "72224c36ed2455365fcbcd361444d3f26b50ee88d62aba7673d41525c27b99c7"
+    },
+    {
+      "path": "平安靶向药团体医疗保险/product_meta.json",
+      "size_bytes": 662,
+      "sha256": "9edfcc7eb6877c74ff2d290db99577fb09189cc7d4fe53cb25092361273cbd0d"
+    },
+    {
+      "path": "平安靶向药团体医疗保险/产品说明书.pdf",
+      "size_bytes": 187795,
+      "sha256": "5d1bf139010cc3e6bbf822b902ea20faf238ab8ef38d41365fe89fb852aa504d"
+    },
+    {
+      "path": "平安靶向药团体医疗保险/保险条款.pdf",
+      "size_bytes": 468375,
+      "sha256": "ea2dc18ca7d8b5798fd0238d44b991b8f3b31767633a858172ce4f3873dd3560"
+    },
+    {
+      "path": "平安靶向药团体医疗保险/费率表.pdf",
+      "size_bytes": 100413,
+      "sha256": "fae29cc5f0c456c57f036123a361dda656bb1f804f63c573fd59bf44040460d5"
+    },
+    {
+      "path": "平安颐享世家终身寿险（分红型）/product_meta.json",
+      "size_bytes": 687,
+      "sha256": "9f029c143df5725564425d3dd0962b5dd42b7c4a43b3d3169452be02b365b24f"
+    },
+    {
+      "path": "平安颐享世家终身寿险（分红型）/产品说明书.pdf",
+      "size_bytes": 258529,
+      "sha256": "66167a724c58197c9dd3d90a0ac98bf2c823abb02c1396ecdf86650815ff83e5"
+    },
+    {
+      "path": "平安颐享世家终身寿险（分红型）/保险条款.pdf",
+      "size_bytes": 537131,
+      "sha256": "51c6135c2cb346a10e7edabb3e31a22c2ca1ad51b3b3b6e7a6d714e38f7174f6"
+    },
+    {
+      "path": "平安颐享世家终身寿险（分红型）/费率表.pdf",
+      "size_bytes": 127143,
+      "sha256": "3bca76410f0adfaaf1726e7363082c287dc3387ff3aeabd5fef5afbac47102ae"
+    },
+    {
+      "path": "平安颐享世家（2026）终身寿险/product_meta.json",
+      "size_bytes": 682,
+      "sha256": "219a6e2557eaf2cbdabd79ad03e154e2e7a93da362325cca82adc033cac356c6"
+    },
+    {
+      "path": "平安颐享世家（2026）终身寿险/产品说明书.pdf",
+      "size_bytes": 226960,
+      "sha256": "1bfb534e66f45a0c2d5cfb7d520292b4375e18e9f81a9e77f520ac2f80b63004"
+    },
+    {
+      "path": "平安颐享世家（2026）终身寿险/保险条款.pdf",
+      "size_bytes": 540968,
+      "sha256": "c8d1c1c262d61aa5d7a90a816974880faf143212b879488294a338c6ff087ade"
+    },
+    {
+      "path": "平安颐享世家（2026）终身寿险/费率表.pdf",
+      "size_bytes": 108195,
+      "sha256": "4d3a7ad2e4ef5faf3620cfb79dcfb6b6242ed48a42087f04805c6734dda92d92"
+    },
+    {
+      "path": "平安颐享天年养老年金保险（分红型）/product_meta.json",
+      "size_bytes": 692,
+      "sha256": "900c93296ce341ee485db989dc4c1f7d2ad690e5ce480bb90b232eace0300e5e"
+    },
+    {
+      "path": "平安颐享天年养老年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 273019,
+      "sha256": "2e447cd4777689aec9dd79a9b34530510e8674fa4f1d1f15ea9ae03f16b9438f"
+    },
+    {
+      "path": "平安颐享天年养老年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 559164,
+      "sha256": "5e224a4269239189657ad4f32a606f66dfbe83fc4bd3c74afdd0e3a0202a0d88"
+    },
+    {
+      "path": "平安颐享天年养老年金保险（分红型）/费率表.pdf",
+      "size_bytes": 70892,
+      "sha256": "3ad394eb8807a0abd7be6313338e8c570fec3db3b2f0ca343a9dea03cc5d9ed6"
+    },
+    {
+      "path": "平安颐享延年（2026）养老年金保险/product_meta.json",
+      "size_bytes": 657,
+      "sha256": "b600e7eee714773238f43abdd459e37bf7f6abd45692bc0196d29c0ae568032c"
+    },
+    {
+      "path": "平安颐享延年（2026）养老年金保险/产品说明书.pdf",
+      "size_bytes": 220886,
+      "sha256": "dd473b144d398ff5f692ea253051d5795d297939f082cc57515d898e383096cc"
+    },
+    {
+      "path": "平安颐享延年（2026）养老年金保险/保险条款.pdf",
+      "size_bytes": 507800,
+      "sha256": "829bca3257a6cf70777ef796eed28be767ec595edad7ec180886b6821ff22a49"
+    },
+    {
+      "path": "平安颐享延年（2026）养老年金保险/费率表.pdf",
+      "size_bytes": 361047,
+      "sha256": "c8b5c579eb76dc8bd294cee476c97606029972b8b278a99d33c155139ab12882"
+    },
+    {
+      "path": "平安颐享延年（2026）养老年金保险（分红型）/product_meta.json",
+      "size_bytes": 672,
+      "sha256": "d196fc262a321e10fce07bee2b83dd3856f6b0b30fdf2b44178ceb7c2d55660b"
+    },
+    {
+      "path": "平安颐享延年（2026）养老年金保险（分红型）/产品说明书.pdf",
+      "size_bytes": 255106,
+      "sha256": "fd69de8877688fd26cd8f807be2b0a24074c073b2904401da0635621ffefeacd"
+    },
+    {
+      "path": "平安颐享延年（2026）养老年金保险（分红型）/保险条款.pdf",
+      "size_bytes": 526210,
+      "sha256": "2a9a129edea744473b9f4206978cbc51551edd01336739baa74a6f2f39559bd7"
+    },
+    {
+      "path": "平安颐享延年（2026）养老年金保险（分红型）/费率表.pdf",
+      "size_bytes": 301394,
+      "sha256": "35d78fce07c70ec2e65977d507ec38563ecd688baa520759aee39f6aa7e09ca9"
+    },
+    {
+      "path": "平安（2025）意外伤害保险/product_meta.json",
+      "size_bytes": 682,
+      "sha256": "e187e2d897a1183cb4f3984ae8408b6c5a23f4038c7d00d79a4af6f3db0f0476"
+    },
+    {
+      "path": "平安（2025）意外伤害保险/产品说明书.pdf",
+      "size_bytes": 244371,
+      "sha256": "701a586f2a12b8db6618751d62b56dacddc5f33f139ba701f77730160b7ee404"
+    },
+    {
+      "path": "平安（2025）意外伤害保险/保险条款.pdf",
+      "size_bytes": 594563,
+      "sha256": "60f306747828d118bd96f7fa889823ead492a2a2f81d6e7009ac4813c8eb7b08"
+    },
+    {
+      "path": "平安（2025）意外伤害保险/费率表.pdf",
+      "size_bytes": 109685,
+      "sha256": "2651021ccf66ae25a5c11d3e1edfdc4324b5b5489c845266a1e0b9861abdba21"
+    }
+  ]
+}

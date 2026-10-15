@@ -78,7 +78,13 @@ def audit_extraction_completion(
         fid for fid, field in current.items()
         if previous[fid].state != "unknown" and field.state == "unknown"
     ))
-    missing = tuple(sorted(fid for fid in confirmed if current[fid].state != "present"))
+    missing = tuple(
+        sorted(
+            fid
+            for fid in confirmed
+            if current[fid].state not in {"present", "absent_explicitly"}
+        )
+    )
     pending = tuple(sorted(
         fid for fid, field in current.items()
         if field.state == "unknown" and "原文抽取" in field.formation_modes

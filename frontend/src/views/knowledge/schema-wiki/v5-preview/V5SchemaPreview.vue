@@ -82,6 +82,12 @@ const selectedField = computed(() => selectedPreview.value?.fields.find(
 const selectedFieldTable = computed(() => (
   selectedField.value ? parseV5FieldTable(selectedField.value) : null
 ))
+const selectedFieldRemainderHtml = computed(() => (
+  selectedFieldTable.value?.remainder ? renderV5SearchMarkdown(selectedFieldTable.value.remainder) : ''
+))
+const selectedFieldPreambleHtml = computed(() => (
+  selectedFieldTable.value?.preamble ? renderV5SearchMarkdown(selectedFieldTable.value.preamble) : ''
+))
 const concepts = computed(() => buildV5ConceptIndex(previews.value))
 const filteredConcepts = computed(() => {
   const query = conceptQuery.value.trim().toLocaleLowerCase()
@@ -660,6 +666,7 @@ onBeforeUnmount(cancelSearch)
           <section class="v5-preview__value">
             <h4>字段值</h4>
             <div v-if="selectedField.state === 'present' && selectedFieldTable" class="v5-preview__table-wrap">
+              <div v-if="selectedFieldPreambleHtml" class="v5-preview__search-markdown" v-html="selectedFieldPreambleHtml" />
               <table class="v5-preview__table">
                 <caption>{{ selectedFieldTable.caption }}</caption>
                 <thead>
@@ -673,6 +680,7 @@ onBeforeUnmount(cancelSearch)
                   </tr>
                 </tbody>
               </table>
+              <div v-if="selectedFieldRemainderHtml" class="v5-preview__search-markdown" v-html="selectedFieldRemainderHtml" />
             </div>
             <p v-else-if="selectedField.state === 'present'">{{ formatValue(selectedField.value) }}</p>
             <p v-else class="v5-preview__empty">{{ stateLabels[selectedField.state] }}</p>

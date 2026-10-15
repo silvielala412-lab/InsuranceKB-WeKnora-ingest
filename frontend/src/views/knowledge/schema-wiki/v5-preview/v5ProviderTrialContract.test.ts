@@ -114,10 +114,10 @@ test('provider run admits the bounded Mission 139 nine-product shape', () => {
   assert.equal(run.call_count, 18)
 })
 
-test('provider run admits the expanded 64-call preview envelope', () => {
+test('provider run admits cumulative receipts while preserving the product attempt bound', () => {
   const exact = providerRunFixture()
   const base = exact.products[0]!
-  const attemptCounts = [12, 10, 10, 10, 11, 11]
+  const attemptCounts = [12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 8]
   const products = attemptCounts.map((attemptCount, index) => {
     const productId = `${9500 + index}`
     const productVersionId = `${productId}-1`
@@ -151,21 +151,32 @@ test('provider run admits the expanded 64-call preview envelope', () => {
     }
   })
 
-  const run = parseV5ProviderTrialRun({ ...exact, call_count: 64, products })
+  const run = parseV5ProviderTrialRun({ ...exact, call_count: 128, products })
   assert.deepEqual(run.products.map(product => product.attempts.length), attemptCounts)
-  assert.equal(run.call_count, 64)
+  assert.equal(run.call_count, 128)
 
-  const sixtyFifthAttempt = {
-    ...products[0]!.attempts.at(-1)!,
-    attempt: products[0]!.attempts.length + 1,
+  const extraReceipt = {
+    ...products.at(-1)!.attempts.at(-1)!,
+    attempt: products.at(-1)!.attempts.length + 1,
   }
   assert.throws(() => parseV5ProviderTrialRun({
     ...exact,
-    call_count: 65,
+    call_count: 129,
+    products: [...products.slice(0, -1), {
+      ...products.at(-1)!,
+      attempts: [...products.at(-1)!.attempts, extraReceipt],
+    }],
+  }), { message: 'V5_PROVIDER_TRIAL_CONTRACT_INVALID' })
+
+  assert.throws(() => parseV5ProviderTrialRun({
+    ...exact,
+    call_count: 13,
     products: [{
       ...products[0]!,
-      attempts: [...products[0]!.attempts, sixtyFifthAttempt],
-    }, ...products.slice(1)],
+      attempts: [...products[0]!.attempts, {
+        ...products[0]!.attempts.at(-1)!, attempt: 13,
+      }],
+    }],
   }), { message: 'V5_PROVIDER_TRIAL_CONTRACT_INVALID' })
 })
 

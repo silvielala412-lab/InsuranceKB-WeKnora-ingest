@@ -3,7 +3,26 @@
 > 当前运行/交接状态的唯一入口。贡献规则只以 [`AGENTS.md`](AGENTS.md) 为准；
 > 规格和历史讨论分别留在适用 OpenSpec 与历史合订文档，不在这里重复。
 
-## 0. Mission 160 当前状态（2026-09-15）
+## 0. 当前代码与原文件快照（2026-10-15）
+
+- `CODE`：保留当前 V5 抽取与前端字段展示优化，包含投保规则、条款章节、来源表格与预览结果合并逻辑。
+- `PREVIEW`：当前预览快照已复制到 `dataset/local-preview-20261013/frontend-twelve.json`；run=`v5-trial-97c948d50b2140e8`，run SHA=`fa8b82b7db3ebf14fca1213c79f70d72b00db7c95f74771261ee67382903ad5e`。启动说明见同目录 README；本地原 `outputs` 产物保留。
+- `ORIGINALS`：用户指定的产品目录完整复制到 `dataset/product-originals/平安人寿产品文件/`，共 739 个文件、202,837,118 字节；相邻 `manifest.json` 记录每个原文件的 SHA-256，复制后逐文件校验通过。Git 禁用该目录的文本换行转换，确保原文件内容不变。
+- `VALIDATION`：本次上传前验证 41 项后端回归、6 项字段表展示测试和 7 项前端结果合同测试通过；新增内容凭证模式扫描通过。后端测试禁用本机无关的 pytest 自动插件，仅显式加载 pytest-asyncio。
+- `GITHUB TARGET`：按用户本次要求同步到个人仓库 `silvielala412-lab/InsuranceKB-WeKnora-ingest` 的 `main`；不更新原 `origin`。
+- `AUTHORITY`：本地开发预览快照，`serving_effect=NONE`；本次不执行 provider、生产数据库、发布或激活。
+
+## 0. 本地十二款预览当前状态（2026-10-12）
+
+- `CURRENT`：按用户要求将本次重跑的 596 / 5003 / 1813 / 1837 / 1824 完整替换到十二款预览；其余七款与切换前逐产品对象相等。重跑中的 unknown、待复核与补跑失败状态均保留。
+- `ARTIFACT`：当前只读预览文件 `outputs/five-product-rerun-20261012/frontend-twelve.json`，SHA `982d69e169defed477c0961edeb05879caff34774df6ad30c8acee6d6817873a`；合并回执 `frontend-sync-receipt.json` 同目录。原五款 `result-final.json` 和此前十二款 `outputs/field-review-20261012/result.json` 均保留。
+- `LOCAL LIVE`：5174 前端代理与 8091 后端读取相同 SHA、12 款、68 条累计调用回执（本次五款 54 条 + 其他七款历史 14 条）；health=`ok`，搜索 LLM 配置保留。此轮同步无新 provider 调用。
+- `SOFTWARE`：前端结果合同 7 项与 M158 回归 9 项通过；实际合并文件已通过前后端解析与摘要验证。累计预览回执上限 128；单次微批次执行预算仍 64，单产品仍 12 次。
+- `QUALITY`：五款仍为 `REVIEW_REQUIRED`；本轮 23 个旧有值变为待补，596 一批重试截断，保单权益漏抽、FAQ 错映射和服务表形态等问题仍待优化。查看 `outputs/five-product-rerun-20261012/重跑效果复核.md` 和全字段对照 XLSX。
+- `RUNTIME`：前端 `http://127.0.0.1:5174/v5-preview`；恢复后端使用 `outputs/five-product-rerun-20261012/start-preview.ps1`，通过现有环境变量或参数传入 key（脚本不存储凭证）。旧九月启动脚本对应历史数据，恢复当前预览应使用本条路径。
+- `AUTHORITY`：仅本地非发布预览，`serving_effect=NONE`、`review_publish_admission=false`；未操作生产 DB、Release、Active 或 GitHub。
+
+## 0. Mission 160 历史状态（2026-09-15）
 
 - `CURRENT`：M160 重点字段完整性代码与真实百炼复测已完成；独立结果为 `provider-run-m160-six-products-business-priority.json`，run=`v5-trial-d145de09d8cbefea`。
 - `SOFTWARE`：完整 V5 测试 82 项通过（2 个环境/依赖 warning），M160 focused 2/2、M158 regression 9/9、严格 mypy、Ruff、compileall=`PASS`。

@@ -148,6 +148,11 @@ _FIELD_KEYWORDS: Mapping[str, tuple[str, ...]] = {
         "补充资料",
         "体检",
         "核保调查",
+        "契调",
+        "财务标准",
+        "财务证明",
+        "EM",
+        "拒保",
     ),
     "premium_payment_term": ("交费期间", "交费期限", "缴费期间", "缴费期限"),
     "premium_payment_frequency": ("交费方式", "缴费方式", "年交", "月交"),
@@ -155,6 +160,33 @@ _FIELD_KEYWORDS: Mapping[str, tuple[str, ...]] = {
     "waiting_period": ("等待期",),
     "premium_grace_period": ("宽限期",),
     "coverage_period": ("保险期间", "保障期间"),
+    "purchase_limitations": (
+        "购买限制",
+        "起保点",
+        "最低保费",
+        "最高保额",
+        "累计保额",
+        "最大投保年龄",
+        "风险保额",
+        "不允许超过",
+    ),
+    "product_bundle_rules": (
+        "险种组合",
+        "产品组合",
+        "搭配表",
+        "可单独投保",
+        "允许附加",
+        "不允许附加",
+        "新增附加险",
+        "组合规则",
+    ),
+    "coverage_increase_rules": (
+        "加保",
+        "增加基本保险金额",
+        "新增附加险",
+        "不可受理",
+        "保全变更",
+    ),
     "surrender_and_cancellation_terms": ("解除合同", "退保", "现金价值"),
     "coverage_and_renewal_terms": ("续保", "保险期间届满"),
     "guaranteed_renewal_status": ("保证续保",),
@@ -201,7 +233,17 @@ _FIELD_KEYWORDS: Mapping[str, tuple[str, ...]] = {
     "accidental_death_coverage_flag": ("意外身故",),
     "disease_death_coverage_flag": ("疾病身故", "身故保险金", "身故保障"),
     "additional_benefit_rules": ("额外保险金", "附加", "额外给付"),
-    "special_coverage_and_exclusion_tags": ("责任免除", "除外", "不承担"),
+    "special_coverage_and_exclusion_tags": (
+        "特别约定",
+        "特别承保",
+        "条件承保",
+        "加费承保",
+        "职业加费",
+        "除外承保",
+        "既往症",
+        "既往疾病",
+        "特定疾病除外",
+    ),
     "exclusions": ("责任免除", "不承担给付保险金的责任"),
     "pre_existing_condition_rules": ("既往症", "既往疾病"),
     "out_of_hospital_special_drug_coverage": ("院外特定药品", "外购药", "特药"),
@@ -246,6 +288,80 @@ _FIELD_SEMANTIC_TERMS: Mapping[str, tuple[str, ...]] = {
         "交费年期",
         "缴费年期",
         "交清保险费",
+    ),
+    "entry_age_range": (
+        "投保年龄",
+        "年龄段",
+        "最大投保年龄",
+        "周岁",
+    ),
+    "coverage_period": (
+        "保险期间",
+        "保障期间",
+        "至60岁",
+        "至70岁",
+    ),
+    "purchase_limitations": (
+        "起保点",
+        "最低保费",
+        "最高保额",
+        "累计责任保额",
+        "风险保额",
+        "不允许超过",
+    ),
+    "product_bundle_rules": (
+        "险种组合规则",
+        "搭配表",
+        "可单独投保",
+        "允许附加",
+        "不允许附加",
+        "新增附加险",
+    ),
+    "eligible_occupation_classes": (
+        "职业类别",
+        "职业加费",
+        "EM50",
+        "EM100",
+        "拒保",
+    ),
+    "underwriting_investigation_requirements": (
+        "核保规则",
+        "体检",
+        "契调",
+        "财务标准",
+        "财务证明",
+        "EM",
+        "拒保",
+    ),
+    "social_insurance_requirements": (
+        "社保标识",
+        "变更社保",
+        "档次保障变更",
+        "不可受理",
+    ),
+    "coverage_increase_rules": (
+        "加保",
+        "增加基本保险金额",
+        "新增附加险",
+        "保全变更",
+        "不可受理",
+    ),
+    "special_coverage_and_exclusion_tags": (
+        "特别约定",
+        "特别承保",
+        "条件承保",
+        "加费承保",
+        "职业加费",
+        "除外承保",
+        "既往症",
+        "既往疾病",
+        "特定疾病除外",
+    ),
+    "sum_assured_range": (
+        "最高保额",
+        "累计保额",
+        "责任保额",
+        "不允许超过",
     ),
     "premium_payment_frequency": (
         "趸交",
@@ -568,7 +684,7 @@ def _best_candidate_span(
 def _source_guidance_bonus(page: CandidateSourcePage, field: FieldDefinition) -> int:
     guidance = _normalized(field.source_guidance)
     document_name = _normalized(page.document_name.rsplit(".", 1)[0])
-    roles = ("产品说明书", "保险条款", "费率表", "服务手册", "投保规则")
+    roles = ("产品说明书", "保险条款", "费率表", "服务手册", "投保规则", "保全规则")
     matched = any(
         _normalized(role) in guidance and _normalized(role) in document_name
         for role in roles
@@ -636,6 +752,30 @@ def _field_value_signal_bonus(
         ),
         "policyholder_rights": (
             r"(?:其他权益|保单权益).{0,160}(?:现金价值|保单贷款|自动垫交|减额交清)",
+        ),
+        "entry_age_range": (
+            r"投保年龄.{0,180}(?:\d{1,3}岁|周岁|至\d{1,3}岁)",
+        ),
+        "coverage_period": (
+            r"(?:保险|保障)期间.{0,220}(?:\d{1,3}年|至\d{1,3}岁)",
+        ),
+        "purchase_limitations": (
+            r"(?:起保点|最低保费|最高保额|累计.*保额|风险保额).{0,220}(?:\d|不允许|不得)",
+        ),
+        "product_bundle_rules": (
+            r"(?:险种组合|搭配表|可单独投保|允许附加|不允许附加|新增附加险).{0,240}",
+        ),
+        "eligible_occupation_classes": (
+            r"(?:职业加费|职业类别|EM\s*[0-9]+|拒保).{0,160}",
+        ),
+        "underwriting_investigation_requirements": (
+            r"(?:体检|契调|财务标准|财务证明|EM\s*[<>＝=]|拒保).{0,220}",
+        ),
+        "social_insurance_requirements": (
+            r"(?:社保标识|变更社保|档次保障变更|不可受理).{0,180}",
+        ),
+        "coverage_increase_rules": (
+            r"(?:加保|增加基本保险金额|新增附加险|不可受理|保全变更).{0,180}",
         ),
     }
     matches_value_shape = any(

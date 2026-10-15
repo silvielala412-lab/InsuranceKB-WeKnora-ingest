@@ -308,7 +308,11 @@ def _repair_hint(batch: M158Batch) -> str:
         "examples. Keep payment term separate from payment frequency. Waiting period must include "
         "duration, starting point, applicable responsibility, accident exception and stated "
         "consequence when present. Policy rights must belong to the current product, not merely "
-        "to a referenced main or additional contract. Never invent an unsupported value."
+        "to a referenced main or additional contract. For投保/保全规则 fields, preserve every "
+        "condition row, allowed/prohibited direction, minimum premium, cumulative limit, occupation "
+        "loading and underwriting threshold from the matched rule PDF. Do not map minimum premium "
+        "to sum assured, occupation loading to occupation scope, or a保全 change prohibition to "
+        "product bundle rules. Never invent an unsupported value."
     )
 
 

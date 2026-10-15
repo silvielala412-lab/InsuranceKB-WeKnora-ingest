@@ -14,11 +14,11 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 from .contracts import V5CandidatePreview
 from .material_support import MaterialSupportDecision, MaterialSupportMetrics
 
-# The local preview can combine several independently sealed product runs. The
-# envelope therefore needs room for the cumulative receipts while each runner
-# still applies its own per-run budget.
+# Execution budgets remain separate from the cumulative local preview envelope.
 MAX_MICROBATCH_PROVIDER_CALLS: Final = 64
 MAX_MICROBATCH_PRODUCT_ATTEMPTS: Final = 12
+# Combining fresh product runs with retained products preserves every receipt.
+MAX_PROVIDER_RUN_RECEIPTS: Final = 128
 _REVIEW_REQUIRED_ERRORS: Final[frozenset[str]] = frozenset(
     {"EVIDENCE_REVIEW_REQUIRED", "EXTRACTION_GAP_REVIEW_REQUIRED"}
 )
@@ -136,7 +136,7 @@ class V5ProviderTrialRun(_ClosedModel):
     catalog_sha256: Annotated[str, Field(pattern=r"^[a-f0-9]{64}$")]
     status: Literal["COMPLETED", "PARTIAL", "FAILED"]
     provider: ProviderIdentity
-    call_count: Annotated[int, Field(ge=1, le=MAX_MICROBATCH_PROVIDER_CALLS)]
+    call_count: Annotated[int, Field(ge=1, le=MAX_PROVIDER_RUN_RECEIPTS)]
     started_at: Annotated[str, Field(min_length=1)]
     finished_at: Annotated[str, Field(min_length=1)]
     serving_effect: Literal["NONE"]
@@ -171,6 +171,7 @@ class V5ProviderTrialRun(_ClosedModel):
 __all__ = [
     "MAX_MICROBATCH_PRODUCT_ATTEMPTS",
     "MAX_MICROBATCH_PROVIDER_CALLS",
+    "MAX_PROVIDER_RUN_RECEIPTS",
     "ProviderAttemptReceipt",
     "ProviderIdentity",
     "ProviderTrialError",

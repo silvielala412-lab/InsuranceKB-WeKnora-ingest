@@ -28,13 +28,17 @@ _PROFILES: dict[str, FieldExtractionProfile] = {
             "条件承保",
             "加费承保",
             "除外承保",
+            "职业加费",
+            "特定疾病除外",
             "不承担保险责任",
         ),
         instruction=(
-            "特殊承保与除外标签：遍历条款、说明书和特别约定，按‘具体对象+承保方向’逐项输出，"
-            "例如‘既往症不可赔’或‘某疾病条件承保’，不能只写‘条件承保/除外不保’。可保、"
-            "不可赔、条件承保的方向必须与直接证据一致；Schema value_guidance 中的标签只是示例，"
-            "不得据此推断产品事实。每个标签提供独立 Evidence。"
+            "特殊承保与除外标签：只抽取产品特定的‘具体对象+承保方向’，遍历条款、说明书和正式特别约定，"
+            "例如‘既往症不可赔’、‘某疾病条件承保’或‘职业加费承保’，不能只写‘条件承保/除外不保’。"
+            "可保、不可赔、条件承保的方向必须与直接证据一致；Schema value_guidance 中的标签只是示例，"
+            "不得据此推断产品事实。每个标签提供独立 Evidence。仅出现一般‘责任免除’章节、自杀、战争、"
+            "故意犯罪等通用免责时，不得填入本字段；没有正式特别约定或明确产品特定条件时返回 unknown，"
+            "不得推断‘无特殊约定’。"
         ),
         preferred_document_terms=("条款",),
         required_evidence_document_terms=("条款",),
@@ -216,6 +220,19 @@ _PROFILES: dict[str, FieldExtractionProfile] = {
         ),
         preferred_document_terms=("服务手册",),
     ),
+    "product_faq": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=("产品问答", "产品Q&A", "产品FAQ", "销售问答", "常见问题"),
+        instruction=(
+            "产品Q&A：只保留明确适用于当前产品的官方产品问答或销售问答，保留完整问题、"
+            "回答和适用条件。健康服务手册中的服务申请FAQ属于服务说明，不能冒充产品Q&A。"
+            "缺少产品问答材料时返回unknown，不生成问答填补，也不借用其他产品的问答。"
+        ),
+        preferred_document_terms=("产品问答", "Q&A", "销售", "培训"),
+    ),
     "waiting_period": FieldExtractionProfile(
         scan_all_materials=True,
         preserve_document_diversity=True,
@@ -239,19 +256,177 @@ _PROFILES: dict[str, FieldExtractionProfile] = {
 }
 
 
+# Rule documents are a separate evidence role from the ordinary product
+# materials.  Keep these profiles out of BUSINESS_PRIORITY_FIELD_IDS so the
+# historical M160 budget does not silently change, while allowing targeted
+# rule runs to scan the complete rule material and preserve its tables.
+_RULE_PROFILES: dict[str, FieldExtractionProfile] = {
+    "entry_age_range": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=("投保年龄", "年龄段", "最大投保年龄", "周岁"),
+        instruction=(
+            "投保年龄：优先抽取正式投保规则中的年龄段和适用产品，逐项保留年龄上下限、"
+            "儿童/成人分段及与保险期间、交费期联动的条件。不能只写一个总范围，也不能用"
+            "产品说明书摘要覆盖投保规则中的分段限制。"
+        ),
+        preferred_document_terms=("投保规则",),
+    ),
+    "coverage_period": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=("保险期间", "保障期间", "至60岁", "至70岁", "定期"),
+        instruction=(
+            "保险期间：按投保年龄段逐项保留可选保障期间，并保留‘至某年龄’与固定年期的"
+            "区别。投保规则中的年龄—期间表必须完整输出，不能只返回一串年限。"
+        ),
+        preferred_document_terms=("投保规则",),
+    ),
+    "premium_payment_term": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=("交费年期", "缴费年期", "交费期限", "交费期", "年交"),
+        instruction=(
+            "交费期限：按保险期间逐行抽取允许的交费年期，完整保留多值组合；不要把‘保20年"
+            "可10/15/20年交’概括成一个值，也不要把交费年期和交费方式混为一项。"
+        ),
+        preferred_document_terms=("投保规则",),
+    ),
+    "premium_payment_frequency": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=("交费方式", "缴费方式", "年交", "月交", "趸交"),
+        instruction=(
+            "交费方式：只抽取原文明确的年交、月交、趸交等频次。若投保/保全规则明确禁止"
+            "某种交费频次变更，须保留‘不可受理’这一否定结论及其证据。"
+        ),
+        preferred_document_terms=("投保规则", "保全规则"),
+    ),
+    "purchase_limitations": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=(
+            "购买限制", "起保点", "最低保费", "最高保额", "累计保额", "最大投保年龄",
+            "风险保额", "不允许超过",
+        ),
+        instruction=(
+            "购买限制：遍历投保规则中的起保点、最低保费、最高/累计保额、风险保额和年龄限制。"
+            "按‘条件—数值—适用产品/责任’逐项输出；最低保费不能映射成基本保险金额，累计"
+            "上限不能只写成普通保额范围。"
+        ),
+        preferred_document_terms=("投保规则", "费率表"),
+    ),
+    "product_bundle_rules": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=(
+            "险种组合", "产品组合", "搭配表", "可单独投保", "允许附加", "不允许附加",
+            "新增附加险", "组合规则",
+        ),
+        instruction=(
+            "险种组合：逐行保留主险与附加险代码/简称、允许或禁止关系、附加条件和适用对象。"
+            "‘可以单独投保’、‘允许附加’、‘不允许附加’必须分别表达；不能只写‘支持组合’，"
+            "也不能把保全变更限制误写成新契约销售搭配。"
+        ),
+        preferred_document_terms=("投保规则", "保全规则"),
+    ),
+    "sum_assured_range": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=("最高保额", "累计保额", "基本保险金额", "责任保额", "不允许超过"),
+        instruction=(
+            "保额范围：区分基本保险金额、责任保额、累计责任上限和风险保额。投保规则中的"
+            "‘累计不超过’属于限制条件，必须连同涉及险种和数值保留，不能只输出单一保额数字。"
+        ),
+        preferred_document_terms=("投保规则", "费率表"),
+    ),
+    "eligible_occupation_classes": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=("职业类别", "职业范围", "职业加费", "EM50", "EM100", "拒保"),
+        instruction=(
+            "职业规则：分开记录可投保职业类别、职业加费、EM系数和拒保条件。职业加费不能"
+            "被概括为‘可投保职业’，也不能据此推断所有职业均可承保。"
+        ),
+        preferred_document_terms=("投保规则",),
+    ),
+    "underwriting_investigation_requirements": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=(
+            "核保规则", "体检", "契调", "契约调查", "财务标准", "财务证明", "EM", "拒保",
+        ),
+        instruction=(
+            "契约调查与核保：分别抽取体检、契调、财务证明、EM阈值及拒保条件，保留触发年龄、"
+            "保额或健康条件。‘EM≤200标准体、EM＞200拒保’属于明确规则；不能把它改写成泛化"
+            "的投保范围或核保方式。"
+        ),
+        preferred_document_terms=("投保规则", "契约调查"),
+    ),
+    "social_insurance_requirements": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=("社保要求", "社会医疗保险", "社保标识", "变更社保", "档次保障变更"),
+        instruction=(
+            "社保要求：区分投保时是否要求社保、社保档次如何影响责任/费率，以及保全阶段是否"
+            "允许变更社保标识。保全规则明确‘可变更’或‘不可受理’时，必须保留动作和否定方向，"
+            "不能只输出一个社保标签。"
+        ),
+        preferred_document_terms=("保全规则", "投保规则"),
+    ),
+    "coverage_increase_rules": FieldExtractionProfile(
+        scan_all_materials=True,
+        preserve_document_diversity=True,
+        neighbor_pages=1,
+        exhaustive_items=True,
+        semantic_terms=("加保", "增加基本保险金额", "新增附加险", "不可受理", "保全变更"),
+        instruction=(
+            "加保与保全变更：只抽取当前产品明确的增加基本保险金额、新增附加险、缴费频次或"
+            "档次变更规则。保全文件写明‘不可受理’是明确的禁止事实，应使用"
+            "absent_explicitly或带否定动作的present，而不是unknown。"
+        ),
+        preferred_document_terms=("保全规则", "条款"),
+    ),
+}
+
+
 BUSINESS_PRIORITY_FIELD_IDS = tuple(_PROFILES)
 FULL_MATERIAL_PROFILE_FIELD_IDS = frozenset(
-    field_id for field_id, profile in _PROFILES.items() if profile.scan_all_materials
+    field_id
+    for field_id, profile in (*_PROFILES.items(), *_RULE_PROFILES.items())
+    if profile.scan_all_materials
 )
+RULE_FIELD_IDS = tuple(_RULE_PROFILES)
 
 
 def field_extraction_profile(field_id: str) -> FieldExtractionProfile | None:
-    return _PROFILES.get(field_id)
+    return _PROFILES.get(field_id) or _RULE_PROFILES.get(field_id)
 
 
 __all__ = [
     "BUSINESS_PRIORITY_FIELD_IDS",
     "FULL_MATERIAL_PROFILE_FIELD_IDS",
+    "RULE_FIELD_IDS",
     "FieldExtractionProfile",
     "field_extraction_profile",
 ]
